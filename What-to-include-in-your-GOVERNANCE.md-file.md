@@ -1,16 +1,28 @@
-* Authentication
-* Authorization
-* Access Claims
-* Issuer
+# Introduction
+The purpose of your governance.md file is to provide a clear and tracked set of details that are useful within the ecosystem of digital trust that your business is operating and within the context of a specific verifiable credential.
+
+# Templates
+## General
+* Describe the verifiable credential (VC)  
+     * What is it attesting to?  
+     * What data attributes will it include?  
+     * What is this VC's intended use?  
+* Authentication  
+     * Describe any ways in which this VC will be used to determine identity  
+* Authorization  
+     * Describe any ways in which this VC will be used to determine what an identified user should be authorized to do    
+* Access Claims  
+     * Describe any attributes and values that will be used for authorization and list the functions that will be permitted if these access claims are included in the VC  
+* Issuer  
      * What gives the issuer authority? (i.e. which Act, Regulation, Policy, Legislation)
-* Issuer User
+* Issuer User  
      * Which people or roles have control over the issuing functions of the wallet?
-* Holder
-     * Which people or roles hold the credential?
-* Holder User
+* Holder  
+     * What give someone the right to hold this credential?
+* Holder User  
      * Which people or roles have control over the holder functions of the wallet?
-* Verifier
-     * Which people or roles have can verify the credential?
-* Verifier User
+* Verifier  
+     * Which people or roles can verify the credential?
+* Verifier User  
      * Which people or roles have control over the verifiying functions of the wallet?
-* User Security Platform
+* User Security Platform  
