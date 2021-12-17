@@ -1,5 +1,3 @@
-* What gives you the authority to issue
-
 * Authentication
 * Authorization
 * Access Claims
