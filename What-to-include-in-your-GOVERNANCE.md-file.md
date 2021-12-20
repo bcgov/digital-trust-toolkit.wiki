@@ -9,8 +9,10 @@ Use the Governance.md file to list trusted issuers
 ## General
 * Describe the verifiable credential (VC)  
      * What is it attesting to?  
+          * They can access their data and submit data for that mine record
      * What data attributes will it include?  
      * What is this VC's intended use?  
+          * For Authenticating to Minespace
 * Authentication  
      * Describe any ways in which this VC will be used to determine identity  
 * Authorization  
@@ -19,14 +21,18 @@ Use the Governance.md file to list trusted issuers
      * Describe any attributes and values that will be used for authorization and list the functions that will be permitted if these access claims are included in the VC  
 * Issuer  
      * What gives the issuer authority? (i.e. which Act, Regulation, Policy, Legislation)
+          * App Admin is delegated the issuer role based on green light from Ops Coordinator
+          * why does an Ops Coordinator have authority? Because they are the point of contact to know each Mine
+          * Mines self declare who the Mine Managers or delegates are as per the Mines Act
 * Issuer User  
      * Which people or roles have control over the issuing functions of the wallet?
 * Holder  
      * What give someone the right to hold this credential?
+          * Mines self declare who the Mine Managers or delegates are as per the Mines Act
 * Holder User  
      * Which people or roles have control over the holder functions of the wallet?
 * Verifier  
      * Which people or roles can verify the credential?
 * Verifier User  
-     * Which people or roles have control over the verifiying functions of the wallet?
+     * Which people or roles have control over the verifying functions of the wallet?
 * User Security Platform  
