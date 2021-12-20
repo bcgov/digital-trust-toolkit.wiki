@@ -6,7 +6,7 @@ The purpose of your governance.md file is to provide a clear and tracked set of 
 Use the Governance.md file to list trusted issuers
 
 # Templates
-## General
+## General - Minespace
 * Describe the verifiable credential (VC)  
      * What is it attesting to?  
           * They can access their data and submit data for that mine record
