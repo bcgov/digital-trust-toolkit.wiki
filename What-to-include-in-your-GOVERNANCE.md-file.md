@@ -7,7 +7,7 @@ The purpose of your governance.md file is to provide a clear and tracked set of 
 Governance documentation should be written with a broad audience in mind, including marketing (for change mgmt and adoption), issuers and developers.
 
 # Trusted Issuers of a credential
-Use the Governance.md file to list trusted issuers, including their DIDs
+* Use the Governance.md file to list trusted issuers, including their DIDs
 
 # Templates
 ## General - Minespace
