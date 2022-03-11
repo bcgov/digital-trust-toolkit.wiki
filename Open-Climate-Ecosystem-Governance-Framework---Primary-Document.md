@@ -1,1 +1,1 @@
-# Open Climate Ecosystem Governance Framework - Primary Document
+# Open Climate Ecosystem Governance Framework
