@@ -1,15 +1,16 @@
-# Introduction 
+# Primary Document
+## Introduction 
 ________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. 
 This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
-# Terminology and Notation 
+## Terminology and Notation 
 [Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
 
-# Localization
+## Localization
 1. The standard language for this governing framework is American English. 
 1. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
 
-# Governing Authority
+## Governing Authority
 ____________ will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 The contact for petitioners and relying parties of this GF is
 * Name ___________
@@ -17,36 +18,36 @@ The contact for petitioners and relying parties of this GF is
 * Organization ___________
 * Email ____________
 
-# Purpose
+## Purpose
 Greenhouse Gas Emissions from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable GHG (Green House Gas) credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
 
-# Scope
+## Scope
 The GF covers the following components:
 
-## Key Roles
+### Key Roles
 Issuers: An entity that can accurately report on GHG emissions
 Verifiers: An entity that can accurately attest to reported GHG emissions 
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
-## Key Processes
+### Key Processes
 The following processes will participate in this GF as Governed Roles
 * Credential Issuance: Will be made by ___________ upon receiving data from Mines
 * Verification:  The process by which __________ will verify the originator of GHG credentials
 * GHG Receipt: Process whereby GHG emissions credentials of subject mines will be collected by the repository
 
-## Key Trust Decisions
+### Key Trust Decisions
 The trust decisions made under this GF is the qualification and determination of GHG Emissions Credentials and the determination of Credential Issuance to ___________________ .
 
-## Out of Scope
+### Out of Scope
 * Any other credential other than GHG emissions
 * Mines operating in other provinces
 * Evaluation of other ESG priorities
 
-# Objectives 
+## Objectives 
 The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level. 
 
-# Principles 
+## Principles 
 The Principles Underlying this GF follow agreed-upon principles for the _________________
 1. Sustainability
 1. Stewardship 
@@ -58,7 +59,7 @@ The Principles Underlying this GF follow agreed-upon principles for the ________
 1. Confidence
 1. Synchronization
 
-# General Requirements
+## General Requirements
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 * All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording. 
 * Mines must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
@@ -71,6 +72,38 @@ A key design principle of the ToIP stack model is to “design for change”. In
 * At least one public review period should be held for all versions of the GF
 * Comment period during the review process must be held during ___________
 * Late comments shall not be accepted but may be considered in the following year’s version
+
+## Schedule of Controlled Documents
+The following documents are included as appendices:
+1. Glossary
+1. Risk Assessment
+1. Trust Assurance and Certification
+1. Governance Requirements
+1. Business Requirements
+1. Information Trust Requirements
+1. Inclusion, Equity and Accessibility Requirements
+1. Legal Agreements
+
+# Controlled Documents
+## Glossary
+In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+A GF includes a glossary that includes terms in the following three general categories
+1. TOIP Core Terms that describe the common components of the TOIP model
+1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
+1. GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page.
+
+## Risk Assessment
+CAS and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
+
+## Trust Assurance and Certification
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+Availability Controls for ____________
+Policies and controls for _______________
+Review of background checks for_______________
+
+
+ 
+
 
 
 
