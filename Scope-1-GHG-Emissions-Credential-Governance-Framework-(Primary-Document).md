@@ -3,7 +3,7 @@ ________________will be involved in the development of Verifiable Credentials th
 This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
 # Terminology and Notation 
-Glossary - General Trust Over IP Terms
+[Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
 
 # Localization
 1. The standard language for this governing framework is American English. 
@@ -16,6 +16,63 @@ The contact for petitioners and relying parties of this GF is
 * Title ____________
 * Organization ___________
 * Email ____________
+
+# Purpose
+Greenhouse Gas Emissions from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable GHG (Green House Gas) credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
+
+# Scope
+The GF covers the following components:
+
+## Key Roles
+Issuers: An entity that can accurately report on GHG emissions
+Verifiers: An entity that can accurately attest to reported GHG emissions 
+Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
+
+## Key Processes
+The following processes will participate in this GF as Governed Roles
+* Credential Issuance: Will be made by ___________ upon receiving data from Mines
+* Verification:  The process by which __________ will verify the originator of GHG credentials
+* GHG Receipt: Process whereby GHG emissions credentials of subject mines will be collected by the repository
+
+## Key Trust Decisions
+The trust decisions made under this GF is the qualification and determination of GHG Emissions Credentials and the determination of Credential Issuance to ___________________ .
+
+## Out of Scope
+* Any other credential other than GHG emissions
+* Mines operating in other provinces
+* Evaluation of other ESG priorities
+
+# Objectives 
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level. 
+
+# Principles 
+The Principles Underlying this GF follow agreed-upon principles for the _________________
+1. Sustainability
+1. Stewardship 
+1. Public good
+1. Transparency
+1. Citizen Engagement
+1. Digital Sovereignty
+1. Security
+1. Confidence
+1. Synchronization
+
+# General Requirements
+The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
+* All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording. 
+* Mines must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
+* All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
+* All governed parties shall abide by a Code of Conduct
+
+# Revisions
+A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
+* Revisions to the GF must be approved by _________________
+* At least one public review period should be held for all versions of the GF
+* Comment period during the review process must be held during ___________
+* Late comments shall not be accepted but may be considered in the following year’s version
+
+
 
 
 
