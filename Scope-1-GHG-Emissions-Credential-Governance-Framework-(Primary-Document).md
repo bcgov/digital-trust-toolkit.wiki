@@ -97,9 +97,9 @@ CAS and ______________ will develop strategies to mitigate risk. There are risks
 
 ## Trust Assurance and Certification
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
-Availability Controls for ____________
-Policies and controls for _______________
-Review of background checks for_______________
+> Availability Controls for ____________
+> Policies and controls for _______________
+> Review of background checks for_______________
 
 
  
