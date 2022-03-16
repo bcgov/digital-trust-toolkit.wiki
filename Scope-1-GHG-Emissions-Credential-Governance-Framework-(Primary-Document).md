@@ -122,10 +122,10 @@ The Technical policies for _____________  GF are the following:
 1. The Verifiable Credential format for _______ and ___________ must be 
 1. All Verifiable Presentations of _________- and _____________ must use privacy preserving standards
 1. The User interface for obtaining, processing and presenting __________ and _________ credentials
-1. 1. Must be translate into all human languages
-1. 1. Must go through proof testing
-1. 1. Should ______________
-1. 1. Must ________________
+11. Must be translate into all human languages
+11. Must go through proof testing
+11. Should ______________
+11. Must ________________
 
 
 
