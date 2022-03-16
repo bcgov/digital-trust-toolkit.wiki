@@ -127,11 +127,30 @@ The Technical policies for _____________  GF are the following:
 1. Should ______________
 1. Must ________________
 
+## Information Trust Requirements
+The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
+1. Information security shall____________
+1. Information availability shall ______________
+1. Information process integrity shall _____________
+1. Information confidentiality shall __________________
+1. Information privacy shall _________________
+
+# Inclusion, Equity and Accessibility Requirements
+This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
+Meaningful Gift Alliance GF policies in this category are 
+1. ____________
+1. ____________
+1. ____________
+
+## Legal Agreements
+Legal agreements will be drafted in accordance with CAS policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
+CAS requires the following legal agreements
+1. ___________________
+1. ___________________
+1. ____________________
 
 
 
-
- 
 
 
 
