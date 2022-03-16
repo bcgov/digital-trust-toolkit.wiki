@@ -97,9 +97,38 @@ CAS and ______________ will develop strategies to mitigate risk. There are risks
 
 ## Trust Assurance and Certification
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
-> Availability Controls for ____________
-> Policies and controls for _______________
-> Review of background checks for_______________
+* Availability Controls for ____________
+* Policies and controls for _______________
+* Review of background checks for_______________
+
+## Governance Requirements
+Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. 
+This includes
+1. GHG Emissions Credentials based on sound data
+1. BC Policies and Regulations
+
+## Business Requirements
+Many business requirements will frow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
+The Business rules for Scope 1 GHC Emissions Credential Issuance are:
+1. __________
+1. __________
+1. __________
+
+## Technical Requirements
+The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
+The Technical policies for _____________  GF are the following: 
+1. The DID for _________ must be ________-
+1. The DID for __________ must be __________
+1. The Verifiable Credential format for _______ and ___________ must be 
+1. All Verifiable Presentations of _________- and _____________ must use privacy preserving standards
+1. The User interface for obtaining, processing and presenting __________ and _________ credentials
+1. 1. Must be translate into all human languages
+1. 1. Must go through proof testing
+1. 1. Should ______________
+1. 1. Must ________________
+
+
+
 
 
  
