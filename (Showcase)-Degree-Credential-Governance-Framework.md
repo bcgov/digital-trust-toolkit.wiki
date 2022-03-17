@@ -26,9 +26,9 @@ This GF outlines all rules associated with governance, issuance, verification an
 The GF covers the following components:
 
 ### Key Roles
-Issuers: An entity (e.g. post-secondary institution) that can accredit a student for an achievement. 
-Verifiers: An entity (e.g. a company) that can request accreditation from a student (e.g. for employment)
-Holder: A person (e.g. student/graduate) who has completed the achievement and is issued the credential (degree)
+* Issuers: An entity (e.g. post-secondary institution) that can accredit a student for an achievement. 
+* Verifiers: An entity (e.g. a company) that can request accreditation from a student (e.g. for employment)
+* Holder: A person (e.g. student/graduate) who has completed the achievement and is issued the credential (degree)
 > Example: The issuer must be a Designated Learning Institution (DLI) - see [Designated learning institutions list](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html)
 
 ### Key Processes
