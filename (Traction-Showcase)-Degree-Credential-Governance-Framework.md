@@ -37,8 +37,7 @@ The following processes will participate in this GF as Governed Roles
 
 ### Key Trust Decisions
 The trust decisions made under this GF are the qualification and determination of Degree Credentials. 
-* "Faber University" with wallet ID ________________ on ledger ___________ is registered to issue Degree Credentials.
-> Example: The list of Trusted Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
+> Example: The list of Registered Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
 ### Out of Scope
 * Any other credential other than Degree
@@ -110,8 +109,8 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 1. __________
 
 ## Technical Requirements
-The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
-The Technical policies for _____________  GF are the following: 
+The structure of the ToIP stack graphically illustrates that governance is only half of what is required for interoperability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
+The Technical policies for the Degreee GF are the following: 
 1. The DID for _________ must be ________-
 1. The DID for __________ must be __________
 1. The Verifiable Credential format for _______ and ___________ must be 
@@ -121,6 +120,12 @@ The Technical policies for _____________  GF are the following:
 1. Must go through proof testing
 1. Should ______________
 1. Must ________________
+
+1. Registered Issuers
+
+| Issuer Name | Wallet DID | Ledger |
+|-------------|------------|--------|
+| Faber University | dskhfk23948 | BCovrin |
 
 ## Information Trust Requirements
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
