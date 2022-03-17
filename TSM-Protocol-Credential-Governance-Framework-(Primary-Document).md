@@ -1,7 +1,6 @@
 # Primary Document
 ## Introduction
 This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
-This framework has been developed by the Mines Digital Trust team as an example Layer 3 governance framework for the Traction Showcase example (Alice/Faber/Acme).
 
 ## Terminology and Notation
 [Glossary - General Trust over IP Terms](https://trustoverip.github.io/toip/glossary)
@@ -18,7 +17,7 @@ The contact for petitioners and relying parties of this GF is:
 * Email _________
 
 ## Purpose
-This GF describes the credential for the TSM Protocol version x.x which currently covers the following areas:
+This GF describes the credential for the TSM Protocol which covers the following areas:
 * Biodiversity Conservation Management Protocol
 * Climate Change Protocol
 * Crisis Management Protocol
@@ -28,8 +27,8 @@ This GF describes the credential for the TSM Protocol version x.x which currentl
 * Tailings Management Protocol
 * Water Stewardship Protocol
 
-A detailed description of the protocols can be accessed at: [mining.ca](https://mining.ca/towards-sustainable-mining/protocols-frameworks/)
-
+A detailed description of the protocols can be accessed at: [mining.ca](https://mining.ca/towards-sustainable-mining/protocols-frameworks/). A primer on TSM Protocols is available [here](https://mining.ca/wp-content/uploads/2021/10/TSM-Primer-English.pdf).
+A single credential is used to describe all performance indicators for all protocols.
 This GF outlines all rules associated with governance, issuance, verification and revocation of the Degree credential. 
 
 ## Scope
@@ -90,6 +89,7 @@ A GF includes a glossary that includes terms in the following three general cate
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
 1. GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page.
+1. 
 
 ## Risk Assessment
 CAS and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
@@ -126,11 +126,7 @@ The Technical policies for the Degreee GF are the following:
 1. Should ______________
 1. Must ________________
 
-1. Registered Issuers
-
-| Issuer Name | Wallet DID | Ledger |
-|-------------|------------|--------|
-| Faber University | dskhfk23948 | BCovrin |
+1. Registered Issuers of the TSM Protocol are listed on the mining.ca website as [Verification Service Providers](https://mining.ca/towards-sustainable-mining/verification-service-providers/)
 
 ## Information Trust Requirements
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
