@@ -1,6 +1,6 @@
 # Primary Document
 ## Introduction
-This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/our-work/deliverables/).
+This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
 
 ## Terminology and Notation
 [Glossary - General Trust over IP Terms](https://trustoverip.github.io/toip/glossary)
