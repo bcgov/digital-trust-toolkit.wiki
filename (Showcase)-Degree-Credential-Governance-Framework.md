@@ -11,7 +11,7 @@ This governance document has been developed in accordance wit the ToIP’s Gover
 
 ## Governing Authority
 **Mines Digital Trust team** is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
-> NOTE: In reality, for Canada this could be [The Canadian Information Centre for International Credentials](https://www.cicic.ca/)
+> Example: [The Canadian Information Centre for International Credentials](https://www.cicic.ca/) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 The contact for petitioners and relying parties of this GF is
 * Name ___________
 * Title ____________
@@ -27,9 +27,9 @@ The GF covers the following components:
 
 ### Key Roles
 Issuers: An entity (e.g. post-secondary institution) that can accredit a student for an achievement. 
-> Example: The issuer must be a Designated Learning Institution (DLI) - see [Designated learning institutions list](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html)
 Verifiers: An entity (e.g. a company) that can request accreditation from a student (e.g. for employment)
 Holder: A person (e.g. student/graduate) who has completed the achievement and is issued the credential (degree)
+> Example: The issuer must be a Designated Learning Institution (DLI) - see [Designated learning institutions list](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html)
 
 ### Key Processes
 The following processes will participate in this GF as Governed Roles
