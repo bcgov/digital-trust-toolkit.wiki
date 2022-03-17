@@ -1,6 +1,7 @@
 # Primary Document
 ## Introduction
 This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
+This framework has been developed by the Mines Digital Trust team as an example Layer 3 governance framework for the Traction Showcase example (Alice/Faber/Acme).
 
 ## Terminology and Notation
 [Glossary - General Trust over IP Terms](https://trustoverip.github.io/toip/glossary)
@@ -35,8 +36,9 @@ The following processes will participate in this GF as Governed Roles
 * TBD
 
 ### Key Trust Decisions
-The trust decisions made under this GF are the qualification and determination of Degree Credentials.
-> Example: The list Trusted Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
+The trust decisions made under this GF are the qualification and determination of Degree Credentials. 
+**"Faber University" with wallet ID (________________)** is registered to issue Degree Credentials.
+> Example: The list of Trusted Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
 ### Out of Scope
 * Any other credential other than Degree
