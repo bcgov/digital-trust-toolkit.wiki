@@ -18,7 +18,18 @@ The contact for petitioners and relying parties of this GF is:
 * Email _________
 
 ## Purpose
-This GF describes the credential used in the Traction Showcase (Alice/Faber/Acme). The credential is for describing the achievement of a student from an educational institution.
+This GF describes the credential for the TSM Protocol version x.x which currently covers the following areas:
+* Biodiversity Conservation Management Protocol
+* Climate Change Protocol
+* Crisis Management Protocol
+* Indigenous and Community Relationships Protocol
+* Prevention of Child and Forced Labour Protocol
+* Safety and Health Protocol
+* Tailings Management Protocol
+* Water Stewardship Protocol
+
+A detailed description of the protocols can be accessed at: [mining.ca](https://mining.ca/towards-sustainable-mining/protocols-frameworks/)
+
 This GF outlines all rules associated with governance, issuance, verification and revocation of the Degree credential. 
 
 ## Scope
