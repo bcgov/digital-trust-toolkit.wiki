@@ -20,13 +20,14 @@ The contact for petitioners and relying parties of this GF is
 
 ## Purpose
 This GF describes the credential used in the Traction Showcase (Alice/Faber/Acme). The credential is for describing the achievement of a student from an educational institution.
-This GF outlines all rules associated with governance, issuance, verification and revocation of the Degreee credential. 
+This GF outlines all rules associated with governance, issuance, verification and revocation of the Degree credential. 
 
 ## Scope
 The GF covers the following components:
 
 ### Key Roles
-Issuers: An entity (e.g. post-secondary institution) that can accredit a student for an achievement
+Issuers: An entity (e.g. post-secondary institution) that can accredit a student for an achievement. 
+> Example: The issuer must be a Designated Learning Institution (DLI) - see [Designated learning institutions list](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html)
 Verifiers: An entity (e.g. a company) that can request accreditation from a student (e.g. for employment)
 Holder: A person (e.g. student/graduate) who has completed the achievement and is issued the credential (degree)
 
@@ -35,7 +36,8 @@ The following processes will participate in this GF as Governed Roles
 * TBD
 
 ### Key Trust Decisions
-The trust decisions made under this GF is the qualification and determination of Degree Credentials.
+The trust decisions made under this GF are the qualification and determination of Degree Credentials.
+> Example: The list Trusted Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
 ### Out of Scope
 * Any other credential other than Degree
@@ -140,11 +142,6 @@ CAS requires the following legal agreements
 1. ___________________
 1. ___________________
 1. ____________________
-
-
-
-
-
 
 
 
