@@ -149,7 +149,11 @@ CAS requires the following legal agreements
 
 
 ## Schema details
-This is the JSON schema for the credential:
+The Schema is registered on the following ledgers:
+1.  ______ ledger, where the schema_id is: ______
+1.  ______ ledger, where the schema_id is: ______
+
+Schema for the Degree credential is:
 ```
 cred_type: anoncreds
 cred_protocol: v1.0
