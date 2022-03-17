@@ -10,9 +10,8 @@ This framework has been developed by the Mines Digital Trust team as an example 
 1. The standard language for this governing framework is American English. 
 
 ## Governing Authority
-**Mines Digital Trust team** is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
-> Example: [The Canadian Information Centre for International Credentials](https://www.cicic.ca/) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
-The contact for petitioners and relying parties of this GF is
+**Mining Association of Canada** is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+The contact for petitioners and relying parties of this GF is:
 * Name ___________
 * Title ____________
 * Organization ___________
