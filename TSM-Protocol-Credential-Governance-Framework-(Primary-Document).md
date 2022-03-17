@@ -56,19 +56,14 @@ The trust decisions made under this GF are the qualification and determination o
 The objective of this Governance Framework is to define the rules, requirements, processes and artifacts that enable Degree credentials to be issued to students so that students can prove their educational achievement to prospective employers and/or other interested parties. 
 
 ## Principles 
-The Principles Underlying this GF follow agreed-upon principles for the _________________
-1. Transparency
-1. Digital Sovereignty
-1. Security
-1. Confidence
-1. Synchronization
+The Principles underlying this GF are the [TSM Guiding Principles](https://mining.ca/towards-sustainable-mining/tsm-guiding-principles/)
 
 ## General Requirements
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
-* All articles concerning Degrees must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to the use of educational achievement info. 
+* All articles concerning this credential must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to the use of the credential info. 
 * All governed parties shall abide by a Code of Conduct
-* A Degree credential has **no expiration**
-* A Degree credential can be **revoked** by the issuer for any reason
+* A TSM Protocol credential is valid for three years. After three years, the credential expires.
+* A TSM Protocol credential can be **revoked** by the issuer for any reason.
 
 # Revisions
 A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
@@ -90,7 +85,7 @@ The following documents are included as appendices:
 
 # Controlled Documents
 ## Glossary
-In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+In the field of Digital Identity, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
 A GF includes a glossary that includes terms in the following three general categories
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
