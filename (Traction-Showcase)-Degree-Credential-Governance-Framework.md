@@ -1,7 +1,6 @@
 # Primary Document
 ## Introduction
-________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. 
-This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/our-work/deliverables/).
 
 ## Terminology and Notation
 [Glossary - General Trust over IP Terms](https://trustoverip.github.io/toip/glossary)
