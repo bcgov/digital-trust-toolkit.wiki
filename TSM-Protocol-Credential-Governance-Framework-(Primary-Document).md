@@ -15,7 +15,7 @@ The contact for petitioners and relying parties of this GF is:
 * Name ___________
 * Title ____________
 * Organization ___________
-* Email minesdigitaltrust@gov.bc.ca
+* Email _________
 
 ## Purpose
 This GF describes the credential used in the Traction Showcase (Alice/Faber/Acme). The credential is for describing the achievement of a student from an educational institution.
