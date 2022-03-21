@@ -1,6 +1,6 @@
 # Primary Document
 
-# Business Requirements
+## Business Requirements
 * so the verifier will receive the degree and date field values.  they do NOT get age, but know that the holder is over 18.
 
 ```
