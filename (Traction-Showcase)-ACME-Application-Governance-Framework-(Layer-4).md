@@ -31,19 +31,19 @@ The GF covers the following components:
 * Educational Institution: An organization where the applicant received educational credentials from. 
 
 ### Key Processes
-### Create Connection with Applicant
+#### Create Connection with Applicant
 1. Create Applicant record
 1. Enter the Wallet ID
 1. Click the "Send Invitation" button
 1. The Applicant will receive a request to connect in their wallet
 
-### Request Educational Credentials
+#### Request Educational Credentials
 * Once the invitation has been sent to the Applicant
 1. Select the Applicant record
 1. Click the "Request Educational Credentials" button
 1. The Applicant will receive a request to send their credetials
 
-### Review Educational Credentials
+#### Review Educational Credentials
 * Once the Applicant has sent the Education Credentials
 1. Select the Applicant record
 1. Click the "View Education Credentials" button
