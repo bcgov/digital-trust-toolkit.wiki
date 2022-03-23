@@ -58,7 +58,7 @@ The list of Trusted Issuers of the Educational Degree credential is available at
 |-------------|------------|--------|
 | Faber University | dskhfk23948 | BCovrin |
 
-### Supporting Governance Frameworks
+#### Supporting Governance Frameworks
 The ACME Corporation adheres to the following Governance Frameworks to ensure interoperability:
 * Layer 3 - [Educational Degree Credential Governance Framework] (https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase)-Degree-Credential-Governance-Framework)
 * Layer 2 - [BC Gov Traction SaaS Governance Framework] ()
