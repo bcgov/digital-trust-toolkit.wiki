@@ -54,15 +54,16 @@ The trust decisions made under this GF are the qualification and determination o
 The list of Trusted Issuers of the Educational Degree credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
 The ACME Corporation adheres to the following Governance Frameworks to ensure interoperability:
-* Layer 3 - [Education Degree Credential Governance Framework] ()
+* Layer 3 - [Educational Degree Credential Governance Framework] (https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase)-Degree-Credential-Governance-Framework)
 * Layer 2 - [BC Gov Traction SaaS Governance Framework] ()
 * Layer 1 - [sovrin Governance Framework] ()
 
 ### Out of Scope
-* Any other business processes or procedures with the ACME Recruitment application that do not use Verifiable Credential exchanges.
+* Any business processes or procedures within the ACME Recruitment application that do not use Verifiable Credential exchanges.
 
 ## Objectives 
-The objective of this Governance Framework is to define the rules, requirements, processes and artifacts that enable Degree credentials to be issued to students so that students can prove their educational achievement to prospective employers and/or other interested parties. 
+The objective of this Governance Framework is to define the rules, requirements, processes and artifacts that enable:
+* The Educational Degree Credential to be received from Applicants, so that Applicants can prove their educational achievement to ACME. 
 
 ## Principles 
 The Principles Underlying this GF follow agreed-upon principles for the _________________
@@ -74,17 +75,13 @@ The Principles Underlying this GF follow agreed-upon principles for the ________
 
 ## General Requirements
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
-* All articles concerning Degrees must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to the use of educational achievement info. 
-* All governed parties shall abide by a Code of Conduct
-* A Degree credential has **no expiration**
-* A Degree credential can be **revoked** by the issuer for any reason
+* All articles concerning Educational Degrees must remain private and not sold to third parties.
+* All governing parties shall implement responsible use policies that apply to the use of educational achievement info.
+* All Recruiters shall abide by a Code of Conduct
 
 # Revisions
 A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
-* Revisions to the GF must be approved by _________________
-* At least one public review period should be held for all versions of the GF
-* Comment period during the review process must be held during ___________
-* Late comments shall not be accepted but may be considered in the following year’s version
+* Revisions to the GF must be approved by the Governing Authority
 
 ## Schedule of Controlled Documents
 The following documents are included as appendices:
@@ -99,17 +96,17 @@ The following documents are included as appendices:
 
 # Controlled Documents
 ## Glossary
-In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+In the field of Digital Identity, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
 A GF includes a glossary that includes terms in the following three general categories
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
-1. GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page.
+1. GF Specific Terms are terms needed in the context of this GF. This is included in the __________ .
 
 ## Risk Assessment
-CAS and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
+The Governing Authority will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
 
 ## Trust Assurance and Certification
-While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, _____ has identified the following audit criteria to be assessed by an auditor
 * Availability Controls for ____________
 * Policies and controls for _______________
 * Review of background checks for_______________
@@ -117,8 +114,8 @@ While a detailed risk assessment is warranted for this GF, for the first draft o
 ## Governance Requirements
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. 
 This includes
-1. GHG Emissions Credentials based on sound data
-1. BC Policies and Regulations
+1. ________
+1. ________
 
 ## Business Requirements
 Many business requirements will frow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
@@ -140,11 +137,16 @@ The Technical policies for the Degreee GF are the following:
 1. Should ______________
 1. Must ________________
 
-1. Registered Issuers
+### Trusted Issuers
 
 | Issuer Name | Wallet DID | Ledger |
 |-------------|------------|--------|
 | Faber University | dskhfk23948 | BCovrin |
+
+### Presentation definitions
+DIF-compliant Presentation Definitions following (https://github.com/decentralized-identity/presentation-exchange) that are used are registered at the following locations:
+1.  Educational Achievement Query v1.0, where the schema_id is: ______
+1.  ______ , where the schema_id is: ______
 
 ## Information Trust Requirements
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
@@ -156,7 +158,7 @@ The members of the trust community need to mitigate against a common set of thre
 
 # Inclusion, Equity and Accessibility Requirements
 This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
-Meaningful Gift Alliance GF policies in this category are 
+Policies in this category are 
 1. ____________
 1. ____________
 1. ____________
@@ -170,13 +172,6 @@ CAS requires the following legal agreements
 
 
 
-
-
-
-## Schema details
-The Schema is registered on the following ledgers:
-1.  ______ ledger, where the schema_id is: ______
-1.  ______ ledger, where the schema_id is: ______
 
 
 
