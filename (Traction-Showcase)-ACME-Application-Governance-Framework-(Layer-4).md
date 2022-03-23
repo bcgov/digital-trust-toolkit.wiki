@@ -144,9 +144,33 @@ The Technical policies for the Degreee GF are the following:
 | Faber University | dskhfk23948 | BCovrin |
 
 ### Presentation definitions
-DIF-compliant Presentation Definitions following (https://github.com/decentralized-identity/presentation-exchange) that are used are registered at the following locations:
-1.  Educational Achievement Query v1.0, where the schema_id is: ______
-1.  ______ , where the schema_id is: ______
+DIF-compliant Presentation Definitions following (https://identity.foundation/presentation-exchange/) that are used are registered at the following locations:
+1.  Educational Achievement Query v1.0, where id is: ______ and the definition is at:
+1.  ______ , where the id is: ______ and the definition is at:
+
+#### Example Proof Request
+```
+   proof_req = {
+        "requested_attributes": [
+            {
+                "name": "degree",
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            },
+            {
+                "name": "date",
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            },
+        ],
+        "requested_predicates": [
+            {
+                "name": "age",
+                "p_type": ">",
+                "p_value": 18,
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            }
+        ],
+    }
+```
 
 ## Information Trust Requirements
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
@@ -170,31 +194,3 @@ CAS requires the following legal agreements
 1. ___________________
 1. ____________________
 
-
-
-
-
-
-### Example Proof Request
-```
-   proof_req = {
-        "requested_attributes": [
-            {
-                "name": "degree",
-                "restrictions": [{"cred_def_id": faber.cred_def_id}],
-            },
-            {
-                "name": "date",
-                "restrictions": [{"cred_def_id": faber.cred_def_id}],
-            },
-        ],
-        "requested_predicates": [
-            {
-                "name": "age",
-                "p_type": ">",
-                "p_value": 18,
-                "restrictions": [{"cred_def_id": faber.cred_def_id}],
-            }
-        ],
-    }
-```
