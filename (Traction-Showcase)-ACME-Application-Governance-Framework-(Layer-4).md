@@ -51,8 +51,14 @@ The GF covers the following components:
 
 ### Key Trust Decisions
 The trust decisions made under this GF are the qualification and determination of the Governing Authority. 
-The list of Trusted Issuers of the Educational Degree credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
+#### Trusted Issuers
+The list of Trusted Issuers of the Educational Degree credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
+| Issuer Name | Wallet DID | Ledger |
+|-------------|------------|--------|
+| Faber University | dskhfk23948 | BCovrin |
+
+### Supporting Governance Frameworks
 The ACME Corporation adheres to the following Governance Frameworks to ensure interoperability:
 * Layer 3 - [Educational Degree Credential Governance Framework] (https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase)-Degree-Credential-Governance-Framework)
 * Layer 2 - [BC Gov Traction SaaS Governance Framework] ()
@@ -136,12 +142,6 @@ The Technical policies for the Degreee GF are the following:
 1. Must go through proof testing
 1. Should ______________
 1. Must ________________
-
-### Trusted Issuers
-
-| Issuer Name | Wallet DID | Ledger |
-|-------------|------------|--------|
-| Faber University | dskhfk23948 | BCovrin |
 
 ### Presentation definitions
 DIF-compliant Presentation Definitions following (https://identity.foundation/presentation-exchange/) that are used are registered at the following locations:
