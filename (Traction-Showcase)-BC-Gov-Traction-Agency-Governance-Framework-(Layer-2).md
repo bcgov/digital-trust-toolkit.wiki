@@ -24,6 +24,10 @@ This GF describes the BC Gov Traction agency used in the Traction Showcase (Alic
 ## Scope
 The GF covers the following components:
 
-## Related Governance
-The BC Gov Traction Agency uses the following ledgers:
-* BCovrin Test (http://test.bcovrin.vonx.io/)
+## Supporting Governance Frameworks
+The BC Gov Traction Agency adheres to the following Governance Frameworks to ensure interoperability:
+
+Layer 3 - Educational Degree Credential Governance Framework
+Layer 2 - BC Gov Traction Governance Framework
+Layer 1 - BCovrin Test (http://test.bcovrin.vonx.io/)
+
