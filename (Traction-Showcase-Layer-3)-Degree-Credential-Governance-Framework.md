@@ -38,6 +38,13 @@ The following processes will participate in this GF as Governed Roles
 ### Key Trust Decisions
 The trust decisions made under this GF are the qualification and determination of Degree Credentials. 
 > Example: The list of Registered Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
+### Key Trust Decisions
+The trust decisions made under this GF are the qualification and determination of the Governing Authority. 
+
+#### Supporting Governance Frameworks
+The ACME Corporation adheres to the following Governance Frameworks to ensure interoperability:
+* Layer 2 - Any Hyperledger Aries wallet with support for Anoncreds v1.0
+* Layer 1 - Any Hyperledger Indy ledger vx.x
 
 ### Out of Scope
 * Processes used by issuers of the Degree credential
