@@ -61,7 +61,7 @@ The list of Trusted Issuers of the Educational Degree credential is available at
 #### Supporting Governance Frameworks
 The ACME Corporation adheres to the following Governance Frameworks to ensure interoperability:
 * Layer 3 - [Educational Degree Credential Governance Framework](https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase)-Degree-Credential-Governance-Framework)
-* Layer 2 - [BC Gov Traction Agency Governance Framework]()
+* Layer 2 - [BC Gov Traction Agency Governance Framework](https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase-Layer-2)-BC-Gov-Traction-Agency-Governance-Framework)
 
 ### Out of Scope
 * Any business processes or procedures within the ACME Recruitment application that do not use Verifiable Credential exchanges.
