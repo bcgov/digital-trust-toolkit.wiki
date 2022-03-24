@@ -40,7 +40,8 @@ The trust decisions made under this GF are the qualification and determination o
 > Example: The list of Registered Issuers of this credential is available at: [Directory of Educational Institutions in Canada](https://www.cicic.ca/868/search_the_directory_of_educational_institutions_in_canada.canada)
 
 ### Out of Scope
-* Any other credential other than Degree
+* Processes used by issuers of the Degree credential
+* Processes used by verifiers of the Degree credential
 
 ## Objectives 
 The objective of this Governance Framework is to define the rules, requirements, processes and artifacts that enable Degree credentials to be issued to students so that students can prove their educational achievement to prospective employers and/or other interested parties. 
@@ -98,8 +99,7 @@ While a detailed risk assessment is warranted for this GF, for the first draft o
 ## Governance Requirements
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. 
 This includes
-1. GHG Emissions Credentials based on sound data
-1. BC Policies and Regulations
+1. ???
 
 ## Business Requirements
 Many business requirements will frow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
@@ -110,8 +110,8 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 
 ## Technical Requirements
 The structure of the ToIP stack graphically illustrates that governance is only half of what is required for interoperability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
-The Technical policies for the Degreee GF are the following: 
-1. The DID for _________ must be ________-
+The Technical policies for the Degreee GF are the following:
+1. The DID for _____ must be _______
 1. The DID for __________ must be __________
 1. The Verifiable Credential format for _______ and ___________ must be 
 1. All Verifiable Presentations of _________- and _____________ must use privacy preserving standards
@@ -121,11 +121,6 @@ The Technical policies for the Degreee GF are the following:
 1. Should ______________
 1. Must ________________
 
-1. Registered Issuers
-
-| Issuer Name | Wallet DID | Ledger |
-|-------------|------------|--------|
-| Faber University | dskhfk23948 | BCovrin |
 
 ## Information Trust Requirements
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
