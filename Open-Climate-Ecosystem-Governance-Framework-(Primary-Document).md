@@ -225,7 +225,7 @@ Verifiable Scope 2 and 3 GHG Open Climate Ecosystem Governance Framework Glossar
 **Risk Assessment**
 Verifiable GHG Emissions Credentials Risk Assessment is a ______________ that assesses certain risk categories regarding the operation of the Open Climate Ecosystem and Infrastructure
 
-**Trust Assurance and Certification **
+**Trust Assurance and Certification**
 Verifiable GHG Emissions Credentials Governance Framework Trust Assurance is a spreadsheet that focuses on MUST statements within other GHG Emissions Governance documents and specifies the services/processes that will be used to evaluate compliance with these statements
 
 **Governance Requirements**
