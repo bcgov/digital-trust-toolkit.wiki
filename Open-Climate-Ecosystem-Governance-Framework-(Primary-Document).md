@@ -24,11 +24,11 @@ The **Open Climate Ecosystem**contains structural elements from the Trust over I
 
 **Requirements** include any combination of Machine-Testable Requirements and Human-Auditable Requirements. Unless otherwise stated, all Requirements MUST be expressed as defined in RFC 2119.
 
-• Mandates are Requirements that use a MUST, MUST NOT, SHALL, SHALL NOT or REQUIRED keyword.
+* Mandates are Requirements that use a MUST, MUST NOT, SHALL, SHALL NOT or REQUIRED keyword.
 
-• Recommendations are Requirements that use a SHOULD, SHOULD NOT, or RECOMMENDED keyword.
+* Recommendations are Requirements that use a SHOULD, SHOULD NOT, or RECOMMENDED keyword.
 
-• Options are Requirements that use a MAY or OPTIONAL keyword.
+* Options are Requirements that use a MAY or OPTIONAL keyword.
 
 **Machine-Testable Requirements** are those with which compliance can be verified using an automated test suite and appropriate scripting or testing software.
 
@@ -67,11 +67,11 @@ The purpose of the Open Climate Ecosystem Governance Framework is to describe th
 
 The following entities are stakeholders in the Trust Community 
 
-The Open Earth - TOIP Rules apply to all parties who become members of the Open Earth Ecosystem.
+**The Open Earth - TOIP Rules** apply to all parties who become members of the Open Earth Ecosystem.
  
 **Open Earth**- Open Earth is the Governing Authority, a research and deployment non-profit using cutting edge digital technologies and multi-stakeholder collaborations to advance open-source platforms that help increase planetary resilience.
 
-**Credential issuer **– An organization accredited by Open Earth to validate __________information and register new __________ and reference data which are sent to ______________ for inclusion in the __________
+**Credential Issuer**– An organization accredited by Open Earth to validate __________information and register new __________ and reference data which are sent to ______________ for inclusion in the __________
 
 **Legal Entity** – A legal person or structure that is organized under the laws of any jurisdiction that meet the eligibility criteria for registering for a _______________ credential
 
@@ -115,7 +115,7 @@ Enable new Use Cases
 
 ## Business Requirements - Terminology 
 
-**Identity (Authentication) **
+**Identity (Authentication)**
 
 -	Will be made up of a Verified Credential (VC) for Personal Identity. 
 -	VC Storage Location will take place on a digital Business Wallet with a secure connection. 
@@ -135,7 +135,9 @@ Enable new Use Cases
 ## Business Requirement - Open Climate and Copper Mountain 
 
 Open Climate will have a connection with ________ to facilitate interaction from a business requirement side. There is currently a business agreement between Copper Mountain Mine and Open Climate. The Business wallet will facilitate a secure connection and is a “registered business”. 
+
 Verifiable Credentials process will involve the following:
+
 (a)	Mines Act Permit Issuance 
 (b)	The ___________ profile which includes: 
 (i)	Reported __________for a Facility. 
@@ -145,6 +147,7 @@ Verifiable Credentials process will involve the following:
 (d)	A proof request only
 (e)	TSM protocol External Verification 
 (f)	Confirmation of TSM Certification Completion
+
 Both __________Emission credential and Carbon Intensity will be issued as two separate, distinct credentials by _____________. This is to mitigate data privacy concerns with reporting both measurements under one umbrella. 
 Reported ___________data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
 Open Earth will issue the Carbon Intensity Credential. This Credential will state the carbon intensity per unit of measure. The amount of carbon by weight emitted per unit of energy consumed (CO2 emissions/energy). A common measure of carbon intensity is the weight of CO2 per Btu of energy.
@@ -154,7 +157,9 @@ Open Earth will issue the Carbon Intensity Credential. This Credential will stat
 1)	User/system of business wallet initiates presentation proposal with emissions data
 2)	OC wallet auto accepts the proposal
 3)	OC reads attributable data and loads into database
+
 A mechanism will be developed to save the raw data and check the validity
+
 1.	All GHG Emissions Credentials MUST maintain an entity status of Active and a GHG registration status other than Lapsed, Retired, Duplicate, Annulled or Merged
 2.	All issuers of credentials MUST verify that a Holder’s Automatic Identifier is controlled by the holder
 3.	All _______ MUST have executed a GHG Emission issuer Qualification Agreement 
