@@ -139,14 +139,23 @@ Open Climate will have a connection with ________ to facilitate interaction from
 Verifiable Credentials process will involve the following:
 
 (a)	Mines Act Permit Issuance 
-(b)	The ___________ profile which includes: 
+
+(b)	The ___________ profile which includes:
+ 
 (i)	Reported __________for a Facility. 
+
 (ii)	Reported Scope 2 emissions for a facility. 
+
 (iii)	Carbon Intensity for a product. 
+
 (c)	Registration in the TSM Certification Program 
+
 (d)	A proof request only
+
 (e)	TSM protocol External Verification 
+
 (f)	Confirmation of TSM Certification Completion
+
 
 Both __________Emission credential and Carbon Intensity will be issued as two separate, distinct credentials by _____________. This is to mitigate data privacy concerns with reporting both measurements under one umbrella. 
 Reported ___________data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
