@@ -1,18 +1,18 @@
 ## Primary Document
-# 1.1 Introduction 
+# Introduction 
 ________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. . 
 
-## 1.2 Terminology and Notation 
+## Terminology and Notation 
 _______________________________________
 
-## 1.3 Localization 
+## Localization 
 
 
 1)	The standard language for this governing framework is American English. 
 2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
 3)	Drafts and productions of translations take place as required
 
-## 1.4 Governing Authority 
+## Governing Authority 
 
 The ____________will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 
@@ -27,41 +27,41 @@ Organization___________
 
 Email____________
 
-## 1.5 Purpose 
+## Purpose 
 
 Carbon Intensity from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable Carbon Intensity credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these CARBON INTENSITY credentials. 
 
-## 1.6 Scope 
+## Scope 
 
-## 1.6.1 Key Roles
+## Key Roles
 
 Issuers: An entity that can accurately report on Carbon Intensity
 Verifiers: An entity that can accurately attest to reported Carbon Intensity 
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
-## 1.6.2 Key Processes
+## Key Processes
 
 The following processes will participate in this GF as Governed Roles
 -	Credential Issuance: Will be made by ___________upon receiving data from Mines
 -	Verification:  The process by which __________ will verify the originator of CARBON INTENSITY credentials
 -	CARBON INTENSITY Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository
 
-## 1.6.3 Key Trust Decisions 
+## Key Trust Decisions 
 
 The trust decisions made under this GF is the qualification and determination of Carbon Intensity Credentials and the determination of Credential Issuance to ___________________.
 
-## 1.6.4 Out of Scope
+## Out of Scope
 
 -	Any other credential other than Carbon Intensity
 -	Mines operating in other provinces
 -	Evaluation of other ESG priorities
 
-## 1.7 Objectives 
+## Objectives 
 
 The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can ensure compliance with ESG frameworks on a provincial level. 
 
-## 1.8 Principles 
+## Principles 
 
 
 The Principles Underlying this GF follow agreed upon principles for the _________________
@@ -75,7 +75,7 @@ The Principles Underlying this GF follow agreed upon principles for the ________
 8)	Confidence
 9)	Synchronization
 
-## 1.9 General Requirements 
+## General Requirements 
 
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 -	All articles concerning Carbon Intensity must remain private and not sold to third parties.
@@ -84,7 +84,7 @@ The General Requirements section is reserved for policies that apply generally t
 -	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st
 -	All governed parties shall abide by a Code of Conduct
 
-# 2.0 Revisions 
+# Revisions 
 
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 -	Revisions to the GF must be approved by _________________
@@ -97,7 +97,7 @@ A key design principle of the ToIP stack model is to “design for change”. In
 1)	CAS welcomes other Governance Frameworks to leverage the CAS Ecosystem Framework but does not anticipate the need at this time to specify formal extensions from other external Governance Frameworks that will leverage the CAS Governance Framework
 2)	The Open Climate Ecosystem Framework is extended by the following internal governance framework: CAS Identifier Governance Frameworks and Carbon Intensity Credential Governance Frameworks. 
 
-## 2.1 Schedule of Controlled Documents
+## Schedule of Controlled Documents
 
 The following documents are included as appendices 
 
@@ -117,9 +117,9 @@ g)	Inclusion, Equity and Accessibility Requirements
 
 h)	Legal Agreements
 
-# 3.0 Controlled Documents
+# Controlled Documents
 
-## 3.1 Glossary 
+## Glossary 
 
 In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholder – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
 A GF includes a glossary that includes terms in the following three general categories
@@ -127,18 +127,18 @@ A GF includes a glossary that includes terms in the following three general cate
 2)	TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
 3)	GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Carbon Intensity Credential Terms Page. 
 
-## 3.2 Risk Assessment
+## Risk Assessment
 
 CAS and ______________will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
 
-## 3.3 Trust Assurance and Certification 
+## Trust Assurance and Certification 
 
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
 Availability Controls for ____________
 Policies and controls for _______________
 Review of background checks for_______________
 
-## 3.4 Governance Requirements 
+## Governance Requirements 
 
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. 
 This includes
@@ -146,7 +146,7 @@ This includes
 2)	BC Policies and Regulations
 3)	____________________________________
 
-## 3.5 Business Requirements
+## Business Requirements
 
 Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
 The Business rules for Scope 1 GHC Emissions Credential Issuance are 
@@ -154,7 +154,7 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are
 2)_______
 3)_________
 
-## 3.6 Technical Requirements
+## Technical Requirements
 
 The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility o the ToIP technology/ 
 The Technical policies for _____________  GF are the  following: 
@@ -168,7 +168,7 @@ b)	Must go through proof testing
 c)	Should ______________
 d)	Must ________________
 
-## 3.7 Information Trust Requirements 
+## Information Trust Requirements 
 
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria. 
 1)	Information security shall____________
@@ -178,7 +178,7 @@ The members of the trust community need to mitigate against a common set of thre
 5)	Information privacy shall _________________
 
 
-## 3.8 Inclusion, Equity and Accessibility Requirements
+## Inclusion, Equity and Accessibility Requirements
 
 This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
 Meaningful Gift Alliance GF policies in this category are 
@@ -186,7 +186,7 @@ Meaningful Gift Alliance GF policies in this category are
 2)	_____________
 3)	______________
 
-## 3.9 Legal Agreements 
+## Legal Agreements 
 
 Legal agreements will be drafted in accordance with CAS policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
 CAS requires the following legal agreements
