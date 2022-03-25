@@ -127,7 +127,7 @@ Enable new Use Cases
 -	The VC Storage Location will be held on the digital wallet, with the VC proof being requested by the Company’s Digital wallet. 
 -	VC Proof is provided by the personal digital wallet and the VC will be issued by the Company Digital wallet. 
 
-**Authorization **
+**Authorization**
 -	Allows a verifiable credential to a person giving them a role (such as the issuer of a permit credential). 
 -	VC will be stored on the Personal Digital Wallet, with VC Proof Requested by Line of Business Systems. 
 -	VC Proof will be provided by the digital wallet with the VC issued from a company digital wallet. 
