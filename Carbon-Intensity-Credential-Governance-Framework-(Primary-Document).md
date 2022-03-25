@@ -84,7 +84,7 @@ The General Requirements section is reserved for policies that apply generally t
 -	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st
 -	All governed parties shall abide by a Code of Conduct
 
-## 2.0 Revisions 
+# 2.0 Revisions 
 
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 -	Revisions to the GF must be approved by _________________
