@@ -17,9 +17,14 @@ https://trustoverip.github.io/toip/glossary
 
 The Climate Action Secretariat (CAS), within the BC Ministry of Environment, drives change to achieve British Columbia's Carbon Intensity reduction targets.____________will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 The contact for petitioners and relying parties of this GF is
+
+
 Name___________
+
 Title____________
+
 Organization___________
+
 Email____________
 
 ## 1.5 Purpose 
@@ -95,13 +100,21 @@ A key design principle of the ToIP stack model is to “design for change”. In
 ## 2.1 Schedule of Controlled Documents
 
 The following documents are included as appendices 
+
 a)	Glossary
+
 b)	Risk Assessment
+
 c)	Trust Assurance and Certification
+
 d)	Governance Requirements
+
 e)	Business Requirements
+
 f)	Information Trust Requirements
+
 g)	Inclusion, Equity and Accessibility Requirements
+
 h)	Legal Agreements
 
 ## 3.0 Controlled Documents
