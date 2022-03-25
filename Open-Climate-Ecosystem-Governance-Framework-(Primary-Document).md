@@ -107,10 +107,10 @@ Enable new Use Cases
 
 ## Privacy 
 
-•	Privacy and Minimal Disclosure: The Open Climate Ecosystem SHALL protect digital data to ensure the privacy of Open Climate Ecosystem Members.
-•	The Open Climate Ecosystem SHALL require members explicit intention or consent for each use of digital data. 
-•	The Open Climate Ecosystem Members SHALL enjoy all the data rights and protections provided under relevant legislation and policy. 
-•	Open Climate Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
+* Privacy and Minimal Disclosure: The Open Climate Ecosystem SHALL protect digital data to ensure the privacy of Open Climate Ecosystem Members.
+* The Open Climate Ecosystem SHALL require members explicit intention or consent for each use of digital data. 
+* The Open Climate Ecosystem Members SHALL enjoy all the data rights and protections provided under relevant legislation and policy. 
+* Open Climate Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
 
 
 ## Business Requirements - Terminology 
