@@ -117,7 +117,7 @@ g)	Inclusion, Equity and Accessibility Requirements
 
 h)	Legal Agreements
 
-## 3.0 Controlled Documents
+# 3.0 Controlled Documents
 
 ## 3.1 Glossary 
 
