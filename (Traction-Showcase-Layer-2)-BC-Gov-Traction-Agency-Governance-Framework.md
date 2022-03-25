@@ -26,8 +26,5 @@ The GF covers the following components:
 
 ## Supporting Governance Frameworks
 The BC Gov Traction Agency adheres to the following Governance Frameworks to ensure interoperability:
-
-Layer 3 - Educational Degree Credential Governance Framework
-Layer 2 - BC Gov Traction Governance Framework
-Layer 1 - BCovrin Test (http://test.bcovrin.vonx.io/)
+* Layer 1 - BCovrin Test (http://test.bcovrin.vonx.io/)
 
