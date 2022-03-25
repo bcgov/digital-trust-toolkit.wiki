@@ -179,7 +179,7 @@ A mechanism will be developed to save the raw data and check the validity
 
 ## Changing the Open Earth Rules
 
-The **__Open Climate Ecosystem Rule__**s can change for the following reasons:
+The **Open Climate Ecosystem Rules** can change for the following reasons:
 1.	Changes in laws or regulations
 2.	Changes proposed by the existing community
 3.	Changes proposed by potential new community members.
