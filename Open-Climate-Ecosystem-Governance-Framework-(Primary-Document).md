@@ -93,7 +93,7 @@ Incentivize Compliance
 Enable new Use Cases
 -	The establishment of an Open Earth Governance Framework will incentivize wider adoption of decentralized trust technology for verifiable credentials
 
-##Principles 
+## Principles 
 
 1)	Sustainability
 2)	Stewardship 
