@@ -1,10 +1,9 @@
 ## Primary Document
 ## 1.1 Introduction 
-________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. 
-This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework. 
+________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. . 
 
 ## 1.2 Terminology and Notation 
-https://trustoverip.github.io/toip/glossary
+_______________________________________
 
 ## 1.3 Localization 
 
@@ -15,7 +14,8 @@ https://trustoverip.github.io/toip/glossary
 
 ## 1.4 Governing Authority 
 
-The Climate Action Secretariat (CAS), within the BC Ministry of Environment, drives change to achieve British Columbia's Carbon Intensity reduction targets.____________will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+The ____________will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+
 The contact for petitioners and relying parties of this GF is
 
 
