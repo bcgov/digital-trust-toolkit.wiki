@@ -1,5 +1,5 @@
 ## Primary Document
-## 1.1 Introduction 
+# 1.1 Introduction 
 ________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. . 
 
 ## 1.2 Terminology and Notation 
