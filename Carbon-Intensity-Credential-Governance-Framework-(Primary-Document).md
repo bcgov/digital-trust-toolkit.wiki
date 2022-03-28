@@ -40,9 +40,12 @@ Carbon Intensity from ____________ have been unreliably accounted for using vari
 
 Issuers: An entity that can accurately report on Carbon Intensity.
 
+
 Verifiers: An entity that can accurately attest to reported Carbon Intensity. 
 
+
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+
 
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
