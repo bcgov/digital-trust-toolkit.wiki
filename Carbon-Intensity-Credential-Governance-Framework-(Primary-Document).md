@@ -88,7 +88,7 @@ The Principles Underlying this GF follow agreed upon principles for the ________
 
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 -	All articles concerning Carbon Intensity must remain private and not sold to third parties.
--	All governing parties shall implement responsible use policies that apply to CARBON INTENSITY emission recording. 
+-	All governing parties shall implement responsible use policies that apply to Carbon Intensity emission recording. 
 -	Mines must identify themselves using high assurance verifiable credentials when submitting information related to Carbon Intensity.
 -	All revised and outdated Carbon Intensity Credentials must be expunged each year form the credential repository by January 1st.
 -	All governed parties shall abide by a Code of Conduct.
