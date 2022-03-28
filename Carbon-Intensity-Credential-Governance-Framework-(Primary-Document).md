@@ -1,4 +1,4 @@
-## Primary Document
+# Primary Document
 ## Introduction 
 ________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. 
 
@@ -33,7 +33,7 @@ Carbon Intensity from ____________ have been unreliably accounted for using vari
 
 ## Scope 
 
-## Key Roles
+### Key Roles
 
 Issuers: An entity that can accurately report on Carbon Intensity.
 Verifiers: An entity that can accurately attest to reported Carbon Intensity. 
@@ -41,18 +41,18 @@ Legal Entity: A legal person or structure that is organized under the laws of an
 
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
-## Key Processes
+### Key Processes
 
 The following processes will participate in this GF as Governed Roles
 -	Credential Issuance: Will be made by ___________upon receiving data from Mines.
 -	Verification:  The process by which __________ will verify the originator of CARBON INTENSITY credentials.
 -	CARBON INTENSITY Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository.
 
-## Key Trust Decisions 
+### Key Trust Decisions 
 
 The trust decisions made under this GF is the qualification and determination of Carbon Intensity Credentials and the determination of Credential Issuance to ___________________.
 
-## Out of Scope
+### Out of Scope
 
 -	Any other credential other than Carbon Intensity
 -	Mines operating in other provinces
@@ -85,7 +85,7 @@ The General Requirements section is reserved for policies that apply generally t
 -	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st.
 -	All governed parties shall abide by a Code of Conduct.
 
-## Revisions 
+# Revisions 
 
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 -	Revisions to the GF must be approved by _________________
@@ -118,7 +118,7 @@ g)	Inclusion, Equity and Accessibility Requirements
 
 h)	Legal Agreements
 
-## Controlled Documents
+# Controlled Documents
 
 ## Glossary 
 
@@ -179,7 +179,7 @@ The members of the trust community need to mitigate against a common set of thre
 5)	Information privacy shall _________________
 
 
-## Inclusion, Equity and Accessibility Requirements
+# Inclusion, Equity and Accessibility Requirements
 
 This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
 Meaningful Gift Alliance GF policies in this category are 
