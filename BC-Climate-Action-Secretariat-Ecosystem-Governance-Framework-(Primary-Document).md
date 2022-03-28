@@ -25,7 +25,9 @@ ToIP Governance Requirements Glossary
 **Requirements** include any combination of Machine-Testable Requirements and Human-Auditable Requirements. Unless otherwise stated, all Requirements MUST be expressed as defined in RFC 2119.
 
 • Mandates are Requirements that use a MUST, MUST NOT, SHALL, SHALL NOT or REQUIRED keyword.
+
 • Recommendations are Requirements that use a SHOULD, SHOULD NOT, or RECOMMENDED keyword.
+
 • Options are Requirements that use a MAY or OPTIONAL keyword.
 
 **Machine-Testable Requirements** are those with which compliance can be verified using an automated test suite and appropriate scripting or testing software.
