@@ -112,8 +112,11 @@ Enable new Use Cases
 ## Privacy 
 
 •	Privacy and Minimal Disclosure: CAS Ecosystem SHALL protect digital data to ensure the privacy of CAS Ecosystem Members.
+
 •	The CAS Ecosystem SHALL require members explicit intention or consent for each use of digital data. 
+
 •	The CAS Ecosystem Members SHALL enjoy all the data rights and protections provided under relevant legislation and policy. 
+
 •	CAS Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
 
 
