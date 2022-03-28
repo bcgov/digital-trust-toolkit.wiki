@@ -48,8 +48,8 @@ The scope of the Ecosystem Governance Framework is to enable stakeholder to issu
 
 The following processes will participate in this GF as Governed Roles
 -	Credential Issuance: Will be made by ___________upon receiving data from Mines.
--	Verification:  The process by which __________ will verify the originator of CARBON INTENSITY credentials.
--	CARBON INTENSITY Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository.
+-	Verification:  The process by which __________ will verify the originator of Carbon Intensity credentials.
+-	Carbon Intensity Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository.
 
 ### Key Trust Decisions 
 
@@ -85,7 +85,7 @@ The General Requirements section is reserved for policies that apply generally t
 -	All articles concerning Carbon Intensity must remain private and not sold to third parties.
 -	All governing parties shall implement responsible use policies that apply to CARBON INTENSITY emission recording. 
 -	Mines must identify themselves using high assurance verifiable credentials when submitting information related to Carbon Intensity.
--	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st.
+-	All revised and outdated Carbon Intensity Credentials must be expunged each year form the credential repository by January 1st.
 -	All governed parties shall abide by a Code of Conduct.
 
 # Revisions 
