@@ -7,11 +7,12 @@ This governance document has been developed in accordance wit the ToIP’s Gover
 [Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
 
 ## Localization
-1. The standard language for this governing framework is American English. 
-1. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
+1. The standard language for this governing framework is American English.
+2. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries.
 
 ## Governing Authority
 ____________ will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+
 The contact for petitioners and relying parties of this GF is
 * Name ___________
 * Title ____________
