@@ -1,6 +1,6 @@
 # BC Climate Action Secretariat Ecosystem Governance Framework
 
-## Primary Document
+# Primary Document
 
 ## Introduction 
 
