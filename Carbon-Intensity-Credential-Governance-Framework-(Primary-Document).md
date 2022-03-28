@@ -172,7 +172,7 @@ The Technical policies for _____________  GF are the  following:
 3)	The Verifiable Credential format for _______ and ___________ must be 
 4)	All Verifiable Presentations of _________- and _____________ must use privacy preserving standards
 5)	The User interface for obtaining, processing and presenting __________ and _________ credentials
-a)	Must be translate into all human languages
+a)	Must be translated into all human languages
 b)	Must go through proof testing
 c)	Should ______________
 d)	Must ________________
