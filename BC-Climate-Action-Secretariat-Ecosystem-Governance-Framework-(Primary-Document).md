@@ -139,10 +139,10 @@ Enable new Use Cases
 -	VC will be stored on the Personal Digital Wallet, with VC Proof Requested by Line of Business Systems. 
 -	VC Proof will be provided by the digital wallet with the VC issued from a company digital wallet. 
 
-## Business Requirement - CAS and Copper Mountain 
+## Business Requirement - CAS and _____________
 
 
-CAS will have a connection with ________ to facilitate interaction from a business requirement side. There is currently a business agreement between Copper Mountain Mine and Open CAS. The Business wallet will facilitate a secure connection and is a “registered business”.  We want CAS to have a connection to __________ allowing interaction between both parties to support business requirements. 
+CAS will have a connection with ________ to facilitate interaction from a business requirement side. There is currently a business agreement between _______________ and CAS. The Business wallet will facilitate a secure connection and is a “registered business”.  We want CAS to have a connection to __________ allowing interaction between both parties to support business requirements. 
 Verifiable Credentials process will involve the following:
 (a)	Mines Act Permit Issuance 
 (b)	The ___________ profile which includes: 
