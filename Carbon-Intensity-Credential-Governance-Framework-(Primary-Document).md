@@ -167,10 +167,10 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 
 The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility o the ToIP technology/ 
 The Technical policies for _____________  GF are the  following: 
-1)	The DID for _________ must be ________-
+1)	The DID for _________ must be ________
 2)	The DID for __________ must be __________
 3)	The Verifiable Credential format for _______ and ___________ must be 
-4)	All Verifiable Presentations of _________- and _____________ must use privacy preserving standards
+4)	All Verifiable Presentations of _________ and _____________ must use privacy preserving standards
 5)	The User interface for obtaining, processing and presenting __________ and _________ credentials
 a)	Must be translated into all human languages
 b)	Must go through proof testing
