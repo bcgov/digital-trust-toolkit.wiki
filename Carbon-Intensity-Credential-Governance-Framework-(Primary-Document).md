@@ -32,7 +32,7 @@ Email____________
 
 ## Purpose 
 
-Carbon Intensity from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable Carbon Intensity credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these CARBON INTENSITY credentials. 
+Carbon Intensity from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable Carbon Intensity credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these Carbon Intensity credentials. 
 
 ## Scope 
 
