@@ -93,28 +93,33 @@ A GF includes a glossary that includes terms in the following three general cate
 1. GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page.
 
 ## Risk Assessment
+
 CAS and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
 
 ## Trust Assurance and Certification
+
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
 * Availability Controls for ____________
 * Policies and controls for _______________
 * Review of background checks for_______________
 
 ## Governance Requirements
+
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. 
 This includes
 1. GHG Emissions Credentials based on sound data
 1. BC Policies and Regulations
 
 ## Business Requirements
-Many business requirements will frow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
+
+Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
 The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 1. __________
 1. __________
 1. __________
 
 ## Technical Requirements
+
 The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
 The Technical policies for _____________  GF are the following: 
 1. The DID for _________ must be ________-
@@ -128,6 +133,7 @@ The Technical policies for _____________  GF are the following:
 1. Must ________________
 
 ## Information Trust Requirements
+
 The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria: 
 1. Information security shall____________
 1. Information availability shall ______________
@@ -136,6 +142,7 @@ The members of the trust community need to mitigate against a common set of thre
 1. Information privacy shall _________________
 
 # Inclusion, Equity and Accessibility Requirements
+
 This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
 Meaningful Gift Alliance GF policies in this category are 
 1. ____________
