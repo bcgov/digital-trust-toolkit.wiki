@@ -1,6 +1,6 @@
 ## Primary Document
 # Introduction 
-________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. . 
+________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. 
 
 ## Terminology and Notation 
 _______________________________________
@@ -9,8 +9,8 @@ _______________________________________
 
 
 1)	The standard language for this governing framework is American English. 
-2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
-3)	Drafts and productions of translations take place as required
+2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries.
+3)	Drafts and productions of translations take place as required.
 
 ## Governing Authority 
 
@@ -35,17 +35,18 @@ Carbon Intensity from ____________ have been unreliably accounted for using vari
 
 ## Key Roles
 
-Issuers: An entity that can accurately report on Carbon Intensity
-Verifiers: An entity that can accurately attest to reported Carbon Intensity 
+Issuers: An entity that can accurately report on Carbon Intensity.
+Verifiers: An entity that can accurately attest to reported Carbon Intensity. 
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
 ## Key Processes
 
 The following processes will participate in this GF as Governed Roles
--	Credential Issuance: Will be made by ___________upon receiving data from Mines
--	Verification:  The process by which __________ will verify the originator of CARBON INTENSITY credentials
--	CARBON INTENSITY Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository
+-	Credential Issuance: Will be made by ___________upon receiving data from Mines.
+-	Verification:  The process by which __________ will verify the originator of CARBON INTENSITY credentials.
+-	CARBON INTENSITY Receipt: Process whereby Carbon Intensity credentials of subject mines will be collected by the repository.
 
 ## Key Trust Decisions 
 
@@ -80,9 +81,9 @@ The Principles Underlying this GF follow agreed upon principles for the ________
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 -	All articles concerning Carbon Intensity must remain private and not sold to third parties.
 -	All governing parties shall implement responsible use policies that apply to CARBON INTENSITY emission recording. 
--	Mines must identify themselves using high assurance verifiable credentials when submitting information related to Carbon Intensity
--	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st
--	All governed parties shall abide by a Code of Conduct
+-	Mines must identify themselves using high assurance verifiable credentials when submitting information related to Carbon Intensity.
+-	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st.
+-	All governed parties shall abide by a Code of Conduct.
 
 # Revisions 
 
@@ -94,8 +95,8 @@ A key design principle of the ToIP stack model is to “design for change”. In
 
 ## Extensions 
 
-1)	CAS welcomes other Governance Frameworks to leverage the CAS Ecosystem Framework but does not anticipate the need at this time to specify formal extensions from other external Governance Frameworks that will leverage the CAS Governance Framework
-2)	The Open Climate Ecosystem Framework is extended by the following internal governance framework: CAS Identifier Governance Frameworks and Carbon Intensity Credential Governance Frameworks. 
+1)	__________ welcomes other Governance Frameworks to leverage the _________ Ecosystem Framework but does not anticipate the need at this time to specify formal extensions from other external Governance Frameworks that will leverage the ____________ Governance Framework.
+2)	The Open Climate Ecosystem Framework is extended by the following internal governance framework: _______Identifier Governance Frameworks and Carbon Intensity Credential Governance Frameworks. 
 
 ## Schedule of Controlled Documents
 
@@ -122,18 +123,18 @@ h)	Legal Agreements
 ## Glossary 
 
 In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholder – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
-A GF includes a glossary that includes terms in the following three general categories
-1)	TOIP Core Terms that describe the common components of the TOIP model
+A GF includes a glossary that includes terms in the following three general categories.
+1)	TOIP Core Terms that describe the common components of the TOIP model.
 2)	TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
-3)	GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Carbon Intensity Credential Terms Page. 
+3)	GF Specific Terms are terms needed in the context of this GF. This is included in the _________ Scope 1 GHC Carbon Intensity Credential Terms Page. 
 
 ## Risk Assessment
 
-CAS and ______________will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
+__________ and ______________will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
 
 ## Trust Assurance and Certification 
 
-While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, _________ has identified the following audit criteria to be assessed by an auditor.
 Availability Controls for ____________
 Policies and controls for _______________
 Review of background checks for_______________
@@ -149,7 +150,7 @@ This includes
 ## Business Requirements
 
 Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
-The Business rules for Scope 1 GHC Emissions Credential Issuance are 
+The Business rules for Scope 1 GHC Emissions Credential Issuance are: 
 1)__________
 2)_______
 3)_________
@@ -188,8 +189,8 @@ Meaningful Gift Alliance GF policies in this category are
 
 ## Legal Agreements 
 
-Legal agreements will be drafted in accordance with CAS policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
-CAS requires the following legal agreements
+Legal agreements will be drafted in accordance with __________ policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
+_________ requires the following legal agreements:
 ___________________
 ___________________
 ____________________
