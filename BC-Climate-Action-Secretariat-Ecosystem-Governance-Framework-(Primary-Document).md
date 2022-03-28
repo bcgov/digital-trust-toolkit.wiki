@@ -122,7 +122,7 @@ Enable new Use Cases
 
 ## Business Requirements - Terminology 
 
-**Identity (Authentication) **
+**Identity (Authentication)**
 
 -	Will be made up of a Verified Credential (VC) for Personal Identity. 
 -	VC Storage Location will take place on a digital Business Wallet with a secure connection. 
