@@ -121,7 +121,7 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 
 ## Technical Requirements
 
-The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
+The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half is technical interoperability. This is the responsibility of the ToIP technology.
 The Technical policies for _____________  GF are the following: 
 1. The DID for _________ must be ________-
 1. The DID for __________ must be __________
