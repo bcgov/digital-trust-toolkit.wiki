@@ -1,5 +1,5 @@
 ## Primary Document
-# Introduction 
+## Introduction 
 ________________will be involved in the development of Verifiable Credentials. _____________ will work in partnership with ____________________ Ecosystem to issue this governance framework. 
 
 ## Terminology and Notation 
@@ -85,7 +85,7 @@ The General Requirements section is reserved for policies that apply generally t
 -	All revised and outdated CARBON INTENSITY Credentials must be expunged each year form the credential repository by January 1st.
 -	All governed parties shall abide by a Code of Conduct.
 
-# Revisions 
+## Revisions 
 
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 -	Revisions to the GF must be approved by _________________
@@ -118,7 +118,7 @@ g)	Inclusion, Equity and Accessibility Requirements
 
 h)	Legal Agreements
 
-# Controlled Documents
+## Controlled Documents
 
 ## Glossary 
 
