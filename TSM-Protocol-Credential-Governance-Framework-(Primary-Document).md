@@ -43,10 +43,6 @@ Verifiers: An entity that can accurately attest to reported TSM performance indi
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
-### 1.6.2 Key Stakeholders
-* MAC (Issuer): Issues TSM Certificate
-* Mitsubishi: (Holder): Shares ESG data for and assess their TSM performance indicators
-* PwC: (Verifier): Conduct Audits of Mits’ TSM performance indicators
 ### 1.6.3 Key Processes
 The following processes will participate in this GF as Governed Roles
 * Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
