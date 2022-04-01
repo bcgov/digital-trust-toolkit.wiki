@@ -115,6 +115,12 @@ The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 1. __________
 1. __________
 
+Attribute 1 - Institution Name: string - must be coded from DLI list
+Attribute 2 - Institution DID: string
+Attribute 3 - Degree Name: string - must be coded from CICDC
+
+
+
 ## Technical Requirements
 The structure of the ToIP stack graphically illustrates that governance is only half of what is required for interoperability within and between trust communities. The other half s technical interoperability. This is the responsibility of the ToIP technology.
 The Technical policies for the Degreee GF are the following:
