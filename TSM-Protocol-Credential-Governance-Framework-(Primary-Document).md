@@ -46,15 +46,22 @@ A detailed description of the protocols can be accessed at: mining.ca. A primer 
 
 ### 1.6 Scope
 ### 1.6.1 Key Roles
+
 Issuers: An entity that can accurately report on its TSM performance indicators, which consisting of ESG data
+
 Verifiers: An entity that can accurately attest to reported TSM performance indicators 
+
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
 ### 1.6.3 Key Processes
 The following processes will participate in this GF as Governed Roles
+
 * Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
+
 * Verification:  The process by which PwC will verify the originator of TSM credentials
+
 * TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
 
 #### 1.6.3 Key Trust Decisions 
@@ -69,12 +76,19 @@ The objective of this Governance Framework are to define the rules, requirements
 
 ### 1.8 Principles 
 TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which all participating members must commit to. These [Guiding Principles](https://mining.ca/download/36658/), address the expectation of its members towards adopting social, economic and environmental practices that align with the priorities and values of their communities of interest.
+
 ## 1.9 General Requirements
+
 All members of MAC must adhere to the TSM reporting requirements:
+
 * Self assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement is allowed to high TSM performers and describe in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under section “Optional Reporting and Verification Process”)
+
 * Every three years, a Verification Service Provider (VSP) critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP is provided [here](www.mining.ca/towardssustainable-mining)
+
 * In the year of external verification, a company’s CEO, or equivalent, is required to submit a letter to MAC that confirms the external verification has been conducted in accordance with the Terms of Reference for VSPs.
+
 * Each year, MAC’s independent COI Panel selects a sample of companies to present and discuss their TSM results
+
 * Each member assigns a senior employee as an Initiative Leader. This person is responsible for coordinating and leading implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
 
 ## 2.0 Revisions
@@ -87,25 +101,42 @@ A key design principle of the ToIP stack model is to “design for change”. In
 ### Extensions
 
 Changes to the TSM systems must be accepted by MAC Board of Directors. The process of developing a framework includes meetings and discussions with member companies. The TSM Governance Team reviews any recommended changes to TSM protocols before they are presented to the MAC Board of Directors. All changes are approved by the Board before implementation.
+
 ##2.1 Schedule of Controlled Documents
+
 The following documents are included as appendices 
+
 a)	Glossary
+
 b)	Risk Assessment
+
 c)	Trust Assurance and Certification
+
 d)	Governance Requirements
+
 e)	Business Requirements
+
 f)	Information Trust Requirements
+
 g)	Inclusion, Equity and Accessibility Requirements
+
 h)	Legal Agreements
+
  
 ## 3.0 Controlled Documents 
 
 ### 3.1 Glossary
 
 In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholder – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+
 A GF includes a glossary that includes terms in the following three general categories
+
 1)	TOIP Core Terms that describe the common components of the TOIP model
+
 2)	TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
+
 3)	GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page. 
+
+
 
 
