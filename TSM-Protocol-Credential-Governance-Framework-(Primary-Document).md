@@ -56,12 +56,14 @@ The following processes will participate in this GF as Governed Roles
 * Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
 * Verification:  The process by which PwC will verify the originator of TSM credentials
 * TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
-#### 1.6.3 Key Trust Decisions > (Maybe evaluate if this belongs here)
+
+#### 1.6.3 Key Trust Decisions 
 The trust decisions made under this GF is the qualification and determination the score of TSM performance indicator and the determination of Credential Issuance to ___________________.
+
 #### 1.6.4 Out Of Scope
-* Any other credential other than GHG emissions
-* Mines operating in other provinces
-* Evaluation of other ESG priorities
+* Indicators not included in the TSM protocol
+* Credentials issued by other authorities
+
 ### 1.7 Objectives 
 The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ ESG performance on a provincial level. 
 
