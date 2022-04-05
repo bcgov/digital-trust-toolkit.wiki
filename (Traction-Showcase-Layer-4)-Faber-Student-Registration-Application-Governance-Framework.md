@@ -1,5 +1,6 @@
 # Primary Document
 ## Introduction
+### Acknowledgements
 This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
 This framework has been developed by the Mines Digital Trust team as an example Layer 4 governance framework for the Traction Showcase example (Alice/Faber/Acme).
 
@@ -18,12 +19,17 @@ The contact for petitioners and relying parties of this GF is
 * Organization ___________
 * Email minesdigitaltrust@gov.bc.ca
 
+This governance framework will be found at <insert publicly accessible website dedicated to the GF ("GF website")>. This GF website includes the following:
+* HTML versions of all documents in the GF.
+* PDF versions of all documents in the GF.
+
+
 ## Purpose
 This GF describes the Faber Student Registration Application used in the Traction Showcase (Alice/Faber/Acme). 
 This GF outlines all Verifiable Credentials exchanges that have been integrated with the Faber Student Registration Application. 
 
 ## Scope
-The GF covers the following components:
+The following defines the included (and excluded) set of components of the governance framework
 
 ### Key Roles
 * Registrar: A primary user of the Faber Student Registration Application. This person manages student records and issues educational credentials to students. 
