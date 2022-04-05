@@ -79,9 +79,19 @@ The General Requirements section is reserved for policies that apply generally t
 * All governing parties shall implement responsible use policies that apply to the use of educational achievement info.
 * All Recruiters shall abide by a Code of Conduct
 
-# Revisions  (TODO)
-A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
-* Revisions to the GF must be approved by the Governing Authority
+# Revisions
+This Governance Framework Primary Document and the Controlled Documents listed in the Schedule of Controlled Documents (see 1.12) SHALL be revised from time to time as the trust community’s infrastructure grows and evolves. The policies in this section govern this process.
+The following requirements apply to governing revisions to this GF:
+1. The governing authority MUST establish a secure document repository to store and control access to governance documents.
+1. The governing authority MUST establish a revision process to enact changes to governance documents.
+1. All Governance Framework documents MAY be revised to add non-normative content, such as references to appendices, white papers, or other explanatory materials, without triggering a formal revision review process.  
+1. Revisions to the GF Primary Document and Controlled Documents MUST respect the Purpose and Guiding Principles.
+1. The commencement of any revision process MUST be publicly announced by the Governing Authority no later than the time of commencement.  
+1. Participation in the revision process MUST be available to all members of the trust community. 
+1. Proposed revisions MUST be publicly announced by the governing authority and subject to a minimum <insert day> day public review period following the announcement. 
+1. Revisions MUST be approved by a <insert majority, supermajority or other> vote of at least <insert vote percentage (e.g. two-thirds)> of the governing authority committee after the conclusion of the public review period and before the revision takes effect.
+1. The list of Schedule of Controlled Documents, as well as each Controlled Document on that list, MAY be revised independently from the GF Primary Document. 
+1. <List others>
 
 ## Schedule of Controlled Documents
 The following documents are included as appendices:
