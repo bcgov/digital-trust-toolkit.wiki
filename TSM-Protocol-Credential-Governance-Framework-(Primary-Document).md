@@ -1,13 +1,21 @@
 ## Introduction:
-TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators design to measure a company’s performance in key environmental and social areas listed as three pillars: Communities and People, Environmental Stewardship, and energy efficiency. Groups within the Mining Association of Canada (MAC) issues and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
+TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. Mining Association of Canada (MAC) members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
+
+
 ### 1.2. Terminology and Notation
+
 [Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
+
+
 ### 1.3 Localization
 1)	The standard language for this governing framework is American English. 
 2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
 3)	Drafts and productions of translations take place as required
 
 ### 1.4 Governing Authority
+
+The TSM initiative will issue Verifiable Credentials to (Mines operating in BC?______________. _________ (TSM?) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework
+
 The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance: 
 * The **TSM governance Team** is a subcommittee of the MAC Board of Directors. This group is responsible for providing strategic direction on all matters related to TSM and making recommendations to the Board on proposed changes to the program.  
 * The **MAC Board of Directors** sets the overall objective and recommends changes. 
@@ -29,7 +37,7 @@ This GF describes the credential for the TSM Protocol which covers performance i
 * Climate Change Protocol
 * Crisis Management Protocol
 * Indigenous and Community Relationships Protocol
-* Prevention of Child and Forced Labour Protocol
+* Prevention of Child and Forced Labor Protocol
 * Safety and Health Protocol
 * Tailings Management Protocol
 * Water Stewardship Protocol
