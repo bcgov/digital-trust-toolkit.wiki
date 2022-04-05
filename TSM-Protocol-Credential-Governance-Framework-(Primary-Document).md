@@ -20,8 +20,11 @@ These areas area listed as three pillars: Communities and People, Environmental 
 The TSM initiative will issue Verifiable Credentials to (Mines operating in BC?______________. _________ (TSM?) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework
 
 The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance: 
+
 * The **TSM governance Team** is a subcommittee of the MAC Board of Directors. This group is responsible for providing strategic direction on all matters related to TSM and making recommendations to the Board on proposed changes to the program.  
+
 * The **MAC Board of Directors** sets the overall objective and recommends changes. 
+
 * The **TSM Initiative Leaders** is an assigned senior employee responsible for coordinating and leading implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative. 
 
 The contact for the TSM Governance Team and relying parties of this GF is
