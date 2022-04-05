@@ -1,5 +1,8 @@
 ## Introduction:
-TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. Mining Association of Canada (MAC) members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
+
+TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. 
+
+These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. Mining Association of Canada (MAC) members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
 
 
 ### 1.2. Terminology and Notation
