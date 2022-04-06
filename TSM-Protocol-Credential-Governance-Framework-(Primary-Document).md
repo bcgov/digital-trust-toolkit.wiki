@@ -40,7 +40,7 @@ Organization___________
 Email____________
 	
 ## Purpose
-This GF describes the credential for the TSM Protocol which covers performance indicators the following areas:
+This GF describes the credential for the TSM Protocol which covers performance indicators in the following areas:
 * Biodiversity Conservation Management Protocol
 * Climate Change Protocol
 * Crisis Management Protocol
