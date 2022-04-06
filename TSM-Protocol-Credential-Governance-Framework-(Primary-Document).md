@@ -7,17 +7,17 @@ TSM will be involved in the development of Verifiable Credentials that will be a
 These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. The Mining association of Canada (MAC) is the governing authority. As the governing authority, MAC will verify through determining how mines score under specific criteria. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
 
 
-### Terminology and Notation
+## Terminology and Notation
 
 [Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
 
 
-### Localization
+## Localization
 1)	The standard language for this governing framework is American English. 
 2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
 3)	Drafts and productions of translations take place as required
 
-### Governing Authority
+## Governing Authority
 
 The TSM initiative will issue Verifiable Credentials. As the governing authority, MAC will issue and verify credentials to mines operating in BC. MAC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework. 
 
@@ -39,7 +39,7 @@ Organization___________
 
 Email____________
 	
-### Purpose
+## Purpose
 This GF describes the credential for the TSM Protocol which covers performance indicators the following areas:
 * Biodiversity Conservation Management Protocol
 * Climate Change Protocol
@@ -52,7 +52,8 @@ This GF describes the credential for the TSM Protocol which covers performance i
 
 A detailed description of the protocols can be accessed at: mining.ca. A primer on TSM Protocols is available [here](https://mining.ca/resources/guides-manuals/tsm-101-a-primer/). TSM credential is a combination of pass/fail scores and letter grades ranging from Level C to Level AAA. This GF outlines all rules associated with governance, issuance, verification, and revocation of the TSM credential
 
-### Scope
+## Scope
+
 ### Key Roles
 
 Issuers: An entity that can accurately report on its TSM performance indicators, which consisting of ESG data
@@ -72,17 +73,17 @@ The following processes will participate in this GF as Governed Roles
 
 * TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
 
-#### Key Trust Decisions 
+### Key Trust Decisions 
 The trust decisions made under this GF is the qualification and determination the score of TSM performance indicator and the determination of Credential Issuance to ___________________.
 
-#### Out Of Scope
+### Out Of Scope
 * Indicators not included in the TSM protocol
 * Credentials issued by other authorities
 
-### Objectives 
+## Objectives 
 The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ ESG performance on a provincial level. 
 
-### Principles 
+## Principles 
 TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which all participating members must commit to. These [Guiding Principles](https://mining.ca/download/36658/), address the expectation of its members towards adopting social, economic and environmental practices that align with the priorities and values of their communities of interest.
 
 ## General Requirements
@@ -106,14 +107,14 @@ The General Requirements section is reserved for policies that apply generally t
 * All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
 * All governed parties shall abide by a Code of Conduct
 
-## Revisions
+# Revisions
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 * Revisions to the GF must be approved by _________________
 * At least one public review period should be held for all versions of the GF
 * Comment period during the review process must be held during ___________
 * Late comments shall not be accepted but may be considered in the following year’s version
 
-### Extensions
+## Extensions
 
 Changes to the TSM systems must be accepted by MAC Board of Directors. The process of developing a framework includes meetings and discussions with member companies. The TSM Governance Team reviews any recommended changes to TSM protocols before they are presented to the MAC Board of Directors. All changes are approved by the Board before implementation.
 
@@ -156,7 +157,7 @@ A GF includes a glossary that includes terms in the following three general cate
 
 MAC will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc.
 
-## Trust Assurance and Certification 
+### Trust Assurance and Certification 
 
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
 
@@ -164,7 +165,7 @@ Availability Controls for ____________
 Policies and controls for _______________
 Review of background checks for_______________
 
-## Business Requirements
+### Business Requirements
 
 Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. The Business rules for TSM Protocol Credential Issuance are:
 
