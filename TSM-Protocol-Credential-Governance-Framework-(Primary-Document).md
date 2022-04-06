@@ -2,7 +2,7 @@
 
 TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. 
 
-TSM will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. TSM will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+TSM will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. TSM will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
 These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. The Mining association of Canada (MAC) is the governing authority. As the governing authority, MAC will verify through determining how mines score under specific criteria. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
 
