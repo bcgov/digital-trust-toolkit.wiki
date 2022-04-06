@@ -148,7 +148,7 @@ The members of the trust community need to mitigate against a common set of thre
 # Inclusion, Equity and Accessibility Requirements
 
 This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. 
-Meaningful Gift Alliance GF policies in this category are 
+Scope 1 GHG Emissions Credentials GF policies in this category are 
 1. ____________
 1. ____________
 1. ____________
