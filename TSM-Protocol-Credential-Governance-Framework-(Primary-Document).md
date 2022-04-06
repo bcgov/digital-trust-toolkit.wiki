@@ -2,7 +2,9 @@
 
 TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. 
 
-These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. Mining Association of Canada (MAC) members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
+TSM will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. TSM will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. This governance document has been developed in accordance wit the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+
+These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. The Mining association of Canada (MAC) is the governing authority. As the governing authority, MAC will verify through determining how mines score under specific criteria. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
 
 
 ### 1.2. Terminology and Notation
@@ -17,7 +19,7 @@ These areas area listed as three pillars: Communities and People, Environmental 
 
 ### 1.4 Governing Authority
 
-The TSM initiative will issue Verifiable Credentials to (Mines operating in BC?______________. _________ (TSM?) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework
+The TSM initiative will issue Verifiable Credentials. As the governing authority, MAC will issue and verify credentials to mines operating in BC. MAC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework. 
 
 The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance: 
 
@@ -97,6 +99,13 @@ All members of MAC must adhere to the TSM reporting requirements:
 
 * Each member assigns a senior employee as an Initiative Leader. This person is responsible for coordinating and leading implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
 
+The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document.
+
+* All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording.
+* Mines must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
+* All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
+* All governed parties shall abide by a Code of Conduct
+
 ## 2.0 Revisions
 A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 * Revisions to the GF must be approved by _________________
@@ -143,6 +152,65 @@ A GF includes a glossary that includes terms in the following three general cate
 
 3)	GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page. 
 
+### Risk Assessment 
+
+MAC will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc.
+
+## Trust Assurance and Certification 
+
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+
+Availability Controls for ____________
+Policies and controls for _______________
+Review of background checks for_______________
+
+## Business Requirements
+
+Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. The Business rules for TSM Protocol Credential Issuance are:
+
+1)___________________________
+2)___________________________
+3)___________________________
+
+## Technical Requirements
+
+The structure of the ToIP stack graphically illustrates that governance is only half of what is required for inter-operability within and between trust communities. The other half is technical interoperability. This is the responsibility of the ToIP technology. The Technical policies for TSM GF are the following:
+
+1) The DID for _______ must be ____________
+2) The DID for ___________ must be _______________
+3) The Verifiable Credential format for ______ and _______ must be _____________
+4) All Verifiable Presentations of _____________ and ___________ must use privacy preserving standards
+5) The User interface for obtaining process and presenting ____________ and ____________ credentials
+6) Must be translated into all human languages
+7) Must go through proof testing
+8) Should ____________
+9) Should ____________
+
+## Information Trust Requirements 
+
+The members of the trust community need to mitigate against a common set of threats that could impact members. ___________ will adopt the following information trust policies, across the five Trust Services Criteria:
+
+1) Information security shall________________
+2) Information availability shall ____________
+3) Information process integrity shall _____________
+4) Information confidentiality shall _____________
+5) Information privacy shall _____________
+
+### Inclusion, Equity and Accessibility Requirements
+
+This final category of requirements is especially important for digital trust communities – important enough that this category of controlled document is REQUIRED in a ToIP – compliant GF. TSM Protocol Credentials in this category
+
+1) ________________________
+2) ________________________
+3) ________________________
+
+### Legal Agreements
+
+Legal agreements will be drafted in accordance with TSM policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. TSM requires the following legal agreements
+
+1)________________________
+2)________________________
+3)________________________
 
 
 
