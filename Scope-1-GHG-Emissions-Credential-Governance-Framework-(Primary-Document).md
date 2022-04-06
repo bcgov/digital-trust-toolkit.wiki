@@ -36,8 +36,11 @@ The scope of the Ecosystem Governance Framework is to enable stakeholder to issu
 
 ### Key Processes
 The following processes will participate in this GF as Governed Roles
+
 * Credential Issuance: Will be made by ___________ upon receiving data from Mines
+
 * Verification:  The process by which __________ will verify the originator of GHG credentials
+
 * GHG Receipt: Process whereby GHG emissions credentials of subject mines will be collected by the repository
 
 ### Key Trust Decisions
