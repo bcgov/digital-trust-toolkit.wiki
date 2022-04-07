@@ -1,10 +1,10 @@
 ## Introduction:
 
-TSM is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. 
+Towards Sustainable Mining (TSM) is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. The Mining Association of Canada (MAC) will be acting as a governing authority.
 
-TSM will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. TSM will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+MAC will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. MAC will work in partnership ToIP Ecosystem to develop this governance framework. This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
-These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. The Mining association of Canada (MAC) is the governing authority. As the governing authority, MAC will verify through determining how mines score under specific criteria. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirements. 
+These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirement that will be used by the MAC. 
 
 
 ## Terminology and Notation
@@ -19,7 +19,7 @@ These areas area listed as three pillars: Communities and People, Environmental 
 
 ## Governing Authority
 
-The TSM initiative will issue Verifiable Credentials. As the governing authority, MAC will issue and verify credentials to mines operating in BC. MAC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework. 
+MAC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework. 
 
 The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance: 
 
@@ -54,9 +54,11 @@ A detailed description of the protocols can be accessed at: mining.ca. A primer 
 
 ## Scope
 
+This GF covers the following components:
+
 ### Key Roles
 
-Issuers: An entity that can accurately report on its TSM performance indicators, which consisting of ESG data
+Issuers: An entity that can accurately report on its TSM performance indicators
 
 Verifiers: An entity that can accurately attest to reported TSM performance indicators 
 
@@ -69,7 +71,7 @@ The following processes will participate in this GF as Governed Roles
 
 * Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
 
-* Verification:  The process by which PwC will verify the originator of TSM credentials
+* Verification:  The process by which _________ will verify the originator of TSM credentials
 
 * TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
 
@@ -79,9 +81,10 @@ The trust decisions made under this GF is the qualification and determination th
 ### Out Of Scope
 * Indicators not included in the TSM protocol
 * Credentials issued by other authorities
+* Evaluation of other priorities
 
 ## Objectives 
-The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ ESG performance on a provincial level. 
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ performance on a provincial level. 
 
 ## Principles 
 TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which all participating members must commit to. These [Guiding Principles](https://mining.ca/download/36658/), address the expectation of its members towards adopting social, economic and environmental practices that align with the priorities and values of their communities of interest.
@@ -90,7 +93,7 @@ TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which 
 
 All members of MAC must adhere to the TSM reporting requirements:
 
-* Self assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement is allowed to high TSM performers and describe in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under section “Optional Reporting and Verification Process”)
+* Self assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement are offered to high TSM performers and described in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under the section labeled “Optional Reporting and Verification Process”)
 
 * Every three years, a Verification Service Provider (VSP) critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP is provided [here](www.mining.ca/towardssustainable-mining)
 
@@ -159,11 +162,18 @@ MAC will develop strategies to mitigate risk. There are risks associated with es
 
 ### Trust Assurance and Certification 
 
-While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, MAC has identified the following audit criteria to be assessed by an auditor
 
 Availability Controls for ____________
 Policies and controls for _______________
 Review of background checks for_______________
+
+### Governance Requirements
+
+Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. This includes
+
+1. TSM Credentials base don sound data
+2. Policies and Regulations
 
 ### Business Requirements
 
