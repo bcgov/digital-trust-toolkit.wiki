@@ -1,13 +1,13 @@
 # Primary Document
 ## Introduction
-This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
-This framework has been developed by the Mines Digital Trust team as an example Layer 4 governance framework for the Traction Showcase example (Alice/Faber/Acme).
+This governance document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
+This governance document has been developed by the Mines Digital Trust team as an example Layer 4 governance document for the Traction Showcase example (Alice/Faber/Acme).
 
 ## Terminology and Notation
 [Glossary - General Trust over IP Terms](https://trustoverip.github.io/toip/glossary)
 
 ## Localization
-1. The standard language for this governing framework is American English. 
+1. The standard language for this document is American English. 
 
 ## Governing Authority
 **ACME Corporation** is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
@@ -19,8 +19,8 @@ The contact for petitioners and relying parties of this GF is
 * Email minesdigitaltrust@gov.bc.ca
 
 ## Purpose
-This GF describes the ACME Recruitment application used in the Traction Showcase (Alice/Faber/Acme). ACME Recruitment application is an instance of "Lucas tech".
-This GF outlines all Verifiable Credentials exchanges that have been integrated with the ACME Recruitment application. 
+This governance document outlines all Verifiable Credentials exchanges that have been integrated with the ACME Recruitment application. Note that the ACME Recruitment application is a demonstration integration in the Traction Showcase (Alice/Faber/Acme).
+ACME Recruitment is a web application used for managing the intake of job applicants to ACME corporation. The Educational Degree Credential (and potentially other credentials in the future) are verified during the processing of background checks on applicants.
 
 ## Scope
 The GF covers the following components:
@@ -28,7 +28,7 @@ The GF covers the following components:
 ### Key Roles
 * Recruiter: A primary user of the ACME Recruitment application. This person connects to applicants and requests education credentials from applicants. 
 * Applicant: A person who has applied for a job with ACME Corp.
-* Educational Institution: An organization where the applicant received educational credentials from. 
+* Educational Institution: An organization where the applicant received educational credentials from.
 
 ### Key Processes
 #### Create Connection with Applicant
@@ -41,7 +41,7 @@ The GF covers the following components:
 * Once the invitation has been sent to the Applicant
 1. Select the Applicant record
 1. Click the "Request Educational Credentials" button
-1. The Applicant will receive a request to send their credetials
+1. The Applicant will receive a request to send their credentials
 
 #### Review Educational Credentials
 * Once the Applicant has sent the Education Credentials
@@ -78,6 +78,8 @@ The Principles Underlying this GF follow agreed-upon principles for the ________
 1. Confidence
 1. Synchronization
 
+[TODO] - Need to add a section around data privacy and management, something around only requesting minimal data, data is stored in a secure database, data transfers are encrypted
+
 ## General Requirements
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 * All articles concerning Educational Degrees must remain private and not sold to third parties.
@@ -86,7 +88,8 @@ The General Requirements section is reserved for policies that apply generally t
 
 # Revisions
 A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
-* Revisions to the GF must be approved by the Governing Authority
+* Revisions to the governance document must be approved by the Governing Authority
+* Any revisions to the governance document must be communicated on the ACME Recruitment website (where applicant's initiate applications)
 
 ## Schedule of Controlled Documents
 The following documents are included as appendices:
