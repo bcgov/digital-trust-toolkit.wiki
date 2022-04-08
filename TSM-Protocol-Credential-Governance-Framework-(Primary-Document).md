@@ -1,10 +1,10 @@
 ## Introduction:
 
-Towards Sustainable Mining (TSM) is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas. The Mining Association of Canada (MAC) will be acting as a governing authority.
+Towards Sustainable Mining (TSM) is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas.
 
-MAC will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. MAC will work in partnership ToIP Ecosystem to develop this governance framework. This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
-These areas area listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and its requirement that will be used by the MAC. 
+These areas are listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and the requirement that will be used by the MAC.
 
 
 ## Terminology and Notation
@@ -13,9 +13,9 @@ These areas area listed as three pillars: Communities and People, Environmental 
 
 
 ## Localization
-1)	The standard language for this governing framework is American English. 
-2)	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
-3)	Drafts and productions of translations take place as required
+1. The standard language for this governing framework is American English. 
+1. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
+1. Drafts and productions of translations take place as required
 
 ## Governing Authority
 
@@ -27,7 +27,7 @@ The ongoing development and evolution of TSM is also supported by the Committee 
 
 * The **MAC Board of Directors** sets the overall objective and recommends changes. 
 
-* The **TSM Initiative Leaders** is an assigned senior employee responsible for coordinating and leading implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative. 
+* The **TSM Initiative Leaders** is an assigned senior employee responsible for coordinating and leading the implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative. 
 
 The contact for the TSM Governance Team and relying parties of this GF is
 
@@ -59,20 +59,14 @@ This GF covers the following components:
 ### Key Roles
 
 Issuers: An entity that can accurately report on its TSM performance indicators
-
 Verifiers: An entity that can accurately attest to reported TSM performance indicators 
-
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
-
-The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify ________ Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
 ### Key Processes
 The following processes will participate in this GF as Governed Roles
 
 * Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
-
 * Verification:  The process by which _________ will verify the originator of TSM credentials
-
 * TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
 
 ### Key Trust Decisions 
@@ -93,7 +87,7 @@ TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which 
 
 All members of MAC must adhere to the TSM reporting requirements:
 
-* Self assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement are offered to high TSM performers and described in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under the section labeled “Optional Reporting and Verification Process”)
+* Self-assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement are offered to high TSM performers and described in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under the section labelled “Optional Reporting and Verification Process”)
 
 * Every three years, a Verification Service Provider (VSP) critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP is provided [here](www.mining.ca/towardssustainable-mining)
 
@@ -101,7 +95,7 @@ All members of MAC must adhere to the TSM reporting requirements:
 
 * Each year, MAC’s independent COI Panel selects a sample of companies to present and discuss their TSM results
 
-* Each member assigns a senior employee as an Initiative Leader. This person is responsible for coordinating and leading implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
+* Each member assigns a senior employee as an Initiative Leader. This person is responsible for coordinating and leading the implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
 
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document.
 
@@ -111,7 +105,7 @@ The General Requirements section is reserved for policies that apply generally t
 * All governed parties shall abide by a Code of Conduct
 
 # Revisions
-A key design principle of the ToIP stack model is to “design for change”. In most cases GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
+A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
 * Revisions to the GF must be approved by _________________
 * At least one public review period should be held for all versions of the GF
 * Comment period during the review process must be held during ___________
