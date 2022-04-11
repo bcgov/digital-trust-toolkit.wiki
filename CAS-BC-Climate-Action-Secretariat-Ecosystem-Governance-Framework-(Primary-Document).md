@@ -242,7 +242,7 @@ This Draft can be viewed at ________________________
 **Glossary**
 
 Verifiable Scope 2 and 3 GHG CAS Ecosystem Governance Framework Glossary is a document that lists all defined terms have been referenced in the CAS Documents.
-Verifiable Scope 2 and 3 Carbon Intensity Ecosystem Governance Framework Glossary is a document that lists all defined terms that have been reference din the CAS Documents.
+Verifiable Scope 2 and 3 Carbon Intensity Ecosystem Governance Framework Glossary is a document that lists all defined terms that have been reference in the CAS Documents.
 
 **Risk Assessment**
 
