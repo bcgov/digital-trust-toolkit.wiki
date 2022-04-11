@@ -82,17 +82,18 @@ The following entities are stakeholders in the Trust Community
 
 ## Objectives 
 
-The objectives of the Open Climate Ecosystem Governance Framework for a____________ credential is the following: 
-Account for _______________Credentials 
--	Open Climate wants to account for __________________
--	Expand the capacity for _________________-accounting through cryptographically verifiable credentials
--	Attract investors through ________________standard reporting
+The objectives of the OpenClimate Ecosystem Governance Framework for a Scope 1 GHG Emissions credential is the following: 
+Account for Scope 1 GHG Emissions Credentials 
+-	Open Climate wants to account for Corporate GHG emissions
+-	Expand the capacity for Corporate GHG emissions-accounting through cryptographically verifiable credentials at the facility or point-source level
+-	Enable companies to attract investors and signal low carbon products through GHG emissions standard reporting
 Incentivize Compliance
--	The Open Climate governing framework seeks to incentivize compliance with GHG accounting rules amongst participants.
+-	The OpenClimate Ecosystem Governance Framework seeks to incentivize compliance with GHG accounting rules amongst participants.
 -	Enable a chain of trust through legal entities, credential issuers and governance authorities.
 -	Support further levels of delegated identifiers and associated Verifiable Credentials to provide scalability.
+-	Enable an integrated nested accounting framework through the use of facility-level emissions reporting so as to  include corporate data in subnational and national emissions inventories
 Enable new Use Cases
--	The establishment of an Open Earth Governance Framework will incentivize wider adoption of decentralized trust technology for verifiable credentials
+-	The establishment of an OpenClimate Governance Framework will incentivize wider adoption of decentralized trust technology for verifiable credentials
 
 ## Principles 
 
@@ -108,10 +109,10 @@ Enable new Use Cases
 
 ## Privacy 
 
-* Privacy and Minimal Disclosure: The Open Climate Ecosystem SHALL protect digital data to ensure the privacy of Open Climate Ecosystem Members.
-* The Open Climate Ecosystem SHALL require members explicit intention or consent for each use of digital data. 
-* The Open Climate Ecosystem Members SHALL enjoy all the data rights and protections provided under relevant legislation and policy. 
-* Open Climate Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
+* Privacy and Minimal Disclosure: The OpenClimate Ecosystem SHALL protect digital data to ensure the privacy of OpenClimate Ecosystem Members.
+* The OpenClimate Ecosystem SHALL require members explicit intention or consent for each use of digital data. 
+* The OpenClimate Ecosystem Members SHALL enjoy all the data rights and protections provided under relevant legislation and policy. 
+* OpenClimate Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
 
 
 ## Business Requirements - Terminology 
@@ -119,7 +120,8 @@ Enable new Use Cases
 **Identity (Authentication)**
 
 -	Will be made up of a Verified Credential (VC) for Personal Identity. 
--	VC Storage Location will take place on a digital Business Wallet with a secure connection. 
+-	VC Storage Location SHOULD take place on a digital Business Wallet with a secure connection. 
+--	Some organizations MAY use a Personal Wallet for VC storage but it is not recommended
 -	Verifiable Credential Proof will be requested by the Line of Business system and the proof will be provided by the Personal Digital wallet. 
 -	The Verifiable credential will be issued from the Company Digital Wallet
 
@@ -133,9 +135,13 @@ Enable new Use Cases
 -	VC will be stored on the Personal Digital Wallet, with VC Proof Requested by Line of Business Systems. 
 -	VC Proof will be provided by the digital wallet with the VC issued from a company digital wallet. 
 
+**Emissions presentation**
+-	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
+-	
+
 ## Business Requirement - Open Climate and The Company 
 
-Open Climate will have a connection with ________ to facilitate interaction from a business requirement side. There is currently a business agreement between The Company and Open Climate. The Business wallet will facilitate a secure connection and is a “registered business”. 
+OpenClimate will have a connection with the Business Wallet of Copper Mountain Mine to facilitate interaction from a business requirement side. There is currently a business agreement between Copper Mountain Mine and OpenClimate. The Business wallet will facilitate a secure connection and is a “registered business”.  
 
 Verifiable Credentials process will involve the following:
 
@@ -159,8 +165,9 @@ Verifiable Credentials process will involve the following:
 
 
 Both __________Emission credential and Carbon Intensity will be issued as two separate, distinct credentials by _____________. This is to mitigate data privacy concerns with reporting both measurements under one umbrella. 
-Reported ___________data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
-Open Earth will issue the Carbon Intensity Credential. This Credential will state the carbon intensity per unit of measure. The amount of carbon by weight emitted per unit of energy consumed (CO2 emissions/energy). A common measure of carbon intensity is the weight of CO2 per Btu of energy.
+
+Reported GHG emissions data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
+
 
 ## Technical Requirements
 
@@ -178,9 +185,9 @@ A mechanism will be developed to save the raw data and check the validity
 6.	GHG Emissions Credentials MUST be revocable following the policies specified in the Open Climate Ecosystem Governance Framework 
 7.	MUST ensure that third parties comply with the Open Earth Governance Frameworks when providing ____________services to a __________. 
 
-## Changing the Open Earth Rules
+## Changing the OpenClimate Rules
 
-The **Open Climate Ecosystem Rules** can change for the following reasons:
+The **OpenClimate Ecosystem Rules** can change for the following reasons:
 1.	Changes in laws or regulations
 2.	Changes proposed by the existing community
 3.	Changes proposed by potential new community members.
@@ -188,21 +195,20 @@ The **Open Climate Ecosystem Rules** can change for the following reasons:
 
 ## Revisions
 
-1.	Any Open Climate Ecosystem Member MUST be able to propose a change to, or translation of the Open Climate Ecosystem Rules by contacting the administrative authority  e.g. by emailing _____________
-2.	Any participant in the Open Climate Ecosystem SHOULD be able to propose a change to the Open Earth Rules by contacting the administering authority  e.g. by emailing _____________
+1.	Any Open Climate Ecosystem Member MUST be able to propose a change to, or translation of the OpenClimate Ecosystem Rules by contacting the administrative authority  e.g. by emailing martin@openearth.org
+2.	Any participant in the OpenClimate Ecosystem SHOULD be able to propose a change to the OpenClimate Rules by contacting the administering authority  e.g. by emailing martin@openearth.org
 3.	The administering authority MUST implement a change process as specified in the Governance Requirements controlled document.
-4.	The Open Climate Ecosystem Rules MUST be revised if_______________
-5.	The Open Climate Ecosystem rules will be reviewed ____________________
-6.	Anything in the Open Earth Rules is found to be in breach of the law within the legal jurisdiction of ____________________.
-7.	There are changes to the legal jurisdiction in which the administering authority or the Open Earth platform operator are registered.
-8.	There are changes in applicable law, for example data protection law, within the legal jurisdiction of the Open Earth Rules which is________________.
-9.	There are substantive changes to the functionality of the Open Earth platform for example if the Open Earth community employs new artificial intelligence (AI) techniques.
-10.	____________ are able to become Open Earth on their own account.
-11.	Actions or transactions, especially those associated with risk decisions or the control of digital data, which are currently carried out by human actors are replaced with automation and decision-making by non-human actors.  For example, machine-readable governance.
-12.	The Open Earth objectives change (adding, changing and/or removing them).
-13.	As a result of a risk assessment process, a new threat or high risk or significant harm is identified which arises from the implementation of the Open Earth Rules or which can be treated through a revision of the Open Earth Rules.
-14.	A change proposed by a Open Climate Ecosystem member successfully completes the change process as defined by the administering authority.
-15.	Revisions of the Open Earth Rules SHOULD be compliant with the ToIP Metamodel and MAY be reviewed by members of the Trust over IP Foundation.
+4.	The OpenClimate Ecosystem Rules SHOULD be reviewed if an issuer of_GHG Emissions Credentials Data requests it
+5.	The OpenClimate Ecosystem Rules MUST be reviewed if anything in the OpenClimate Rules is found to be in breach of the law within the legal jurisdiction of the USA or Canada.
+6.	The OpenClimate Ecosystem Rules MUST be reviewed if there are changes to the legal jurisdiction in which the administering authority or the OpenClimate platform operator are registered.
+7.	The OpenClimate Ecosystem Rules MUST be reviewed if there are changes in applicable law, for example data protection law, within the legal jurisdiction of the Open Earth Rules which is the USA.
+8.	The OpenClimate Ecosystem Rules MUST be reviewed if there are substantive changes to the functionality of the OpenClimate platform.
+9.	The OpenClimate Ecosystem Rules MUST be reviewed if the actions or transactions, especially those associated with risk decisions or the control of digital data, which are currently carried out by human actors are replaced with automation and decision-making by non-human actors.  For example, machine-readable governance.
+10.	The OpenClimate Ecosystem Rules MUST be reviewed if the OpenClimate objectives change (adding, changing and/or removing them).
+11.	The OpenClimate Ecosystem Rules MUST be reviewed as a result of a risk assessment process, a new threat or high risk or significant harm is identified which arises from the implementation of the Open Earth Rules or which can be treated through a revision of the Open Earth Rules.
+12.	The OpenClimate Ecosystem Rules MUST be reviewed a change proposed by an OpenClimate Ecosystem member successfully completes the change process as defined by the administering authority.
+13.	Revisions of the OpenClimate Rules SHOULD be compliant with the ToIP Metamodel and MAY be reviewed by members of the Trust over IP Foundation.
+14.	If any revisions to the rules are made, they should be communicated to participants, users and trusted issuers and the governing authority of the Scope 1 GHG Governance Framework authority through email.
 
 ## Extensions
 
