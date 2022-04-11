@@ -4,7 +4,7 @@
 
 ## Introduction 
 
-The Open Earth Verifiable Credentials Ecosystem Governance Framework is a Layer Four Ecosystem Governance Framework of the Trust over IP Foundation (ToIP). The Open Earth GHG Emissions identifier is used as a key component in build a trust layer for identification and verification of GHG emissions that require accounting. This ecosystem will assist in the development of the Open Earth ___________ Credential Pilot Project. Open Earth is a research and deployment non-profit using cutting edge digital technologies and multi-stakeholder collaborations to advance open-source platforms that help increase planetary resilience.
+The OpenClimate Verifiable Credentials Ecosystem Governance Framework is a Layer Four Ecosystem Governance Framework of the Trust over IP Foundation (ToIP). The OpenClimate GHG Emissions identifier is used as a key component in building a trust layer for identification and verification of GHG emissions that require accounting. This ecosystem will assist in the development of the OpenClimate Corporate GHG Emissions Reporting Credential Pilot Project. OpenEarth Foundation is a research and deployment non-profit using cutting edge digital technologies and multi-stakeholder collaborations to advance open-source platforms that help increase planetary resilience.
 
 ## Terms of Use
 
@@ -16,7 +16,7 @@ IN NO EVENT WILL ANY ToIP PARTY BE LIABLE TO ANY OTHER PARTY FOR LOST PROFITS OR
 
 ## Acknowledgements 
 
-The **Open Climate Ecosystem**contains structural elements from the Trust over IP Metamodel that were developed by Governance Stack Working Group of the Trust over IP Foundation, the eSSIF Lab Glossary and Mental Models, were contributed to the Trust Over IP Foundation under the CC BY-SA 4.0 license.  There have also been contributions from the Concepts & Terminology Working Group at ToIP, the Human Experience Working Group at ToIP and the Ecosystem Foundry Working Group at ToIP, the work of the Governance Framework Working Group at Sovrin Foundation is also acknowledged in providing support.
+The **OpenClimate Ecosystem**contains structural elements from the Trust over IP Metamodel that were developed by Governance Stack Working Group of the Trust over IP Foundation, the eSSIF Lab Glossary and Mental Models, were contributed to the Trust Over IP Foundation under the CC BY-SA 4.0 license.  There have also been contributions from the Concepts & Terminology Working Group at ToIP, the Human Experience Working Group at ToIP and the Ecosystem Foundry Working Group at ToIP, the work of the Governance Framework Working Group at Sovrin Foundation is also acknowledged in providing support.
 
 ## Terminology and Notation 
 
@@ -42,7 +42,7 @@ The **Open Climate Ecosystem**contains structural elements from the Trust over I
 
 ## Purpose
 
-The purpose of the Open Climate Ecosystem Rules is to describe the rules/policies/procedures for verifiable credential exchanges involving Scope 1 GHG Emissions with the Open Climate Portal. The purpose of the rules is to enable all actors to understand agreed upon standards, terminology and processes that allow the Open Climate Ecosystem to operate. This will help determine a governing framework and operating model for a global ecosystem that identifies how credentials can be issued, held, and verified by our natural resources business, so that any downstream purchaser, certifier, or financer can be assured of the attested good practices of the BC Industry to prove sustainable resourcing. 
+The purpose of the OpenClimate Ecosystem Rules is to describe the rules/policies/procedures for verifiable credential exchanges involving Scope 1 GHG Emissions with the OpenClimate Portal. The purpose of the rules is to enable all actors to understand agreed upon standards, terminology and processes that allow the OpenClimate Ecosystem to operate. This will help determine a governing framework and operating model for a global ecosystem that identifies how credentials can be issued, held, and verified by our natural resources business, so that any downstream purchaser, certifier, or financer can be assured of the attested good practices of the BC Industry (in the scope of this pilot) to prove sustainable resourcing.  
 
 ## Localization
 
@@ -52,32 +52,33 @@ The purpose of the Open Climate Ecosystem Rules is to describe the rules/policie
 
 ## Governing Authority 
 
-1)	The Open Earth Foundation (OEF) as Governing Authority is responsible for the Open Climate Ecosystem Governance Framework.
-2)	The contact information for Open Earth is 
-__________________________
+1)	The OpenEarth Foundation (OEF) as Governing Authority is responsible for the OpenClimate Ecosystem Governance Framework.
+2)	The contact information for Open Earth is:
+- martin@openearth.org
+- joaquin@openearth.org
 __________________________
 Recommendations for the governing parties in the governance model are contained in the Governance Requirements. This is a controlled document. 
 
 
 ## Purpose
 
-The purpose of the Open Climate Ecosystem Governance Framework is to describe the rules/policies/procedures for Scope 1 GHG Emissions verifiable credential exchanges with the Open Climate Portal. Open Climate will be using a subset of content from the Scope 1 GHG Emissions credential called Emissions Presentation Definition v1.0.
+The purpose of the Open Climate Ecosystem Governance Framework is to describe the rules/policies/procedures for Scope 1 GHG Emissions verifiable credential exchanges with the OpenClimate Portal. OpenClimate will be using a subset of content from the Scope 1 GHG Emissions credential called Emissions Presentation Definition v1.0.
 
 ## Scope 
 
 The following entities are stakeholders in the Trust Community 
 
-**The Open Earth - TOIP Rules** apply to all parties who become members of the Open Earth Ecosystem.
+**The OpenEarth - TOIP Rules** apply to all parties who become members of the Open Earth Ecosystem.
  
-**Open Earth**- Open Earth is the Governing Authority, a research and deployment non-profit using cutting edge digital technologies and multi-stakeholder collaborations to advance open-source platforms that help increase planetary resilience.
+**OpenEarth**- OpenEarth Foundation is the Governing Authority, a research and deployment non-profit using cutting edge digital technologies and multi-stakeholder collaborations to advance open-source platforms that help increase planetary resilience.
 
-**Credential Issuer**– An organization accredited by Open Earth to validate __________information and register new __________ and reference data which are sent to ______________ for inclusion in the __________
+**Credential Issuer**– An organization accredited by OpenEarth to validate company, facility and their related GHG emissions information and register new companies and reference data which are sent to OpenClimate for inclusion in the OpenClimate Independent Emission Inventory.
 
-**Legal Entity** – A legal person or structure that is organized under the laws of any jurisdiction that meet the eligibility criteria for registering for a _______________ credential
+**Legal Entity** – A legal person or structure that is organized under the laws of any jurisdiction that meet the eligibility criteria for registering for a Scope 1 GHG Emissions credential
 
-**Open Earth Credential User** – Any user of an Open Earth GHG credential in any applicable use case. 
+**OpenClimate Credential User** – Any user of an OpenClimate GHG credential in any applicable use case. 
 
-**Out of scope** for the Open Climate Ecosystem Governance Framework are GHG measurements managed by other entities and documents. Although Open Climate encourages other governance frameworks to make use of the Open Climate Ecosystem Governance Framework for___________ Credentials, these governance frameworks also are out of scope. 
+**Out of scope** for the OpenClimate Ecosystem Governance Framework are GHG measurements managed by other entities and documents. Although OpenClimate encourages other governance frameworks to make use of the Open Climate Ecosystem Governance Framework for Scope 1 GHG Emissions Credentials, these governance frameworks also are out of scope. 
 
 ## Objectives 
 
