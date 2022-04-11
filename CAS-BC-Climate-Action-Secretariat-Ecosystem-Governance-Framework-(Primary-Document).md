@@ -180,7 +180,8 @@ CAS will issue the Carbon Intensity Credential. This Credential will state the c
 3)	CAS reads attributable data and loads into database
 A mechanism will be developed to save the raw data and check the validity
 
-GHG Emissions Credentials
+GHG Emissions and Carbon Intensity Credentials
+
 1.	All GHG Emissions Credentials MUST maintain an entity status of Active and a GHG registration status other than Lapsed, Retired, Duplicate, Annulled or Merged
 2.	All issuers of credentials MUST verify that a Holder’s Automatic Identifier is controlled by the holder
 3.	All _______ MUST have executed a GHG Emission issuer Qualification Agreement 
