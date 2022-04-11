@@ -97,15 +97,15 @@ In the field of Digital Identify, trust and governance, a well-defined glossary 
 A GF includes a glossary that includes terms in the following three general categories
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
-1. GF Specific Terms are terms needed in the context of this GF. This is included in the CAS Scope 1 GHC Emissions Credential Terms Page.
+1. GF Specific Terms are terms needed in the context of this GF. This is included in the __________ Scope 1 GHC Emissions Credential Terms Page.
 
 ## Risk Assessment
 
-CAS and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
+_________________ and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc. 
 
 ## Trust Assurance and Certification
 
-While a detailed risk assessment is warranted for this GF, for the first draft of the GF, CAS has identified the following audit criteria to be assessed by an auditor
+While a detailed risk assessment is warranted for this GF, for the first draft of the GF, _____________ has identified the following audit criteria to be assessed by an auditor
 * Availability Controls for ____________
 * Policies and controls for _______________
 * Review of background checks for_______________
@@ -157,8 +157,8 @@ Scope 1 GHG Emissions Credentials GF policies in this category are
 1. ____________
 
 ## Legal Agreements
-Legal agreements will be drafted in accordance with CAS policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
-CAS requires the following legal agreements
+Legal agreements will be drafted in accordance with _______________ policies and procedures. These agreements will outline contractual commitments between the governing authority and the governed parties playing various roles. 
+________________ requires the following legal agreements
 1. ___________________
 1. ___________________
 1. ____________________
