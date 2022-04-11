@@ -72,7 +72,7 @@ The following entities are stakeholders in the Trust Community
 
 **CAS - TOIP Rules** apply to all parties who become members of the CAS Ecosystem. 
 
-**CAS**- CAS (Climate Action Secretariat) is the Governing Authority, a The Climate Action Secretariat drives change to achieve British Columbia's greenhouse gas emission reduction targets.
+**CAS**- CAS (Climate Action Secretariat) is the Governing Authority, The Climate Action Secretariat drives change to achieve British Columbia's greenhouse gas emission reduction targets.
 
 **Credential issuer** – An organization accredited by CAS to validate __________information and register new __________ and reference data which are sent to ______________ for inclusion in the __________
 
