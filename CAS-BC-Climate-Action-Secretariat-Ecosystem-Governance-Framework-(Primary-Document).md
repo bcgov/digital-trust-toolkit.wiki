@@ -64,7 +64,7 @@ Recommendations for the governing parties in the governance model are contained 
 
 ## Purpose 
 
-The purpose of the CAS Ecosystem Governance Framework is to describe the rules/policies/procedures for Scope 1 and 2 GHG Emissions verifiable credential exchanges with CAS. CAS will be using a subset of content from the Scope 1 and 2 GHG Emissions credential called Emissions Presentation Definition v1.0.C CAS will also describe the rules/policies/procedures for Carbon Intensity Verifiable Credential exchanges with CAS.
+The purpose of the CAS Ecosystem Governance Framework is to describe the rules/policies/procedures for Scope 1 and 2 GHG Emissions verifiable credential exchanges with CAS. CAS will be using a subset of content from the Scope 1 and 2 GHG Emissions credential called Emissions Presentation Definition v1.0. CAS will also describe the rules/policies/procedures for Carbon Intensity Verifiable Credential exchanges with CAS.
 
 ## Scope 
 
