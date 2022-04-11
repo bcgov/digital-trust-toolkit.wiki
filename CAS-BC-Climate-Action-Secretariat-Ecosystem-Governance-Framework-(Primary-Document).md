@@ -143,20 +143,34 @@ Enable new Use Cases
 
 
 CAS will have a connection with ________ to facilitate interaction from a business requirement side. There is currently a business agreement between _______________ and CAS. The Business wallet will facilitate a secure connection and is a “registered business”.  We want CAS to have a connection to __________ allowing interaction between both parties to support business requirements. 
+
 Verifiable Credentials process will involve the following:
+
 (a)	Mines Act Permit Issuance 
+
 (b)	The ___________ profile which includes: 
+
 (i)	Reported __________for a Facility. 
+
 (ii)	Reported Scope 2 emissions for a facility. 
+
 (iii)	Carbon Intensity for a product. 
+
 (c)	Registration in the TSM Certification Program 
+
 (d)	A proof request only
+
 (e)	TSM protocol External Verification 
+
 (f)	Confirmation of TSM Certification Completion
 
+
 Both __________Emission credential and Carbon Intensity will be issued as two separate, distinct credentials by _____________. This is to mitigate data privacy concerns with reporting both measurements under one umbrella. 
+
 Reported ___________data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
+
 Reported _______ data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS acting as an issuer of Carbon Intensity Credentials Data. 
+
 CAS will issue the Carbon Intensity Credential. This Credential will state the carbon intensity per unit of measure. The amount of carbon by weight emitted per unit of energy consumed (CO2 emissions/energy). A common measure of carbon intensity is the weight of CO2 per Btu of energy.
 
 ## Technical Requirements
