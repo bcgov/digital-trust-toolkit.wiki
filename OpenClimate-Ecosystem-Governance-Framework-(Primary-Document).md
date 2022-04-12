@@ -1,4 +1,4 @@
-# Open Climate Ecosystem Governance Framework
+# OpenClimate Ecosystem Governance Framework
 
 # Primary Document
 
@@ -117,29 +117,31 @@ Enable new Use Cases
 
 ## Business Requirements - Terminology 
 
-**Identity (Authentication)**
+**User Identity & Authentication**
+-	Will be made up of two separate Verified Credentials (VC) for Personal Identity, a Verified Email Credential and a Verified Employee Credential
+--	The Verified Email Credential MUST be issued by the OpenClimate platform upon invitation of the user
+--	The Verified Employee Credential SHOULD be issued by the Company to which the user belongs, but MAY be issued by the OpenClimate platform
+-	Identity VC Storage Location MUST take place on a Personal Wallet with a secure connection. 
+-	Verifiable Credential Proof will be requested by the OpenClimate platform for authentication and the proof will be provided by the Personal Digital wallet
 
--	Will be made up of a Verified Credential (VC) for Personal Identity. 
--	VC Storage Location SHOULD take place on a digital Business Wallet with a secure connection. 
---	Some organizations MAY use a Personal Wallet for VC storage but it is not recommended
--	Verifiable Credential Proof will be requested by the Line of Business system and the proof will be provided by the Personal Digital wallet. 
--	The Verifiable credential will be issued from the Company Digital Wallet
+**Business Registration & Authentication**
 
-**Delegation**
--	Refers to a Verifiable Credential for permission to delegate a specific role. 
--	The VC Storage Location will be held on the digital wallet, with the VC proof being requested by the Company’s Digital wallet. 
--	VC Proof is provided by the personal digital wallet and the VC will be issued by the Company Digital wallet. 
-
-**Authorization**
--	Allows a verifiable credential to a person giving them a role (such as the issuer of a permit credential). 
--	VC will be stored on the Personal Digital Wallet, with VC Proof Requested by Line of Business Systems. 
--	VC Proof will be provided by the digital wallet with the VC issued from a company digital wallet. 
+-	Will be made up of a Verified Credential (VC) for BC Business Registration. 
+-	VC Storage Location SHOULD take place on a Business Wallet with a secure connection
+--	Some organizations MAY use a Personal Wallet for Emissions VC storage but it is not recommended
+-	Verifiable Credential Proof will be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet, linking the Business Wallet to the user
 
 **Emissions presentation**
--	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
--	
 
-## Business Requirement - Open Climate and The Company 
+-	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
+-	VC Storage Location SHOULD take place on a Business Wallet with a secure connection that has been already registered in the OpenClimate platform as a user’s linked Business Wallet
+--	Some organizations MAY use a Personal Wallet for Business Registration VC storage but it is not recommended
+-	Verifiable Credential Proof MAY be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet
+-	Verifiable Credential Proof MAY be presented directly by the Company by sharing a proof presentation to the OpenClimate platform following the correct proof presentation definition
+
+
+
+## Business Requirement - OpenClimate and The Company 
 
 OpenClimate will have a connection with the Business Wallet of Copper Mountain Mine to facilitate interaction from a business requirement side. There is currently a business agreement between Copper Mountain Mine and OpenClimate. The Business wallet will facilitate a secure connection and is a “registered business”.  
 
