@@ -54,8 +54,8 @@ The purpose of the OpenClimate Ecosystem Rules is to describe the rules/policies
 
 1)	The OpenEarth Foundation (OEF) as Governing Authority is responsible for the OpenClimate Ecosystem Governance Framework.
 2)	The contact information for Open Earth is:
-- martin@openearth.org
-- joaquin@openearth.org
+	- martin@openearth.org
+	- joaquin@openearth.org
 __________________________
 Recommendations for the governing parties in the governance model are contained in the Governance Requirements. This is a controlled document. 
 
