@@ -119,8 +119,8 @@ Enable new Use Cases
 
 **User Identity & Authentication**
 -	Will be made up of two separate Verified Credentials (VC) for Personal Identity, a Verified Email Credential and a Verified Employee Credential
---	The Verified Email Credential MUST be issued by the OpenClimate platform upon invitation of the user
---	The Verified Employee Credential SHOULD be issued by the Company to which the user belongs, but MAY be issued by the OpenClimate platform
+	-	The Verified Email Credential MUST be issued by the OpenClimate platform upon invitation of the user
+	-	The Verified Employee Credential SHOULD be issued by the Company to which the user belongs, but MAY be issued by the OpenClimate platform
 -	Identity VC Storage Location MUST take place on a Personal Wallet with a secure connection. 
 -	Verifiable Credential Proof will be requested by the OpenClimate platform for authentication and the proof will be provided by the Personal Digital wallet
 
@@ -128,14 +128,14 @@ Enable new Use Cases
 
 -	Will be made up of a Verified Credential (VC) for BC Business Registration. 
 -	VC Storage Location SHOULD take place on a Business Wallet with a secure connection
---	Some organizations MAY use a Personal Wallet for Emissions VC storage but it is not recommended
+	-	Some organizations MAY use a Personal Wallet for Emissions VC storage but it is not recommended
 -	Verifiable Credential Proof will be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet, linking the Business Wallet to the user
 
 **Emissions presentation**
 
 -	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
 -	VC Storage Location SHOULD take place on a Business Wallet with a secure connection that has been already registered in the OpenClimate platform as a user’s linked Business Wallet
---	Some organizations MAY use a Personal Wallet for Business Registration VC storage but it is not recommended
+	-	Some organizations MAY use a Personal Wallet for Business Registration VC storage but it is not recommended
 -	Verifiable Credential Proof MAY be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet
 -	Verifiable Credential Proof MAY be presented directly by the Company by sharing a proof presentation to the OpenClimate platform following the correct proof presentation definition
 
