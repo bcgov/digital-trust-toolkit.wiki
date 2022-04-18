@@ -147,26 +147,7 @@ OpenClimate will have a connection with the Business Wallet of Copper Mountain M
 
 Verifiable Credentials process will involve the following:
 
-(a)	Mines Act Permit Issuance 
-
-(b)	The ___________ profile which includes:
- 
-(i)	Reported __________for a Facility. 
-
-(ii)	Reported Scope 2 emissions for a facility. 
-
-(iii)	Carbon Intensity for a product. 
-
-(c)	Registration in the TSM Certification Program 
-
-(d)	A proof request only
-
-(e)	TSM protocol External Verification 
-
-(f)	Confirmation of TSM Certification Completion
-
-
-Both __________Emission credential and Carbon Intensity will be issued as two separate, distinct credentials by _____________. This is to mitigate data privacy concerns with reporting both measurements under one umbrella. 
+(a)	Scope 1 GHG Emissions credential 
 
 Reported GHG emissions data is included in a Layer 3 ToIP governance document outlining standards and business requirements related to CAS (Climate Action Secretariat) acting as an issuer for GHG Emissions Credentials Data. 
 
@@ -197,10 +178,10 @@ The **OpenClimate Ecosystem Rules** can change for the following reasons:
 
 ## Revisions
 
-1.	Any Open Climate Ecosystem Member MUST be able to propose a change to, or translation of the OpenClimate Ecosystem Rules by contacting the administrative authority  e.g. by emailing martin@openearth.org
+1.	Any OpenClimate Ecosystem Member MUST be able to propose a change to, or translation of the OpenClimate Ecosystem Rules by contacting the administrative authority  e.g. by emailing martin@openearth.org
 2.	Any participant in the OpenClimate Ecosystem SHOULD be able to propose a change to the OpenClimate Rules by contacting the administering authority  e.g. by emailing martin@openearth.org
 3.	The administering authority MUST implement a change process as specified in the Governance Requirements controlled document.
-4.	The OpenClimate Ecosystem Rules SHOULD be reviewed if an issuer of_GHG Emissions Credentials Data requests it
+4.	The OpenClimate Ecosystem Rules SHOULD be reviewed if an issuer of Scope 1 GHG Emissions Credentials Data requests it
 5.	The OpenClimate Ecosystem Rules MUST be reviewed if anything in the OpenClimate Rules is found to be in breach of the law within the legal jurisdiction of the USA or Canada.
 6.	The OpenClimate Ecosystem Rules MUST be reviewed if there are changes to the legal jurisdiction in which the administering authority or the OpenClimate platform operator are registered.
 7.	The OpenClimate Ecosystem Rules MUST be reviewed if there are changes in applicable law, for example data protection law, within the legal jurisdiction of the Open Earth Rules which is the USA.
@@ -214,14 +195,14 @@ The **OpenClimate Ecosystem Rules** can change for the following reasons:
 
 ## Extensions
 
-1)	Open Earth welcomes other Governance Frameworks to leverage the Open Climate Ecosystem Framework but does not anticipate the need at this time to specify formal extensions from other external Governance Frameworks that will leverage the Open Climate Ecosystem Governance Framework
-2)	The Open Climate Ecosystem Framework is extended by the following internal governance framework: Open Earth Identifier Governance Frameworks and GHG Emissions Credential Governance Frameworks. 
+1)	OpenEarth welcomes other Governance Frameworks to leverage the OpenClimate Ecosystem Framework but does not anticipate the need at this time to specify formal extensions from other external Governance Frameworks that will leverage the OpenClimate Ecosystem Governance Framework
+2)	The Open Climate Ecosystem Framework is extended by the following internal governance framework: OpenEarth Identifier Governance Frameworks and GHG Emissions Credential Governance Frameworks. 
 
 
 ## Inclusion, Equitability and Accessibility Requirements
 
 
-Open Earth must design the Open Climate Ecosystem to be able to make credentials available to any legal entity issued a GHG Credential in the Open Climate Ecosystem.
+OpenEarth must design the OpenClimate Ecosystem to be able to make credentials available to any legal entity issued a GHG Credential in the OpenClimate Ecosystem.
 
 ## Schedule of Controlled Documents
 
