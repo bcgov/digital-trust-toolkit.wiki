@@ -80,6 +80,55 @@ The following entities are stakeholders in the Trust Community
 
 **Out of scope** for the OpenClimate Ecosystem Governance Framework are GHG measurements managed by other entities and documents. Although OpenClimate encourages other governance frameworks to make use of the Open Climate Ecosystem Governance Framework for Scope 1 GHG Emissions Credentials, these governance frameworks also are out of scope. 
 
+### Key Roles:
+* Validator: The Credential Issuer that validates that the data shared by the company is true according to a certain methodology.
+* Company: The legal entity that is reporting their climate data
+
+## Key Processes:
+
+**User and Company Invitation**
+-	An organization will be created in the OpenClimate platform 
+	-	If the organization already exists in the platform, this step can be skipped
+-	A user will be invited into the platform by providing their name and email
+-	The user will receive an email to the registered email address with a link that will lead to the issuance of two credentials, a Verified Email Credential and a Verified Employee Credential, to be stored in their Personal Wallet.
+
+**User Identity & Authentication**
+-	Will be made up of two separate Verified Credentials (VC) for Personal Identity, a Verified Email Credential and a Verified Employee Credential
+	-	The Verified Email Credential MUST be issued by the OpenClimate platform upon invitation of the user
+	-	The Verified Employee Credential SHOULD be issued by the Company to which the user belongs, but MAY be issued by the OpenClimate platform
+-	Identity VC Storage Location MUST take place on a Personal Wallet with a secure connection. 
+-	Verifiable Credential Proof will be requested by the OpenClimate platform for authentication and the proof will be provided by the Personal Digital wallet
+
+**Business Registration & Authentication**
+
+-	Will be made up of a Verified Credential (VC) for BC Business Registration. 
+-	VC Storage Location SHOULD take place on a Business Wallet with a secure connection
+	-	Some organizations MAY use a Personal Wallet for Emissions VC storage but it is not recommended
+-	Verifiable Credential Proof will be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet, linking the Business Wallet to the user
+
+**Emissions presentation**
+
+-	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
+-	VC Storage Location SHOULD take place on a Business Wallet with a secure connection that has been already registered in the OpenClimate platform as a user’s linked Business Wallet
+	-	Some organizations MAY use a Personal Wallet for Business Registration VC storage but it is not recommended
+-	Verifiable Credential Proof MAY be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet
+-	Verifiable Credential Proof MAY be presented directly by the Company by sharing a proof presentation to the OpenClimate platform following the correct proof presentation definition
+
+## Key Trust Decisions
+
+#### Trusted Issuers
+The list of Trusted Issuers of the Scope 1 GHG emissions credential is available at <openearth.org/openclimate/trusted-registry>
+
+| Issuer Name | Wallet DID | Ledger |
+|-------------|------------|--------|
+| BC Gov Climate Action Secretariat| dskhfk23948 | BCovrin |
+
+#### Supporting Governance Frameworks
+The OpenClimate Platform adheres to the following Governance Frameworks to ensure interoperability:
+* Layer 3 - [Scope 1 GHG Emissions Credential Governance Framework (Primary Document)](https://github.com/bcgov/bc-vcpedia/wiki/Scope-1-GHG-Emissions-Credential-Governance-Framework-(Primary-Document))
+* Layer 2 - [BC Gov Traction Agency Governance Framework](https://github.com/bcgov/bc-vcpedia/wiki/(Traction-Showcase-Layer-2)-BC-Gov-Traction-Agency-Governance-Framework)
+
+
 ## Objectives 
 
 The objectives of the OpenClimate Ecosystem Governance Framework for a Scope 1 GHG Emissions credential is the following: 
@@ -115,31 +164,6 @@ Enable new Use Cases
 * OpenClimate Ecosystem Members SHALL fulfill all the data duties and obligations as required by the Governance Framework.
 
 
-## Business Requirements - Terminology 
-
-**User Identity & Authentication**
--	Will be made up of two separate Verified Credentials (VC) for Personal Identity, a Verified Email Credential and a Verified Employee Credential
-	-	The Verified Email Credential MUST be issued by the OpenClimate platform upon invitation of the user
-	-	The Verified Employee Credential SHOULD be issued by the Company to which the user belongs, but MAY be issued by the OpenClimate platform
--	Identity VC Storage Location MUST take place on a Personal Wallet with a secure connection. 
--	Verifiable Credential Proof will be requested by the OpenClimate platform for authentication and the proof will be provided by the Personal Digital wallet
-
-**Business Registration & Authentication**
-
--	Will be made up of a Verified Credential (VC) for BC Business Registration. 
--	VC Storage Location SHOULD take place on a Business Wallet with a secure connection
-	-	Some organizations MAY use a Personal Wallet for Emissions VC storage but it is not recommended
--	Verifiable Credential Proof will be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet, linking the Business Wallet to the user
-
-**Emissions presentation**
-
--	Will be made up of a Verified Credential (VC) for Scope 1 GHG Emissions
--	VC Storage Location SHOULD take place on a Business Wallet with a secure connection that has been already registered in the OpenClimate platform as a user’s linked Business Wallet
-	-	Some organizations MAY use a Personal Wallet for Business Registration VC storage but it is not recommended
--	Verifiable Credential Proof MAY be requested by the OpenClimate platform and the proof will be provided by the Business or Personal Wallet
--	Verifiable Credential Proof MAY be presented directly by the Company by sharing a proof presentation to the OpenClimate platform following the correct proof presentation definition
-
-
 
 ## Business Requirement - OpenClimate and The Company 
 
@@ -164,9 +188,41 @@ A mechanism will be developed to save the raw data and check the validity
 2.	All issuers of credentials MUST verify that a Holder’s Automatic Identifier is controlled by the holder
 3.	All _______ MUST have executed a GHG Emission issuer Qualification Agreement 
 4.	All ________ MUST successfully complete a GHG Emission issuer Qualification 
-5.	Open Earth MUST publish the GHG Ecosystem Governance Framework on OpenEarth.org and follow the policies in the revision section for all revisions of the Open Climate Ecosystem Governance Framework 
-6.	GHG Emissions Credentials MUST be revocable following the policies specified in the Open Climate Ecosystem Governance Framework 
+5.	Open Earth MUST publish the GHG Ecosystem Governance Framework on OpenEarth.org and follow the policies in the revision section for all revisions of the OpenClimate Ecosystem Governance Framework 
+6.	GHG Emissions Credentials MUST be revocable following the policies specified in the OpenClimate Ecosystem Governance Framework 
 7.	MUST ensure that third parties comply with the Open Earth Governance Frameworks when providing ____________services to a __________. 
+
+
+### Presentation definitions
+DIF-compliant Presentation Definitions following (https://identity.foundation/presentation-exchange/) that are used are registered at the following locations:
+1.  Educational Achievement Query v1.0, where id is: ______ and the definition is at:
+1.  ______ , where the id is: ______ and the definition is at:
+
+#### Example Proof Request
+```
+   proof_req = {
+        "requested_attributes": [
+            {
+                "name": "degree",
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            },
+            {
+                "name": "date",
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            },
+        ],
+        "requested_predicates": [
+            {
+                "name": "age",
+                "p_type": ">",
+                "p_value": 18,
+                "restrictions": [{"cred_def_id": faber.cred_def_id}],
+            }
+        ],
+    }
+```
+
+
 
 ## Changing the OpenClimate Rules
 
