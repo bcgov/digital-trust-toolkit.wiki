@@ -1,6 +1,7 @@
 # Primary Document
 ## Introduction 
-________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. 
+________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will focus on Scope 1 GHG Emissions. Scope 1 emissions are direct greenhouse (GHG) emissions that occur from sources that are controlled or owned by an organization (e.g., emissions associated with fuel combustion in boilers, furnaces, vehicles)._____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework. 
+
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
 ## Terminology and Notation 
@@ -11,7 +12,7 @@ This governance document has been developed in accordance with the ToIP’s Gove
 2. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries.
 
 ## Governing Authority
-____________ will issue Verifiable Credentials to _____________. _________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+_________ is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 
 The contact for petitioners and relying parties of this GF is
 * Name ___________
@@ -20,12 +21,13 @@ The contact for petitioners and relying parties of this GF is
 * Email ____________
 
 ## Purpose
-Greenhouse Gas Emissions from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework, which will issue verifiable GHG (Green House Gas) credentials based on trustworthy evidence and accountability standards for all participants. This GF outlines all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
+Scope 1 Greenhouse Gas Emissions from ____________ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
 
 ## Scope
 The GF covers the following components:
 
 ### Key Roles
+
 Issuers: An entity that can accurately report on GHG emissions
 
 Verifiers: An entity that can accurately attest to reported GHG emissions
@@ -67,6 +69,7 @@ The Principles Underlying this GF follow agreed-upon principles for the ________
 1. Synchronization
 
 ## General Requirements
+
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document. 
 * All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording. 
 * Mines must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
@@ -92,8 +95,11 @@ The following documents are included as appendices:
 1. Legal Agreements
 
 # Controlled Documents
+
 ## Glossary
-In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+
+In the field of Digital Identity, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+
 A GF includes a glossary that includes terms in the following three general categories
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
@@ -120,6 +126,7 @@ This includes
 ## Business Requirements
 
 Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community. 
+
 The Business rules for Scope 1 GHC Emissions Credential Issuance are:
 1. __________
 1. __________
