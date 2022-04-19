@@ -59,7 +59,9 @@ This GF covers the following components:
 ### Key Roles
 
 Issuers: An entity that can accurately report on its TSM performance indicators
+
 Verifiers: An entity that can accurately attest to reported TSM performance indicators 
+
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
 
 ### Key Processes
@@ -140,7 +142,7 @@ h)	Legal Agreements
 
 ### Glossary
 
-In the field of Digital Identify, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholder – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
+In the field of Digital Identity, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholder – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF. 
 
 A GF includes a glossary that includes terms in the following three general categories
 
