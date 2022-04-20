@@ -2,7 +2,7 @@
 
 ## Introduction
 
-_________ will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will focus on Scope 2 GHG Emissions. Scope 2 emissions are indirect GHGs released from the energy purchased by an organization. _____________will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
+_________ will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will focus on Scope 2 GHG Emissions. Scope 2 GHG emissions accounting utilize the GHG protocol as the primary standard. Scope 2 emissions are indirect GHGs released from the energy purchased by an organization. _____________will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
 
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
@@ -24,7 +24,7 @@ The contact for petitioners and relying parties of this GF is
 
 ## Purpose
 
-Scope 2 Green House Gas Emissions from ______ have been unreliably accounted for using various sources. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
+Scope 2 Green House Gas Emissions from ______ have been unreliably accounted for using various sources. Scope 2 emissions are indirect GHGs released from the energy purchased by an organization. Verifiable credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification and revocation of these GHG credentials. 
 
 ## Scope 
 The GF covers the following components
