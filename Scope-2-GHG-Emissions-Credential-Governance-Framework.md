@@ -2,7 +2,7 @@
 
 ## Introduction
 
-_________ will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will focus on Scope 2 GHG Emissions. Scope 2 GHG emissions accounting utilize the GHG protocol as the primary standard. Scope 2 emissions are indirect GHGs released from the energy purchased by an organization. _____________will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
+_________ will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will focus on Scope 2 GHG Emissions. Scope 2 GHG emissions accounting utilize the GHG protocol as the primary standard. Greenhouse Gas Protocol provides the world's most widely used greenhouse gas accounting standards for companies. Scope 2 emissions are indirect GHGs released from the energy purchased by an organization. _____________will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
 
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
