@@ -2,115 +2,152 @@
 
 Towards Sustainable Mining (TSM) is a globally recognized performance system that helps mining companies evaluate and manage their environmental and social responsibilities. TSM is a framework consisting of 8 protocols made up of a set of indicators designed to measure a company’s performance in key environmental and social areas.
 
+These areas are listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. The periodic issuance of TSM reports is required for all members of the Mining Association of Canada (MAC). This Governance Framework (GF) documents the TSM credentials and its requirements.
+
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
 
-These areas are listed as three pillars: Communities and People, Environmental Stewardship, and Energy Efficiency. MAC members issue and report the Toward Sustainability Mining (TSM) credentials of their members. This Governance Framework (GF) documents the TSM credentials and the requirement that will be used by the MAC.
+## Governance Framework Objectives
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ performance on a provincial level.
 
+## In Scope 
 
-## Terminology and Notation
+* TSM governance
 
-[Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
+* TSM reporting requirement and process 
 
+* TSM objectives
 
-## Localization
-1. The standard language for this governing framework is American English. 
-1. The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
-1. Drafts and productions of translations take place as required
+## Out Of Scope
+
+* Indicators not included in the TSM protocol
+
+* Credentials issued by other authorities
+
+* Evaluation of other priorities
+
+Terminology and Notation
+[Glossary - General Trust Over IP Terms] (https://trustoverip.github.io/toip/glossary)
+Localization
+1.	The standard language for this governing framework is American English.
+2.	The governance framework website SHALL include introductory remakes in all the languages of the g20 countries
+3.	Drafts and productions of translations take place as required
 
 ## Governing Authority
 
-MAC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework. 
+MAC is the governing authority and party legally responsible for developing, maintaining, and implementing the Governance Framework.
 
-The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance: 
+The ongoing development and evolution of TSM is also supported by the Committee of Interest Advisory Panel (COI) and other MAC committees. The COI consist of three groups responsible for governance:
 
-* The **TSM governance Team** is a subcommittee of the MAC Board of Directors. This group is responsible for providing strategic direction on all matters related to TSM and making recommendations to the Board on proposed changes to the program.  
+* The ** TSM governance Team **  is a subcommittee of the MAC Board of Directors. This group is responsible for providing strategic direction on all matters related to TSM and making recommendations to the Board on proposed changes to the program.
 
-* The **MAC Board of Directors** sets the overall objective and recommends changes. 
+* The ** MAC Board of Directors ** sets the overall objective and recommends changes.
 
-* The **TSM Initiative Leaders** is an assigned senior employee responsible for coordinating and leading the implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative. 
+* The ** TSM Initiative Leaders ** is an assigned senior employee responsible for coordinating and leading the implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
 
 The contact for the TSM Governance Team and relying parties of this GF is
-
 Name___________
-
 Title____________
-
 Organization___________
-
 Email____________
-	
+
 ## Purpose
-This GF describes the credential for the TSM Protocol which covers performance indicators in the following areas:
-* Biodiversity Conservation Management Protocol
-* Climate Change Protocol
-* Crisis Management Protocol
-* Indigenous and Community Relationships Protocol
-* Prevention of Child and Forced Labor Protocol
-* Safety and Health Protocol
-* Tailings Management Protocol
-* Water Stewardship Protocol
 
-A detailed description of the protocols can be accessed at: mining.ca. A primer on TSM Protocols is available [here](https://mining.ca/resources/guides-manuals/tsm-101-a-primer/). TSM credential is a combination of pass/fail scores and letter grades ranging from Level C to Level AAA. This GF outlines all rules associated with governance, issuance, verification, and revocation of the TSM credential
+This GF describes the TSM credential consisting of the following eight protocols used as performance indicators:
 
-## Scope
+* [Biodiversity Conservation Management Protocol]( https://mining.ca/flippingbooks/towards-sustainable-mining-biodiversity-conservation-management/)
 
-This GF covers the following components:
+* [Climate Change Protocol](https://mining.ca/flippingbooks/climate-change/)
 
-### Key Roles
+* [Crisis Management Protocol]( https://mining.ca/flippingbooks/crisis-management/)
 
-Issuers: An entity that can accurately report on its TSM performance indicators
+* [Indigenous and Community Relationships Protocol]( https://mining.ca/flippingbooks/indigenous-and-community-relationships/)
 
-Verifiers: An entity that can accurately attest to reported TSM performance indicators 
+* [Prevention of Child and Forced Labor Protocol]( https://mining.ca/flippingbooks/prevention-of-child-and-forced-labour/)
 
-Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+* [Safety and Health Protocol]( https://mining.ca/flippingbooks/safety-and-health/)
 
-### Key Processes
-The following processes will participate in this GF as Governed Roles
+* [Tailings Management Protocol]( https://mining.ca/towards-sustainable-mining/protocols-frameworks/)
 
-* Credential Issuance: Will be made by ___________upon receiving data from mining sector companies
-* Verification:  The process by which _________ will verify the originator of TSM credentials
-* TSM Receipt: Process whereby TSM credentials of subject mining sector companies will be collected by the MAC repository.
+* [Water Stewardship Protocol]( https://mining.ca/flippingbooks/water-stewardship/)
 
-### Key Trust Decisions 
-The trust decisions made under this GF is the qualification and determination the score of TSM performance indicator and the determination of Credential Issuance to ___________________.
+A detailed description of the protocols can be accessed at: mining.ca. A primer on TSM Protocols is available [here](https://mining.ca/resources/guides-manuals/tsm-101-a-primer/). TSM credential is a combination of pass/fail scores and letter grades ranging from Level C to Level AAA. The TSM reports acts as a reference to mining stakeholders, such as investors and purchasers. 
 
-### Out Of Scope
-* Indicators not included in the TSM protocol
-* Credentials issued by other authorities
-* Evaluation of other priorities
+## Principles
 
-## Objectives 
-The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _____________credentials to be applied to _____________so that _____________ can assess mining companies’ performance on a provincial level. 
+TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which all participating members must commit to. These [Guiding Principles](https://mining.ca/download/36658/), address the expectation of its members towards adopting social, economic and environmental practices that align with the priorities and values of their communities of interest. 
 
-## Principles 
-TSM has a set of [Guiding Principles](https://mining.ca/download/36658/), which all participating members must commit to. These [Guiding Principles](https://mining.ca/download/36658/), address the expectation of its members towards adopting social, economic and environmental practices that align with the priorities and values of their communities of interest.
+## Key Roles
 
-## General Requirements
+*  **MAC**: MAC is the TSM governing authority. Additionally, MAC will train and setup new members to report their TSM scores using an [online portal]( https://mining.ca/towards-sustainable-mining/submit-tsm-data/). If a member struggles to achieve acceptable TSM scores, MAC will assist them in adopting the necessary operational change to improve the TSM scores of these members.
 
+*  **MAC Members**: New MAC members have three years to start publicly reporting, allowing time to train employees for full implementation. Once trained MAC members must annually self-assess their performance against all indicators under the TSM protocols using the rating system (see Section: “Key Processes”).
+
+*  **Verification Service Provider (VSP)**: The VSP acts as auditors’ validation self assessed TSM scores. Every three years, a VSP critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP can be found [here](https://mining.ca/wp-content/uploads/dlm_uploads/2022/03/2022-March-Verifier-List.pdf).  
+##General Requirements
 All members of MAC must adhere to the TSM reporting requirements:
 
 * Self-assessed TSM performance indicators must be reported to MAC annually. Amendments to this requirement are offered to high TSM performers and described in the [TSM Primer]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/04/TSM-Primer-English.pdf) under the section labelled “Optional Reporting and Verification Process”)
 
-* Every three years, a Verification Service Provider (VSP) critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP is provided [here](www.mining.ca/towardssustainable-mining)
+* Every three years, a Verification Service Provider (VSP) critically reviews a company’s self-assessments to determine if there is adequate evidence to support the performance ratings reported. A list of VSP is provided [here]( https://github.com/bcgov/bc-vcpedia/wiki/www.mining.ca/towardssustainable-mining)
 
 * In the year of external verification, a company’s CEO, or equivalent, is required to submit a letter to MAC that confirms the external verification has been conducted in accordance with the Terms of Reference for VSPs.
 
 * Each year, MAC’s independent COI Panel selects a sample of companies to present and discuss their TSM results
 
 * Each member assigns a senior employee as an Initiative Leader. This person is responsible for coordinating and leading the implementation of TSM within the company and typically has a direct reporting relationship with the company’s Board representative.
-
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document.
 
-* All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording.
-* Mines must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
-* All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
-* All governed parties shall abide by a Code of Conduct
+* All articles concerning ESG data must not sold to third parties. All governing parties shall implement responsible use policies that apply to ESG recording.
 
-# Revisions
+* Mines must identify themselves using high assurance verifiable credentials when submitting information related to ESG
+
+* All governed parties shall abide by a Code of Conduct
+Self-Assessed TSM reports must be submitted to MAC by ___ deadline date________
+
+## Key Processes
+
+# Key Trust Decisions
+
+The trust decisions made under this GF is the qualification and determination the score of TSM performance indicator and the determination of Credential Issuance to ___________________.
+
+# Implementation Process
+New members and new facilities have three years to prepare for submitting their fist TSM report. A full description of this implementation process can be found in the “TSM Implementation” section on page 17 of the TSM Primer.
+
+# Reporting Process
+
+A description of the scoring process for each TSM protocols is available here:
+
+* [Biodiversity Conservation Management Protocol]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/08/Biodiversity-2020-EN.pdf)
+
+* [Climate Change Protocol]( https://mining.ca/wp content/uploads/dlm_uploads/2021/08/FINAL-Climate-Change-Protocol-ENGLISH.pdf)
+
+* [Crisis Management Protocol]( https://mining.ca/resources/guides-manuals/crisis-management-and-communications-planning-protocol/)
+
+* [Indigenous and Community Relationships Protocol]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/06/Indigenous-and-Community-2019-EN.pdf)
+
+* [Prevention of Child and Forced Labor Protocol]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/06/Preventing-Child-and-Forced-Labour-Verification-Protocol-EN-JUNE-2019.pdf)
+
+* [Safety and Health Protocol]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/08/Safety-and-Health-2020-EN.pdf)
+
+* [Tailings Management Protocol]( https://mining.ca/resources/guides-manuals/tsm-tailings-management-protocol-2019-version/)
+
+* [Water Stewardship Protocol]( https://mining.ca/wp content/uploads/dlm_uploads/2021/08/Water-Stewardship-Protocol_Nov2018.pdf)
+Scores are by an assigned “TSM Initiative Leader” and submitted using the TSM [online portal](https://mining.ca/towards-sustainable-mining/submit-tsm-data/).
+
+## Verification Process
+
+Every three years TSM self-assessed scores are validated by an [appointed a TSM Verification Service Provide (VSP)](https://mining.ca/wp-content/uploads/dlm_uploads/2022/03/2022-March-Verifier-List.pdf). More information about the verification process can be found in the [TSM Verification Guide]( https://mining.ca/wp-content/uploads/dlm_uploads/2021/12/TSM-Verification-Guide.pdf)
+
+## Revisions
+
 A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
+
 * Revisions to the GF must be approved by _________________
+
 * At least one public review period should be held for all versions of the GF
+
 * Comment period during the review process must be held during ___________
+
 * Late comments shall not be accepted but may be considered in the following year’s version
 
 ## Extensions
