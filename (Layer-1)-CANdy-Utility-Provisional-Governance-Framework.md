@@ -4,7 +4,9 @@
 - Andrei Saikouski, IBM [@andreisaikouski](https://github.com/andreisaikouski)
 
 ## Contributors
-- 
+- Kyle Robinson [@krobinsonca](https://github.com/krobinsonca)
+- David Striling, IBM
+- John Ouilette, IBM
 
 ## Revision History
 | Version | Date | Revisions |
