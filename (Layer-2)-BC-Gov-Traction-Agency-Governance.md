@@ -21,6 +21,15 @@ The contact for petitioners and relying parties of this GF is
 ## Purpose
 This GF describes the BC Gov Traction agency used in the Traction Showcase (Alice/Faber/Acme). The agency is used for supporting BC Government applications with functionality for a wide range of interactions of issuing, holding and verifying credentials.
 
+## Objectives
+The objectives of BC Traction Provisional Governance Framework as follows:
+* Equip BC Traction with a Governance Framework that will iteratively mature as the service gains more adoption and that allows for agile responses to maturing standards within the Self-Sovereign Identity and Verifiable Credential communities
+* Establish technical and organizational measures that ensure trust and operational integrity between British Columbia provincial ministries and the operators of BC Traction.
+*** NEED POINT REGARDING CITIZEN / RESIDENT TRANSPARENCY PER .PPT**
+* Formalize the relationships and responsibilities between the Governing Entity, the Traction Development team, and the Traction Tenancy Operators in the design, build, release, and operation of the Traction Tenant Service. 
+* Support initial prioritized implementations of BC Traction and assess the viability and relevancy of the framework with real-world use-cases. 
+& Clarify the business and technical roles and responsibilities of the BC Traction Service and how it will interface with other technology providers within its digital trust ecosystem.
+
 ## Scope
 The GF covers the following components:
 
