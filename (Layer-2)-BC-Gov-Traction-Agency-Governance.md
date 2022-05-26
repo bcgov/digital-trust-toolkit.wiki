@@ -42,6 +42,30 @@ The governed roles in the BC Traction ecosystem are as follows:
 * Traction Innkeepers - DEFINITION
 
 ### Technical Standards
+The technical protocols and standards that BC Traction is built are as follows:
+* Aries Cloud Agent Python (ACAPY) 0.7X
+* W3C DIDCore V1.0
+
+The supported DID Methods are as follows:
+* DID:BCSovrin
+* DID:Sovrin
+* DID:INDY:CANDY: (Roadmap)
+* DID:INDY: (Roadmap)
+
+The supported Credential Formats are as follows:
+* Hyperledger Indy AnonCreds V1.0
+* W3C JSON-LD (Roadmap)
+
+The Envelope Protocols that BC Traction supports are as follows:
+* DIDComm V1
+
+The Transport Protocols that BC Traction supports are as follows:
+* HTTPS
+
+The Interoperability Profiles that BC Traction supports are as follows:
+* DIDComm V1
+* Aries Interop Profile 1.0
+* Aries Interop Profile 2.0
 
 ## Supporting Governance Frameworks
 The BC Gov Traction Agency adheres to the following Governance Frameworks to ensure interoperability:
