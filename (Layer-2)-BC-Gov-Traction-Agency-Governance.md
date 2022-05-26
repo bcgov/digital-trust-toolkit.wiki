@@ -19,7 +19,7 @@ The contact for petitioners and relying parties of this GF is
 * Email minesdigitaltrust@gov.bc.ca
 
 ## Purpose
-This GF describes the BC Gov Traction agency used in the Traction Showcase (Alice/Faber/Acme). The agency is used for supporting BC Government applications with functionality for a wide range of interactions of issuing, holding and verifying credentials.
+This GF describes the BC Gov Traction agency used in the Traction Showcase (Alice/Faber/Acme). The agency is used for supporting BC Government applications with functionality for a wide range of interactions of issuing, holding and verifying credentials. This governance framework will establish technology, interoperability, security, privacy, usability, accessibility, and data protection standards that establish trust in the development, operation, and use of the BC Traction Tenant Service. 
 
 ## Objectives
 The objectives of BC Traction Provisional Governance Framework as follows:
@@ -32,6 +32,16 @@ The objectives of BC Traction Provisional Governance Framework as follows:
 
 ## Scope
 The GF covers the following components:
+
+### Governed Roles
+The governed roles in the BC Traction ecosystem are as follows:
+* Governing Entity - DEFINITION 
+* Traction Users - DEFINITION 
+* Traction Developer - DEFINITION
+* Traction Operator - DEFINITION
+* Traction Innkeepers - DEFINITION
+
+### Technical Standards
 
 ## Supporting Governance Frameworks
 The BC Gov Traction Agency adheres to the following Governance Frameworks to ensure interoperability:
