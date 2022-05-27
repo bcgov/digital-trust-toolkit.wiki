@@ -35,11 +35,11 @@ The GF covers the following components:
 
 ### Governed Roles
 The governed roles in the BC Traction ecosystem are as follows:
-* Governing Entity - DEFINITION 
-* Traction Users - DEFINITION 
-* Traction Developer - DEFINITION
-* Traction Operator - DEFINITION
-* Traction Innkeepers - DEFINITION
+* Governing Entity - Responsible for defining, administrating, and operating the CANdy entity. 
+* Tenants - Business entities that use the service to issue, hold, and verify verifiable credentials.
+* Tenant Developer - Team responsible for the design, build, and maintenance of the service. 
+* Wallet Service Operator - Team responsible for the hosting and operation of the production service. 
+* Traction Innkeepers - Administrative team that supports tenant integrations and onboarding to the service. 
 
 ### Technical Standards
 The technical protocols and standards that BC Traction is built are as follows:
@@ -66,6 +66,37 @@ The Interoperability Profiles that BC Traction supports are as follows:
 * DIDComm V1
 * Aries Interop Profile 1.0
 * Aries Interop Profile 2.0
+
+### Out of Scope
+- 
+
+## Member Management and Voting Policies
+
+### Member Hierarchy
+- 
+
+### Member Management Policies: Governing Entity
+- 
+
+### Member Management Policies: Tenants
+- 
+
+### Member Management Policies: Tenant Developer
+- 
+
+### Member Management Policies: Wallet Service Operator
+- 
+
+### Member Management Policies: Traction Innkeepers
+- 
+
+### Voting Methodology
+- 
+
+## Technical Policies
+
+### Wallet Service Operator Technical Policies
+- 
 
 ## Supporting Governance Frameworks
 The BC Gov Traction Agency adheres to the following Governance Frameworks to ensure interoperability:
