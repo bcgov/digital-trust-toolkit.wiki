@@ -5,9 +5,19 @@
 - Andrei Saikouski, IBM [@andreisaikouski](https://github.com/andreisaikouski)
 
 ## Contributors
-- Kyle Robinson [@krobinsonca](https://github.com/krobinsonca)
+- Kyle Robinson [@krobinsonca](https://github.com/krobinsonca) (British Columbia)
 - David Stirling, IBM
 - John Ouilette, IBM
+- Philippe Foucault (Quebec)
+- Aisosa Ebomoyi (Ontario)
+- Charles Macpherson (British Columbia)
+- Donato Coladipietra (Ontario)
+- Marco Rompré (Quebec)
+- Nancy Norris (British Columbia)
+- Oliver Jones (British Columbia)
+- Philippe Bourque (Quebec)
+- Sylvain Martel (Quebec)
+- Wade Barnes
 
 ## Revision History
 Version | Date | Revisions | Author
@@ -22,7 +32,7 @@ This governance framework document has been developed in accordance with the [Tr
 This framework has been developed by select representatives from the provinces of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of this GF is to enable human and technical trust through the policies and procedures used to establish and operate the Governing Entity and the public CANdyDID utility 
+The purpose of this GF is to enable human and technical trust through the policies and procedures used to establish and operate the Governing Entity and the public CANdy DID utility 
 
 ## Objectives
 The objectives of this Provisional Governance Framework are as follows:
@@ -30,7 +40,7 @@ The objectives of this Provisional Governance Framework are as follows:
 - Define a governing framework that will enable the creation of the CANdy Governing Entity and Governing Authority
 - Reliably provide the information that is needed about the credential issuing service (government program) and the structure (definition) of credentials that are issued.
 - Demonstrate draft governing framework in action through pilots following initialization of the CANdy utility
-- Maintain provincial sovereignty over their jurisdictional administration, operation, and management of the CANdyledger and Registered Entities in accordance with the governance framework.
+- Maintain provincial sovereignty over their jurisdictional administration, operation, and management of the CANdy ledger and Registered Entities in accordance with the governance framework.
 
 ## Scope
 
@@ -50,7 +60,7 @@ The following are other relevant stakeholders of the trust community:
 ### Technical Summary
 Item | Details
 ----- | ----------
-Technical Protocol | The CANdyUtility is built to conform to the following standards and protocols: <br/>• HyperLedgerIndy v1.12.4 (or higher) <br/>• W3C DID Corev1.0
+Technical Protocol | The CANdy Utility is built to conform to the following standards and protocols: <br/>• HyperLedgerIndy v1.12.4 (or higher) <br/>• W3C DID Corev1.0
 DID Method | `DID:INDY:CANdy:` v1.13.x (depends on release status on July 26, 2022)
 Utility Supporters | Anyone using the published `DID:INDY:CANdy` universal resolver can resolve a `DID:INDY:CANdy` DIDDoc
 Verifiable Credential Supporters | AnonCreds 1 *(Current State)* (JSON) <br/>W3V Verifiable Credentials JSON-LD *(future)*
@@ -75,7 +85,7 @@ The CANdy Provisional Governing Entity (PGE) shall only consist of Trustees from
 
 The Provisional Governing Authority for CANdy is the CANdy Board of Trustees - this board is chaired by the collective number of individuals that have been duly delegated as Trustees from their respective province. Participating provinces are required to have a minimum and maximum of three Trustees, the minimum number of approvals required to write a transaction to the ledger. 
 
-Collectively, the Trustees make up the CANdy Board of Trustees which adminstrate the operation and evolution of the CANdy  provisional governance entity, framework, and network.
+Collectively, the Trustees make up the CANdy Board of Trustees which adminstrate the operation and evolution of the CANdy provisional governance entity, framework, and network.
 
 **Responsibilities**
 The responsibilities of the CANdy Governing Authority are to: 
@@ -221,7 +231,7 @@ Offboarding Policies | • In what scenarios might a registered entity be offboa
 ***Pending Questions:***
 Topic | Question
 --- | -------
-Onboarding Policies | • What entities can read the ledger? (assuming publicly available to all) <br/>• What are the minimum requirements and qualifications to be a Ledger Reader <br/>• Are there costs to read the CANdyledger? (assume no) <br/>• Are there requirements to be a technical integrator with the CANdynetwork to read and resolve did documents and credential definitions? <br/>• What rights do Ledger Readers members have within the network? (assuming none other than the ability to read ledger)
+Onboarding Policies | • What entities can read the ledger? (assuming publicly available to all) <br/>• What are the minimum requirements and qualifications to be a Ledger Reader <br/>• Are there costs to read the CANdy ledger? (assume no) <br/>• Are there requirements to be a technical integrator with the CANdy network to read and resolve did documents and credential definitions? <br/>• What rights do Ledger Readers members have within the network? (assuming none other than the ability to read ledger)
 Maintenance Policies | • Are there ongoing policies that members need to adhere to? Is this done a yearly basis? What are the audit policies? <br/>• Are the maintenance commitments that must be met ongoing to remain a Ledger Reader? <br/>• Are there ongoing costs to be a ledger reader? <br/>• What are the acceptable terms of use to be a Ledger Reader? 
 Offboarding Policies | • How do we agree or vote on removing an entity from CANdy? (assume this is not actually possible as ledger is public.) <br/>• What is required to offboard a member? <br/>• Is there a mechanism to prevent someone from accessing the ledger if they are a bad actor / offboarded?
 
@@ -249,8 +259,8 @@ Offboarding Policies | • How do we agree or vote on removing an entity from CA
 | • What are the initialization requirements when establishing a new node? |
 | • What are the Technical & Organizational Measures (TOMs) for implementing a node? |
 | • What are the security requirements to implement and operate a node? |
-| • What are the technical requirements for a CANdynode? |
-| • What are the maintenance requirements for a CANdynode? |
+| • What are the technical requirements for a CANdy node? |
+| • What are the maintenance requirements for a CANdy node? |
 | • What is the process to decommission a node? |
 | • What are the versioning requirements for Node Operators? Do operators need to support specific or range of versions? |
 
