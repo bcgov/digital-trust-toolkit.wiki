@@ -33,7 +33,8 @@ The objectives of BC Traction Provisional Governance Framework as follows:
 * Clarify the business and technical roles and responsibilities of the BC Traction Service and how it will interface with other technology providers within its digital trust ecosystem.
 
 ## Guiding Principles
-The Provisional Governing Entity adheres to the [Digital Principles](https://digital.gov.bc.ca/resources/digital-principles) promoted by British Columbia's Digital Government branch: https:/
+
+The Provisional Governing Entity adheres to the [Digital Principles](https://digital.gov.bc.ca/resources/digital-principles) promoted by British Columbia's Digital Government branch.
 
 ## Scope
 The GF covers the following components:
