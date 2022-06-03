@@ -36,30 +36,30 @@ The purpose of this GF is to enable human and technical trust through the polici
 
 ## Objectives
 The objectives of this Provisional Governance Framework are as follows:
-- Support the initialization activities for *July 26th, 2022*
-- Define a governing framework that will enable the creation of the CANdy Governing Entity and Governing Authority
-- Reliably provide the information that is needed about the credential issuing service (government program) and the structure (definition) of credentials that are issued.
-- Demonstrate draft governing framework in action through pilots following initialization of the CANdy utility
-- Maintain provincial sovereignty over their jurisdictional administration, operation, and management of the CANdy ledger and Registered Entities in accordance with the governance framework.
-- Define the foundational rules & policies for operation of the CANdy network, and of the nodes on the network.
-- Create and define member management policies that will encourage an increase in the number of trustees, stewards and endorsers to the network.
+* Support the initialization activities for *July 26th, 2022* launch of CANdy.
+* Define a provisional governing framework that will enable the creation of the provisional CANdy Governing Entity and Governing Authority.
+* Reliably provide the information that is needed about the credential issuing service (government program) and the structure (definition) of credentials that are issued.
+* Demonstrate draft governing framework in action through pilots following initialization of the CANdy utility
+* Maintain provincial sovereignty over their jurisdictional administration, operation, and management of the CANdy ledger and Registered Entities in accordance with the governance framework.
+* Define the foundational rules & policies for operation of the CANdy network, and of the nodes on the network.
+* Create and define member management policies that will encourage an increase in the number of trustees, stewards and endorsers to the network.
 
 ## Scope
 
 ### Governed Roles
 The governed roles in the trust community are as follows:
 
--Governing Authority Board of Trustees – The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Provinces and Territories, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
+* Governing Authority Board of Trustees – The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Provinces and Territories, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
 
--Trustee – Delegated authority that is responsible for the onboarding and management of Stewards and Endorsers and operation of the network (update, auth roles, add / remove stewards & endorsers, manage network) (required to have a DID.
+* **Trustee** – Delegated authority that is responsible for the onboarding and management of Stewards and Endorsers and operation of the network (update, auth roles, add / remove stewards & endorsers, manage network) (required to have a DID.
 
--Steward / Node Operators – Permissioned, technical operator of a CANdy peer that is responsible for initializing and maintain a CANdy peer and submitting transactions to the ledger. (is not required to have a DID)
+* **Steward** / Node Operators – Permissioned, technical operator of a CANdy peer that is responsible for initializing and maintain a CANdy peer and submitting transactions to the ledger. (is not required to have a DID)
 
--Endorsers – Type of node operator that is responsible for signing ledger transactions for DID document, schema, and credential definition events from known, trusted entities. (is not required to have a DID)
+* **Endorsers** – Type of node operator that is responsible for signing ledger transactions for DID document, schema, and credential definition events from known, trusted entities. (is not required to have a DID)
 
--Registered Entity – made up of entities with a DID:CANdy – the entity could issue, hold, and verify (required to have a DID)
+* **Registered Entity** – made up of entities with a DID:CANdy – the entity could issue, hold, and verify (required to have a DID)
 
--Ledger Readers – made up of unregistered entities that can read the DID:CANdy to resolve DID documents (is not required to have a DID)
+* **Ledger Readers** – made up of unregistered entities that can read the DID:CANdy to resolve DID documents (is not required to have a DID)
 
 
 ### Other Relevant Stakeholders
