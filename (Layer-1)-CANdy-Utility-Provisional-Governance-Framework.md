@@ -49,7 +49,7 @@ The objectives of this Provisional Governance Framework are as follows:
 ### Governed Roles
 The governed roles in the trust community are as follows:
 
-* Governing Authority Board of Trustees – The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Provinces and Territories, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
+* **Governing Authority Board of Trustees** – The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Provinces and Territories, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
 
 * **Trustee** – Delegated authority that is responsible for the onboarding and management of Stewards and Endorsers and operation of the network (update, auth roles, add / remove stewards & endorsers, manage network) (required to have a DID.
 
@@ -292,8 +292,8 @@ Offboarding Policies | • How do we agree or vote on removing an entity from CA
 ## Localization
 - The standard language for this governing framework is American English. 
 
-## Governing Authority
-The governing authority for the CANdy Network is made up of members from British Columbia, Ontario, and Quebec and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework.
+## Governing & Administrating Authority
+The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Provinces and Territories, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
 
 The contact for petitioners and relying parties of this GF is
 * Name ___________
