@@ -64,7 +64,8 @@ The governed roles in the trust community are as follows:
 
 ### Other Relevant Stakeholders
 The following are other relevant stakeholders of the trust community:
-- // todo
+* **Technical Integrators** - Technology solution providers that integrate with the CANdy ledger into their own solution.
+* **Governing Entity** - The organization that is responsible for the administration of the governance framework and governed roles. 
 
 ### Guiding Principles
 - // todo
