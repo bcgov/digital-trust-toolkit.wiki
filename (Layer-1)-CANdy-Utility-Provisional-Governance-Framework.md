@@ -103,7 +103,7 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 ### Member Management Policies: Jurisdictions
 
-**General Requirements**
+**General**
 
 **On-boarding Requirements**
 
@@ -113,7 +113,7 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 ### Member Management Policies: Board of Trustees
 
-**General Requirements:**
+**General**
 
 The CANdy Provisional Governing Entity (PGE) is the entity that is responsible for the governance and operation of the CANdy network. The PGE shall have a unique DID:CANdy DID and that DID shall be published in the CANdy Provisional Governing Framework (PGF).
 
@@ -142,19 +142,9 @@ The responsibilities of the CANdy Governing Authority are to:
 
 * If a jurisdiction elects to no longer participate in the CANdy Governing Entity, then their delegated Trustees will be demoted to non-privileged DIDs.
 
-**Voting Policies**
-
-Trustees can vote on the following:
-* Writing (on-boarding) a DID:INDY:CANdy for a Registered Entity to the CANdy network. 
-* Expansion of the CANdy Board of Trustees to another Canadian Provinces or Territory. 
-
-Voting Methodology:
-
-* Provinces are entitled to a minimum and maximum of 3 Trustees and Votes on the CANdy Board of Trustees. 
-
 ### Member Management Policies: Trustees
 
-**General Requirements:**
+**General**
 
 Trustee is a role that can be assigned to a named delegate's DID:INDY:CANdy. Trustees participates as voting members in the CANdy Board of Trustees and are responsible for the administration and operation of their jurisdiction's participation in CANdy. Each jurisdiction can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements.
 
@@ -199,20 +189,9 @@ The process to demote the role of a DID:CANdy from a Trustee to a non-role holdi
 * placeholder
 * placeholder
 
-**Voting Policies**
-
-Trustees can vote on the following:
-* Writing (on-boarding) a DID:INDY:CANdy for a Registered Entity to the CANdy network. 
-* Expansion of the CANdy Board of Trustees to another Canadian Provinces or Territory. 
-
-**Voting Methodology:**
-
-* Provinces are entitled to a minimum and maximum of 3 Trustees and Votes.
-* Three votes are required to onboard Stewards and Endorsers to CANdy.
-
 ### Member Management Policies: Stewards 
 
-**General Requirements**
+**General**
 
 Steward is a title given to entities that are CANdy Node Operators and are not required to have a DID:INDY:CANdy. Any Canadian entity can act as a Steward so long as they have been voted in to be a Node Operator by the CANdy Board of Trustees and continually adhere to the policies for Stewards. 
 
@@ -260,7 +239,11 @@ A Province's Trustees can vote to offboard an entity within their jurisdiction a
 
 ### Member Management Policies: Registered Entities
 
+**General**
+
 Registered entities are any Canadian entity that have been provisioned a DID:CANdy. Trustees are responsible for provisioning entities with a DID:CANdy. Regisitered entities that do not have an elevated role of Trustee or Endorser are referred to as non-privileged DIDs.
+
+DID:CANdy has been primarily designed for usage by enterprises, governments, non-profits, and other business-type entities. DID:CANdy DIDs can also be provided to a jurisdiction's delegated Trustee or Endorser. 
 
 Any transaction that a non-privileged DID:CANdy entity authors must be endorsed by an Endorser before they can write the transaction to the ledger. Currently, Registered Entities can write updates to their DID Document with endorsement from the Endorser. 
 
@@ -271,10 +254,6 @@ Registered entities can author the following transactions to the CANdy Ledger:
 * Revocation index updates
 
 Each transaction requires at least one signature by an Endorser before the transaction be written to the ledger. 
-
-**General Requirements**
-
-DID:CANdy has been primarily designed for usage by enterprises, governments, non-profits, and other business-type entities. DID:CANdy DIDs can also be provided to a jurisdiction's delegated Trustee or Endorser. 
 
 **On-boarding Requirements**
 
@@ -297,6 +276,26 @@ Each jurisdiction has the right to set their own policies, procedures, and requi
 The CANdy Ledger is publicly available and can be queried and read by any individual or entity that wishes to do so. Ledger readers may be technical integrators that wish to resolve DIDs from the Ledger as well as retrieve credential schemas and credential definitions.
 
 Because the CANdy Ledger is publicly available there are not on-boarding, maintenance, or off-boarding requirements that this role-type needs to adhere to.
+
+## Voting Methodology:
+
+The following decisions must be decided on by votes from the all the Trustees that participate in CANdy Board of Trustees. Each Trustee is entitled to a single vote and jurisdictions have no more than three votes in total, their required number of Trustees. 
+
+| **Topic** | **Threshold** |
+| -------- | -------- |
+| Expand CANdy Board of Trustee member to include an additional jurisdiction | 66% of Board of Trustee votes |
+| Publish revisions to the Provisional Governance Framework | 66% of Board of Trustee votes |
+| Change the Governing Entity from on Entity to an another | 66% of Board of Trustee votes |
+| Onboard or offboard an additional Steward (node operator) | 66% of Board of Trustee votes |
+| Onboard or offboard an node / peer from the CANdy network | 66% of Board of Trustee votes |
+
+The following decisions must be decided on by votes from Trustees. Each Trustee is entitled to a single vote.
+
+| **Topic** | **Threshold** |
+| -------- | -------- |
+| Onboard a new entity within a jurisdiction to CANdy as a registered entity | 3 Trustee votes within a Jurisdiction |
+| Delegating a replacement Trustee for a jurisdiction | Jurisdictions have the right to set their own policies and requirements for qualifying and nominating new Trustees |
+| Delegating a replacement Endorser for a jurisdiction | Jurisdictions have the right to set their own policies and requirements for qualifying and nominating new Endorsers |
 
 ## Technical Policies
 
