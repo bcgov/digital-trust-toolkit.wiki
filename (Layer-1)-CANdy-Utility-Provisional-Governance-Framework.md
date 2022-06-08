@@ -91,14 +91,14 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 ![Member Hierarchy Overview for the Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/Member%20Hierarchy%20Overview%20for%20the%20Provisional%20Governing%20Entity.png?raw=true)
 
-### Member Management Policies: Governing Entity
+### Member Management Policies: Governing Entity - Board of Trustees
 
 **General Requirements:**
-The CANdy Provisional Governing Entity (PGE) shall only consist of Trustees from provincial, territorial, and federal Canadian government entities. The PGE shall have a unique DID:CANdy DID and that DID shall be published in the CANdy Provisional Governing Framework (PGF).
+The CANdy Provisional Governing Entity (PGE) is the entity that is responsible for the governance and operation of the CANdy network. The PGE shall have a unique DID:CANdy DID and that DID shall be published in the CANdy Provisional Governing Framework (PGF).
 
-The Provisional Governing Authority for CANdy is the CANdy Board of Trustees - this board is chaired by the collective number of individuals that have been duly delegated as Trustees from their respective province. Participating provinces are required to have a minimum and maximum of three Trustees, the minimum number of approvals required to write a transaction to the ledger. 
+The Provisional Governing Authority for the CANdy Provisional Governing Entity is the CANdy Board of Trustees - this board is chaired by the cumulative number of individuals that have been duly delegated as Trustees from their jurisdictions. The Board of Trustees shall only consist of Trustees aligned to a participating Canadian provincial, territorial, or federal Canadian government entities. Participating jurisdictions are required to have three active Trustees.
 
-Collectively, the Trustees make up the CANdy Board of Trustees which adminstrate the operation and evolution of the CANdy provisional governance entity, framework, and network.
+Collectively, the Trustees make up the CANdy Board of Trustees which administrate the operation and evolution of the CANdy provisional governance entity, framework, and network. Jurisdictions participating in the CANdy Governing Entity are responsible for any costs incurred through their participation. 
 
 **Responsibilities**
 The responsibilities of the CANdy Governing Authority are to: 
@@ -108,14 +108,14 @@ The responsibilities of the CANdy Governing Authority are to:
 * Members of the CANdy Provisional Governing Entity are wholly responsible for any costs derived from hosting and operating nodes; and their participation as Trustees and in the CANdy network.
 
 **Onboarding Policies:**
-* How do we agree on adding a new entity (province) as a participant in the governing entity with Trustees
+* The CANdy Board of Trustees can be expanded to additional Canadian jurisdictions by a majority vote specified in the Voting Methodology section. 
+* Once the Board of Trustee membership has been expanded to an additional Canadian jurisdiction, the Trustees from that jurisdiction shall be provided a DID:CANdy with the role of 'Trustee.' 
 
 **Maintenance Policies:**
+* Jurisdictions must maintain three active Trustee delegates.
 
 **Offboarding Policies:**
-* How does a participating member elect to offboard themselves from CANdy?
-* What is the process to off-board a province from the CANdy board of trustees and network as Trustees and possibly as Operators? 
-* 
+* If a jurisdiction elects to no longer participate in the CANdy Governing Entity, then their delegated Trustees will be demoted to non-privileged DIDs.
 
 **Voting Policies**
 Trustees can vote on the following:
@@ -125,22 +125,17 @@ Trustees can vote on the following:
 Voting Methodology:
 * Provinces are entitled to a minimum and maximum of 3 Trustees and Votes on the CANdy Board of Trustees. 
 
-
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • How do we agree or vote on adding a new entity (province)? <br/>• Are there different levels of membership within the Governing Entity (founder vs. non-founder) <br/>• Are there costs to join the CANdy entity?•Are there minimum requirements to be a member of the CANdy governing entity <br/>• What rights do Governing Entity members have within the network?
-Maintenance Policies | • Are there ongoing policies that members need to adhere to? Is this done a yearly basis? What are the audit policies? <br/>• Are the maintenance commitments that must be met ongoing to remain a Governing Entiy Member? <br/>• Are there ongoing costs to join the CANdy entity?
-Offboarding Policies | • How do we agree or vote on removing an entity from CANdy? <br/>• What is required to offboard a member?
-
 ### Member Management Policies: Trustees
 
 **General Requirements:**
-Trustee is a role that can be assigned to a named delegate's DID:INDY:CANdy. Trustees participates as voting members in the CANdy Board of Trustees and are responsible for the administration and operation of their province's participation in CANdy. 
+Trustee is a role that can be assigned to a named delegate's DID:INDY:CANdy. Trustees participates as voting members in the CANdy Board of Trustees and are responsible for the administration and operation of their jurisdiction's participation in CANdy. Each jurisdiction can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements.
 
-Participating provinces are required to have a minimum and maximum of three Trustees, the minimum number of approvals required to write a transaction to the ledger. Trustees can only onboard and administrate Registered Entities, Stewards, and other Trustees within their jurisdiction.
+Participating provinces are required to have three Trustees at all times. Trustees can only onboard and administrate Registered Entities, Stewards, and other Trustees within their jurisdiction.
+
+In the instance that a Trustee no longer meets the requirements to be a Trustee, the jurisdiction should demote the individual's DID so that it has no Trustee privileges assigned to it and begin to identity a new Trustee. 
 
 **Responsibilities**
+
 The responsibilities of Trustees are to: 
 * Participate as a voting member of the CANdy Board of Trustees
 * Participate as a voting member in the addition and on-boarding of new Canadian government entities as Registered Entities on the CANdy network. 
@@ -150,8 +145,11 @@ The responsibilities of Trustees are to:
 * Inform the CANdy Board of Trustees about the onboarding of new Stewards and Registered Entities, and change of Trustees. 
 
 **Onboarding Policies:**
+
+Each jurisdiction has the right to set their own policies and procedures for qualifying and nominating its Trustees to the CANdy Board of Trustees. The CANdy Provisional Governing Frameworks sets minimum requirements for Trustees that all jurisdictions shall adhere to.
+
 Requirements to be on-boarded as a Trustee are:
-* The individual must be actively employed or contracted with a participating province or territory
+* The individual must be actively employed or contracted with a participating jurisdiction.
 * Trustees must have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
 
 The process to elevate / promote the role of a DID:CANdy from Registered Entity to Trustee is:
@@ -159,11 +157,15 @@ The process to elevate / promote the role of a DID:CANdy from Registered Entity 
 * placeholder
 
 **Maintenance Policies:**
+
+Each jurisdiction has the right to set their own policies and procedures for any requirements to maintain the role of Trustee on the CANdy Board of Trustees.
+
 To maintain status as a Trustee, the named delegate must:
 * Remain actively employed or contracted with a participating Province or Territory. 
 
 **Offboarding Policies:**
-* Participating Provinces have the right to identify and delegate the role of Trustee from individual to another as they determine best as long as they consistently maintain the required number of 3 Trustees for their Province. 
+
+Each jurisdiction has the right to set their own policies and procedures for when an individual may be off-boarded as Trustee from the CANdy Board of Trustees.
 
 The process to demote the role of a DID:CANdy from a Trustee to a non-role holding Registered Entity is:
 * placeholder
@@ -174,38 +176,35 @@ Trustees can vote on the following:
 * Writing (on-boarding) a DID:INDY:CANdy for a Registered Entity to the CANdy network. 
 * Expansion of the CANdy Board of Trustees to another Canadian Provinces or Territory. 
 
-Voting Methodology:
+**Voting Methodology:**
 * Provinces are entitled to a minimum and maximum of 3 Trustees and Votes.
 * Three votes are required to onboard Stewards and Endorsers to CANdy.
-
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • Provincial and Federal ministries that are part of the CANdy Governing Entity have the authority to determine who can run a node. <br/>• What are the qualifications and requirements to be a node operator? <br/>• How do we agree or vote on adding a new node operator by governing entity member? <br/>• Who bears the cost to maintain the nodes? <br/>• Are there minimum requirements to be a CANdy node operator? <br/>• What rights do Node Operators have within the CANdy network? <br/>• What responsibilities do Node Operators have within the CANdy network? (SLAs) <br/>• What SLAs or contractual requirements do Node Operators need to meet to provide a Node. <br/>• What are the requirements to establish a new Node?
-Maintenance Policies | • Are there ongoing policies that Node Operators need to adhere to? Is this done on an annual basis? <br/>• Is there auditing of Node Operators? What are the audit policies? <br/>• Are there ongoing costs to be node operator?
-Offboarding Policies | • Under what circumstances might a Node Operator be offboarded from CANdy? (can you get kicked out?) <br/>• How do we agree or vote on removing a Node Operator from CANdy? <br/>• What are the requirements to offboard a Node Operator? <br/>• What is required to decommission a node?
 
 ### Member Management Policies: Stewards 
 
 **General Requirements**
-Steward is a title given to entities that are CANdy Node Operators and are not required to have a DID:INDY:CANdy. Any Canadian entity can act as a Steward so long as they have been duly approved to be a Node Operator and continually adhere to the policies for Stewards. 
 
-**Onboarding Policies:**
-Stewards must having the voting approval from 3 Trustees within their province to become a CANdy Node Operator.  
+Steward is a title given to entities that are CANdy Node Operators and are not required to have a DID:INDY:CANdy. Any Canadian entity can act as a Steward so long as they have been voted in to be a Node Operator by the CANdy Board of Trustees and continually adhere to the policies for Stewards. 
+
+The CANdy Board of Trustees recognizes that, currently, the performance of Indy Nodes begins to degrade after 25 nodes have been established.
+
+**On-boarding Policies:**
+
+The addition and removal of Stewards and Nodes from the CANdy network can affect the performance, resilience, and data integrity for all members. 
+
+If a jurisdiction wants to onboard an additional Steward or Node to the network, the jurisdiction must bring it to a vote. The addition of Stewards or Nodes to the network requires 66% of the CANdy Board of Trustees to vote in favor of the proposal.
 
 **Maintenance Policies:**
-* Stewards are responsible for the cost of installing, operating, and maintaining CANdy nodes, infrastructure, and technical teams.
+* The jurisdictions that responsible for the Steward are responsible for the cost of installing, operating, and maintaining any nodes, infrastructure, or technical teams.
 * Stewards must adhere to the policies and requirements outlined in the Node Operator Technical Policies.
 
-**Offboarding Policies:**
-A Province's Trustees can vote to offboard an entity within their jurisdiction as Steward from CANdy with three votes. 
+**Off-boarding Policies:**
 
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • Provincial and Federal ministries that are part of the CANdy Governing Entity have the authority to determine who can run a node. <br/>• What are the qualifications and requirements to be a node operator? <br/>• How do we agree or vote on adding a new node operator by governing entity member? <br/>• Who bears the cost to maintain the nodes? <br/>• Are there minimum requirements to be a CANdynode operator? <br/>• What rights do Node Operators have within the CANdy network?  <br/>• What responsibilities do Node Operators have within the CANdynetwork? (SLAs) <br/>• What SLAs or contractual requirements do Node Operators need to meet to provide a Node. <br/>• What are the requirements to establish a new Node?
-Maintenance Policies | • Are there ongoing policies that Node Operators need to adhere to? Is this done on an annual basis? <br/>• Is there auditing of Node Operators? What are the audit policies? <br/>• Are there ongoing costs to be node operator?
-Offboarding Policies | • Under what circumstances might a Node Operator be offboarded from CANdy? (can you get kicked out?) <br/>• How do we agree or vote on removing a Node Operator from CANdy? <br/>• What are the requirements to offboard a Node Operator? <br/>• What is required to decommission a node?
+The addition and removal of Stewards and Nodes from the CANdy network can affect the performance, resilience, and data integrity for all members. 
+
+If a jurisdiction wants to off-board a  Steward or Node from the network that it is responsible for, the jurisdiction must bring it to a vote to the CANdy Board of Trustees. The removal of Stewards or Nodes to the network requires 66% of the CANdy Board of Trustees to vote in favor of the proposal.
+
+When off-boarding a Steward or Node from the network, the Board of Trustees should confirm that the Steward or Nodes are not the sole record of the network's genesis files. 
 
 ### Member Management Policies: Endorsers
 **General Requirements**
@@ -225,31 +224,45 @@ Endorsers must having the voting approval from 3 Trustees within their province 
 **Offboarding Policies:**
 A Province's Trustees can vote to offboard an entity within their jurisdiction as Endorser from CANdy with three votes. 
 
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • Provincial and Federal ministries that are part of the CANdy Governing Entity have the authority to determine who can run a node. <br/>• What are the qualifications and requirements to be a node operator? <br/>• How do we agree or vote on adding a new node operator by governing entity member? <br/>• Who bears the cost to maintain the nodes? <br/>• Are there minimum requirements to be a CANdy node operator? <br/>• What rights do Node Operators have within the CANdynetwork? <br/>• What responsibilities do Node Operators have within the CANdynetwork? (SLAs) <br/>• What SLAs or contractual requirements do Node Operators need to meet to provide a Node. <br/>• What are the requirements to establish a new Node?
-Maintenance Policies | • Are there ongoing policies that Node Operators need to adhere to? Is this done on an annual basis? <br/>• Is there auditing of Node Operators? What are the audit policies? <br/>• Are there ongoing costs to be node operator?
-Offboarding Policies | • Under what circumstances might a Node Operator be offboarded from CANdy? (can you get kicked out?) <br/>• How do we agree or vote on removing a Node Operator from CANdy? <br/>• What are the requirements to offboard a Node Operator? <br/>• What is required to decommission a node?
-
 ### Member Management Policies: Registered Entities
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • What types of entities can be onboarded to CANdy and provided a DID? (issuers, holders, verifiers, companies, governments, individuals, foreign governments, etc.) <br/>• What are the requirements and qualifications to be onboarded to CANdy? <br/>• What is the process to agree or vote on additinga new registered entity? <br/>• Who can onboard a registered entity? (is this done by the node operator or the governing entity?) <br/>• Are there different levels of membership for registered entities? <br/>• Are there identity verification policies that are required before onboarding an entity? <br/>• Are there costs to the registered entity to be registered on CANdy? <br/>• What rights do registered entities have within the network?  <br/>• What actions can a registered entity take on the CANdy ledger? 
-Maintenance Policies | • What are the acceptable uses of the CANdy network for a registered entity? <br/>• Are there ongoing policies that registered entities need to adhere to? <br/>• Are there ongoing costs to stay a member the CANdyentity? <br/>• Who can updated a registered entity’s DID document? 
-Offboarding Policies | • In what scenarios might a registered entity be offboarded from the CANdynetwork? <br/>• How do we agree or vote on removing an entity from CANdy? <br/>• What is required to offboard a registered entity?
+
+Registered entities are any Canadian entity that have been provisioned a non-privileged DID:CANdy. Trustees are responsible for provisioning entities with a DID:CANdy. 
+
+Any transaction that a non-privileged DID:CANdy entity authors must be endorsed by an Endorser before they can write the transaction to the ledger. Currently, Registered Entities can write updates to their DID Document with endorsement from the Endorser. 
+
+The issuance of credentials that reference a credential definition registered with their DID:CANdy do not require any endorsement from any governed role type. 
+
+Registered entities can author the following transactions to the CANdy Ledger:
+* Credential definitions
+* Revocation index updates
+
+Each transaction requires at least one signature by an Endorser before the transaction be written to the ledger. 
+
+**General Requirements**
+
+DID:CANdy has been primarily designed for usage by enterprises, governments, non-profits, and other business-type entities. DID:CANdy DIDs can also be provided to a jurisdiction's delegated Trustee or Endorser. 
+
+**On-boarding Requirements**
+
+Each jurisdiction has the right to set their own policies, procedures, and requirements for provisioning an entity with a DID:CANdy so long as they meet these minimum requirements:
+
+* DID:CANdy DIDs can only be provided to entities that are registered Canadian enterprise or government entities.
+* DID:CANdy DIDs can only be provided to individuals that have been delegated the role of Trustee or Endorser by their jurisdiction.  
+* Trustees coordinate the provisioning a DID:CANdy to an entity. All three Trustees within a jurisdiction must vote in favor of provisioning the entity with a DID.
+
+**Maintenance Requirements**
+
+* Once an entity has been provisioned with a DID:CANdy it is not possible to remove the DID from the ledger. Jurisdictions have the right to determine what credential definitions an entity can be associated with but once the association has been made it cannot currently be reversed. 
+
+**Off-boarding Requirements**
+
+* Once an entity has been provisioned with a DID:CANdy it is not possible to remove the DID from the ledger. Jurisdictions have the right to determine what credential definitions an entity can be associated with but once the association has been made it cannot currently be reversed. 
 
 ### Member Management Policies: Ledger Readers
-***Pending Questions:***
-Topic | Question
---- | -------
-Onboarding Policies | • What entities can read the ledger? (assuming publicly available to all) <br/>• What are the minimum requirements and qualifications to be a Ledger Reader <br/>• Are there costs to read the CANdy ledger? (assume no) <br/>• Are there requirements to be a technical integrator with the CANdy network to read and resolve did documents and credential definitions? <br/>• What rights do Ledger Readers members have within the network? (assuming none other than the ability to read ledger)
-Maintenance Policies | • Are there ongoing policies that members need to adhere to? Is this done a yearly basis? What are the audit policies? <br/>• Are the maintenance commitments that must be met ongoing to remain a Ledger Reader? <br/>• Are there ongoing costs to be a ledger reader? <br/>• What are the acceptable terms of use to be a Ledger Reader? 
-Offboarding Policies | • How do we agree or vote on removing an entity from CANdy? (assume this is not actually possible as ledger is public.) <br/>• What is required to offboard a member? <br/>• Is there a mechanism to prevent someone from accessing the ledger if they are a bad actor / offboarded?
 
-### Voting Methodology
-- // todo
+The CANdy Ledger is publicly available and can be queried and read by any individual or entity that wishes to do so. Ledger readers may be technical integrators that wish to resolve DIDs from the Ledger as well as retrieve credential schemas and credential definitions.
+
+Because the CANdy Ledger is publicly available there are not on-boarding, maintenance, or off-boarding requirements that this role-type needs to adhere to.
 
 ## Technical Policies
 
