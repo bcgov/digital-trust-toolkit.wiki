@@ -75,7 +75,7 @@ The following roles, solutions, and entities are out of scope from this governan
 ### Member Hierarchy
 The following is a *draft* overview of the member hierarchy for the Provisional Governing Entity
 
-![Member Hierarchy Overview for the BC Traction Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/Member%20Hierarchy%20Overview%20for%20the%20BC%20Traction%20Provisional%20Governing%20Entity.png?raw=true)
+![Member Hierarchy Overview for the BC Traction Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Tenant%20Governend%20Roles%201.4.png)
 
 ### Member Management Policies: Governing Board
 
