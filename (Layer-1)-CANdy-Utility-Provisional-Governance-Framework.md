@@ -234,7 +234,7 @@ Endorsers can endorse the following transaction types on the CANdy ledger:
 
 **On-boarding Policies:**
 
-Endorsers must having the voting approval from 3 Trustees within their Jurisdiction to become an Endorser. 
+Jurisdictions can set their own policies to promote an individual as an Endorser.
 
 **Maintenance Policies:**
 
@@ -243,7 +243,7 @@ Endorsers must having the voting approval from 3 Trustees within their Jurisdict
 
 **Off-boarding Policies:**
 
-A Jurisdiction's Trustees can vote to demote an individual from the role of Endorser.
+A Jurisdiction's Trustees can set their own policies to demote an individual from the role of Endorser.
 
 ### Member Management Policies: Registered Entities
 
