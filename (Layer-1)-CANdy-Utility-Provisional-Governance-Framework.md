@@ -280,7 +280,7 @@ Each Jurisdiction has the right to set their own policies, procedures, and requi
 
 * Once an entity has been provisioned with a DID:CANdy it is not possible to remove the DID from the ledger. Jurisdictions have the right to determine what credential definitions an entity can be associated with but once the association has been made it cannot currently be reversed. 
 
-### Member Management Policies: Ledger Readers
+### Member Management Policies: Non-registered Ledger Readers
 
 The CANdy Ledger is publicly available and can be queried and read by any individual or entity that wishes to do so. Ledger readers may be technical integrators that wish to resolve DIDs from the Ledger as well as retrieve credential schemas and credential definitions.
 
