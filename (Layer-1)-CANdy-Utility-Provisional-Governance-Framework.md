@@ -99,7 +99,7 @@ Identity Primitives | • BLS-Signature <br>• X25519 <br/>• ED25519
 ### Member Hierarchy
 The following is a *draft* overview of the member hierarchy for the Provisional Governing Entity
 
-![Member Hierarchy Overview for the Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/Member%20Hierarchy%20Overview%20for%20the%20Provisional%20Governing%20Entity.png?raw=true)
+![Member Hierarchy Overview for the Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/CANdy%20Governend%20Roles%201.6.png)
 
 ### Member Management Policies: Jurisdictions
 
