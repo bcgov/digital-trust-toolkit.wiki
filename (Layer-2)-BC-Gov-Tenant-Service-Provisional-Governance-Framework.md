@@ -185,7 +185,28 @@ The following decisions must be decided on by votes from the Governing Board. Th
 
 ## Technical Policies
 
-### Traction Tenancy Operator
+### Tenancy Service Operator Policies
+
+* The BC Tenant Service should maintain data residency within Canada. 
+
+* Integrations with the BC Tenant Service should undergo a Security Threat Risk Assessment prior to development.
+
+* The BC Tenant Service should be on robust, enterprise-grade server hardware and should maintain high availability. 
+
+The policies for permissioning an individual as an Innkeeper are:
+* Must have approval from Governing Board prior to role promotion
+
+The policies for on-boarding a Tenant to the Service are:
+* Must have approval from Governing Board prior to onboarding
+* The Innkeeper must confirm with the Tenant if the Service should store transaction data and what the data security and residency requirements are for that data set. 
+
+The policies for off-boarding a Tenant from the Service are:
+* Must validate if the tenant requires an export of their data
+* Must remove access to all users associated with the Tenant
+
+The policies for decommissioning a Tenant are:
+* Must hard-delete all data associated with the Tenant after the data has been exported, if requested.
+
 | Question |
 | ------ |
 | • What SLAs or contractual requirements do Traction Hosting / Wallet Agency Providers need to meet to provide a Node. | 
