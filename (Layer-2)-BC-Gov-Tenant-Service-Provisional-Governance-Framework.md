@@ -43,9 +43,8 @@ The governed roles in the BC Traction ecosystem are as follows:
 * **Provisional Governing Entity:** - Organization Should this be removed?
 * **BC Tenant Board** Delegated board responsible for defining, administrating, and operating the Provisional BC Gov Tenant Service entity and Provisional Governance Framework. Ideally, the responsible board will be an existing council within BC Government.
 * **Tenants:** - BC Government entities that use the service to issue, hold, and verify verifiable credentials.
-* **Tenant Developer:** - Team responsible for the design, build, and maintenance of the service. 
-* **Tenant Service Operator:** - Team responsible for the hosting, operation, and support services for the production release of the BC Tenant Service. 
-* **Traction Innkeepers:** - Role within the Traction services that supports tenant integrations and service onboarding. 
+* **Tenant Service Operations Team** - Team responsible for the building, hosting, operating, and supporting the BC Tenant Service. 
+* **Traction Innkeepers:** - Role within the Traction services that supports tenant integrations and service on-boarding. 
 
 ### Other Relevant Stakeholders
 The following are other relevant stakeholders of the trust community:
@@ -78,22 +77,26 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 ![Member Hierarchy Overview for the BC Traction Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/Member%20Hierarchy%20Overview%20for%20the%20BC%20Traction%20Provisional%20Governing%20Entity.png?raw=true)
 
-### Member Management Policies: Governing Entity
-Should we cut this section as it's an org / entity? not a role? 
-
-
 ### Member Management Policies: Governing Board
+
+**General Requirements**
+
 The BC Gov Tenant Service Governing Board is comprised of members from the British Columbia Digital Trust team who administrate and manage the provisional governing entity, framework, and application services.
 
-***Pending Questions:***
-Topic | Question
---- | -------
-General Requirements & Policies | • Who comprises the governing entity? - British Columbia Digital Trust​ <br/> • Is there an Administrating Governing Authority on behalf of the Traction Governing Entity? <br/> • What is the scope of the Governing Entity? <br/> • Can the Governing Entity Change for Traction? <br/> • Can the Governing Entity expand its membership ?
-Onboarding Policies | • How do we agree or vote on adding a new entity (province)?​ <br/> • Are there different levels of membership within the Governing Entity (founder vs. non-founder)​ <br/> • Are there costs to be a member of the BC Traction Governing Entity?​ <br/> • Are there minimum requirements to be a member of the BC Traction Governing Entity?​ <br/> • What rights do Governing Entity members have within the network?
-Maintenance Policies | • Are there ongoing policies that members need to adhere to? Is this done a yearly basis? <br/> • Are the maintenance commitments that must be met ongoing to remain a Governing Entity Member?​ <br/> • Are there ongoing costs to remain a member of the Governing entity?
-Offboarding Policies | • How do we agree or vote on removing an entity from Governing Entity? <br/> • What is required to offboard a member?
+The Governing Entity Board is responsible for:
+* Approving revisions to the governance framework
+* Approving new organizations that can be on-boarded to the Tenant Service
+* Changes the Governing Entity or Administrating Authority
+* Approving the delegation of the Innkeeper role to individuals
+
+**On-boarding Requirements**
+
+**Maintenance Requirements**
+
+**Off-boarding Requirements**
 
 ### Member Management Policies: Tenant Users
+
 **General Requirements**
 
 Tenant Users are any British Columbia Government entity or employed that have been onboarded to a Tenant on the service. Tenancies can only be created for British Columbia Government entities. The solution  is not intended for use by private individuals, it is built for government, enterprise use.
@@ -107,96 +110,78 @@ At this time, the BC Gov Tenant Service is made available free of charge to Tena
 * Tenants that act as Issuers are responsible for the status management of any credentials they issue.
 * Tenants should work to resolve any disputes about the accuracy of credentials within an appropriate time frame.
 
-**Onboarding Policies**
+**On-boarding Policies**
+
 * BC Government Entities interested in having a Tenant should discuss the opportunity and requirements with the Governing Board.
 * The Tenant will be created by the Innkeeper.
 
 **Maintenance Policies**
 
+**Off-boarding Policies**
 
-**Offboarding Policies**
 * If a Tenant makes the decision to no longer use the BC Gov Tenant Service, they will be offboarded by the Innkeeper.
 * In the scenario that the Tenant wishes to export their data from the BC Gov Tenant Service, they will coordinate this activity with the Innkeeper.
 
+### Member Management Policies: Tenant Service Operations Team
 
-***Pending Questions:***
-Topic | Question
---- | -------
-General Requirements & Policies |
-
-Onboarding Policies | • What entities can be a Wallet User?​ <br/> • What are the minimum requirements and qualifications to be a Wallet User?​ <br/> • Are there costs to become a Wallet User? (assume no) (would fall under shared / common services - OCIO) (currently funded through MDT)​ <br/> • Are there requirements to be a Wallet User? ​<br/> • What rights do Wallet Users have within the network?​ <br/> • Who do they engage with to become Tenant Users?
-Maintenance Policies | • Are there ongoing policies that Wallet Users need to adhere to? If so, on what frequency?​ ​<br/> • Are there maintenance commitments that must be met ongoing to be a Wallet User?​ ​<br/> • Are there ongoing costs to be a Wallet User? ​​<br/> • What are the acceptable terms of use to be a Wallet User?
-Offboarding Policies | • How do we agree or vote on removing a Wallet User from the network (assume this is not actually possible as ledger is public.)?​​ ​<br/> • What is required to offboard a Wallet User?
-
-### Member Management Policies: Tenant Service Operator
 **General Requirements**
-The BC Gov Tenant Service is currently operated by the BC Digital Identity and Trust program. The BC Tenant Service Operator acts as a managed service provider for all Tenant Users. 
+The BC Gov Tenant Service is currently developed, operated, and maintained by the BC Digital Identity and Trust program. The BC Tenant Service Operator acts as a managed service provider for all Tenant Users. 
+
+Members of the Tenant Service Operations team are referred to as Operations Team Members.
 
 The responsibilities of the Tenant Service Operator are as follows:
-* Maintain and operate production instance of the Tenant Service in accordance with the Tenant Service Operator Policies.
+* Architecture, development, security, privacy, compliance, and performance of Tenant Service
+* Maintain and operate production instance of the Tenant Service in accordance with the Tenant Service 
+Operator Policies and British Columbia data security and compliance requirements.
 * Maintain and analyze the security of the product instance of the Tenant Service.
-* Coordinate with the Common Components shared support services for L1.5 reporting and triaging of bugs and incidents.
+* Management and resolution of L1. L1.5, L2, and L3 support incidents in accordance with SLAs. 
 
-**Onboarding Requirements**
+**On-boarding Requirements**
 
-**Maintenance Requirements**
-
-**Offboarding Requirements**
-
-***Pending Questions:***
-Topic | Question
---- | -------
-General Requirements & Policies | • Who can operate a Traction Wallet? What types of entities? ​<br/> • How can an entity operate a Traction Wallet? (as a managed SaaS? , as a self-managed solution?)​ ​<br/> • Are there technical requirements for operating a Traction Wallet? If so, specify in technical protocols​ ​<br/> • What are the acceptable uses of the Traction Wallet Agency Provider Service? ​
-Onboarding Policies | • What are the qualifications and requirements to be a Traction Wallet Agency / Hosting Provider? ​<br/> • How do we agree or vote on adding a new Agency Provider? ​<br/> • Are there minimum technical requirements to be a Traction Wallet Agency / Hosting Provider? ​<br/> • What rights do Traction Wallet Agency / Hosting Providers have within the Traction ecosystem? ​<br/> • What SLAs or contractual requirements do Wallet Providers need to meet to provide a Wallet Instance. ​<br/> • What are the operational and technical requirements to establish a new wallet instance?​
-Maintenance Policies | • Are there ongoing governance, technical, or operational policies that Wallet Providers need to adhere to? Is this done on an annual basis? ​<br/> • Is there auditing of Wallet Providers?​ ​<br/> • Are there ongoing costs to be a Wallet Provider? Who bears these costs? ​<br/> • What are the data, security, and privacy risks and mitigations, policies that Wallet Providers should be aware of and adhere to?​ ​<br/> • Under what circumstances might a Traction? Wallet Provider no longer be maintained​
-Offboarding Policies | • Are there policies for decommissioning a wallet? ​<br/> • Under what conditions can a Wallet Provider be removed from the network (i.e., can you get kicked out)?​ ​<br/> • How do we agree or vote on removing a Wallet Provider from the network? ​<br/> • What are the requirements to offboard a Wallet Provider?
-
-### Member Management Policies: BC Tenant Service Developer Wallet Developer
-** General Requirements**
-* The BC Tenant Service and its underlying technology is being architected and developed by the BC Digital Trust development team. 
-
-**Onboarding Requirements**
+* Operations Team Members must be actively employed or contracted with the British Columbia government
+* Operations Team Members must have complete all the required training, machine security, and on-boarding tasks required by their employer's existing on-boarding policies. 
 
 **Maintenance Requirements**
 
-**Offboarding Requirements**
+**Off-boarding Requirements**
 
-
-***Pending Questions:***
-Topic | Question
---- | -------
-General Requirements & Policies | 
-Onboarding Policies | • What types of Wallet Developers can be onboarded ? ​<br/> • What are the requirements and qualifications to be a Traction Wallet Developer? ​<br/> • What is the process to agree or vote on adding a new Traction Wallet Developer? ​<br/> • Who can onboard a Wallet Developer? (Only the governing authority?) ​<br/> • Are there identity verification policies that are required before onboarding a Wallet Developer? ​<br/> • Are there costs to the Wallet Developer to be registered? ​<br/> • What rights do Wallet Developers have? ​
-Maintenance Policies | • What are the ongoing policies that Traction Wallet Providers need to adhere to? ​ ​<br/> • Are there ongoing costs to remain as a Traction Wallet Developer?​
-Offboarding Policies | • In what scenarios might a Traction Wallet Provider be offboarded from the ecosystem? ​ ​<br/> • How do we agree or vote on removing a Wallet Provider?​ ​<br/> • What is required to offboard a Wallet Provider?
+The following policies must be adhered to when an Operations Team Member is off-boarded from the Tenant Service Operations team:
+* The individual's priviledges and user accounts must be revoked from all systems used in development and operation of the BC Tenant Service.
+* The individual must confirm they have deleted all confidential information and code assets for the BC Tenant Service from their machine.
 
 ### Member Management Policies: Innkeeper
 
 **General Requirements**
-Innkeepers are user-based role within Traction that can onboard and permission new entities to the BC Tenant Service. Innkeepers are members of the Tenant Service Operations team. 
+
+Innkeepers are user-based role within Traction that can onboard and permission new entities to the BC Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
 
 The responsibilities of Innkeepers are as follows:
-* Onboarding and configuration of new entities to the Tenant Service
+* On-boarding and configuration of new entities and users to the Tenant Service that have been approved by the Governing Board
 * Administration of entities on the Tenant Service
-* Offboarding of entities from the Tenant Service and the export of any requested data.
+* Off-boarding of entities from the Tenant Service and the export of any requested data.
+* Providing keys to Tenants
 
-**Onboarding Requirements**
+**On-boarding Requirements**
+
+The role of Innkeeper can be delegated to an individual by the Governing Board that is a member of the Tenant Service Operations team. 
 
 **Maintenance Requirements**
 
-**Offboarding Requirements**
+Innkeepers must remain actively staffed with the Tenant Service Operations team and in compliance with any on-boarding requirements set by their employer. 
 
-***Pending Questions:***
-Topic | Question
---- | -------
-General Requirements & Policies | • What types of entities can be an Innkeeper?​ ​<br/> • What are the responsibilities of an Innkeeper?​ ​<br/> • How many innkeepers can there be?  ​<br/> • Who are the current innkeepers?​ ​<br/> • How do Innkeepers interface Layer 1 Utilities? (who do they talk to?)​
-Onboarding Policies | • What are the requirements and qualifications to be an Innkeeper?​ ​<br/> • What is the process to agree or vote on adding a new Innkeeper? ​<br/> • Who onboards an Innkeeper?​
-Maintenance Policies | • What are the ongoing policies that Innkeepers need to adhere to?​
-Offboarding Policies | • In what scenarios might an Innkeeper be offboarded?​ ​<br/> • How do we agree or vote on removing a Innkeeper?​ ​<br/> • What is required to offboard a Wallet Provider?
+**Off-boarding Requirements**
+
+The Governing Board maintains the right to demote Innkeepers at any time and Innkeepers must be off-boarded if they are no longer staffed on the BC Tenant Service Operations team. 
 
 ### Voting Methodology
-Rules to change the rules!
-// TODO
+The following decisions must be decided on by votes from the Governing Board. The Governing Board will leverage its existing consensus mechanisms to decide on issues. 
+
+| **Topic** | **Threshold** |
+| -------- | -------- |
+| Approve the on-boarding of a new Tenant | Leverage existing consensus mechanism |
+| Publish revisions to the Provisional Governance Framework | Leverage existing consensus mechanism |
+| Change the Governing Entity or Administrating Authority from on Entity to an another | Leverage existing consensus mechanism |
+| Approve the delegation of the Innkeeper role to an individual | Leverage existing consensus mechanism |
 
 ## Technical Policies
 
