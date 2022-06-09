@@ -223,13 +223,14 @@ When off-boarding a Steward or Node from the network, the Board of Trustees shou
 
 Endorser is a role that can be assigned to a named delegate's unique DID:INDY:CANdy. Endorsers are responsible for endorsing transactions authored by Registered Entities. Only once a transaction has been endorsed by an Endorser, the transaction author (Registered Entity) can write the transaction the ledger. Endorsement is the centralized decision-making process for what a Jurisdiction allows to be written to the ledger. 
 
-Jurisdictions are required to have at least one endorser and each Jurisdiction has the right set their own policies and criteria for when their Endorser will endorse a transaction. 
+Jurisdictions are required to have at least one endorser and each Jurisdiction has the right set their own policies and criteria for when their Endorser will endorse a transaction. Transactions require at least one endorsement before they can be written to the ledger.
 
 Endorsers can endorse the following transaction types on the CANdy ledger:
 * DID:CANdy writes
 * Schemas
 * Credential Definitions
 * Revocation registries and writes
+* Trustee Promotion / Demotion
 
 **On-boarding Policies:**
 
