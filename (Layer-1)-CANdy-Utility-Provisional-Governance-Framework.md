@@ -104,7 +104,7 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 **General**
 
-Canadian Provinces, Territories, and Federal government entities that participate in the Provisional CANdy Administrating Authority are referred to as Jurisdictions. Each participating Jurisdiction is entitled to three Trustees that can participate and vote in the governance of the CANdy Governing Entity and can provision entities that reside within their Jurisdiction with a DID:CANdy. Jurisdictions do not have a DID:CANdy.
+Canadian Provinces, Territories, and Federal government entities participating in the Provisional CANdy Administrating Authority are called Jurisdictions. Each participating Jurisdiction is entitled to three Trustees that can participate and vote in the governance of the CANdy Governing Entity and can provision entities that reside within their Jurisdiction with a DID:CANdy. Jurisdictions do not have a DID:CANdy.
 
 Jurisdictions can:
 * Nominate individuals from their Jurisdiction to participate in the CANdy Board of Trustees as Trustees
@@ -113,7 +113,7 @@ Jurisdictions can:
 
 **On-boarding Requirements**
 
-CANdy Governing Board Membership can only be offered to an additional Jurisidction with a majority vote from the Board of Trustees. 
+CANdy Governing Board Membership can only be offered to an additional Jurisdiction with a majority vote from the Board of Trustees. 
 
 **Maintenance Requirements**
 
