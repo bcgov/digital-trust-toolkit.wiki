@@ -53,24 +53,23 @@ The governed roles in the CANdy trust community are as follows:
 
 * **Jurisdictions** – Canadian Provinces, Territories, and Federal government entities that participate in the Provisional CANdy Administrating Authority are referred to as Jurisdictions. Each participating Jurisdiction is entitled to three Trustees that can participate and vote in the governance of the CANdy Governing Entity and can provision entities that reside within their Jurisdiction with a DID:CANdy. Jurisdictions do not have a DID:CANdy.
 
-* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Provisional Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e.,individuals nominated from participating Canadian Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:CANdy and its DID is embedded within the Governance Framework.
+* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Provisional Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:CANdy and its DID is embedded within the Governance Framework.
 
-* **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and operation of the network. Trustees also participate in the governance of the CANdy governing through the CANdy Board of Entity. Trustees have a DID:CANdy.
+* **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and the operation of the network. Trustees also participate in the governance of the CANdy governing through the CANdy Board of Entity. Trustees have a DID:CANdy and are associated with one Jurisdiction.
 
 * **Steward** – Stewards are technical node operators for CANdy peers and are responsible for initializing and maintaining their CANdy peers and submitting transactions to the ledger. Stewards are not required to have a DID:CANdy. 
 
-* **Endorsers** – Endorser is a role that is responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transaction from registered entities. Endorsers are required to have a DID:CANdy. 
+* **Endorsers** – Endorser is a role that is responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:CANdy. 
 
-* **Registered Entity** – RRegistered entities are any entity that has a DID:CANdy. DID:CANdy has been primarily designed for use by enterprises, governments, and non-profits. Trustees and Endorsers can also have DID:CANdy’s, but individuals other than those participating in the operation and governance of CANdy cannot have a DID:CANdy.
+* **Registered Entity** – Registered entities are any entity that has a DID:CANdy. DID:CANdy has been primarily designed for use by enterprises, governments, and non-profits. Trustees and Endorsers can also have DID:CANdy’s, but individuals other than those participating in the operation and governance of CANdy cannot have a DID:CANdy.
 
-* **Non-registered Ledger Readers** – The CANdy Ledger is publicly available and any individual or entity can query and read the ledger without authorization or additional privileges. Ledger readers are not required to have a DID:CANdy. 
+* **Non-registered Ledger Readers** – The CANdy Ledger is publicly available and any individual or entity can query and read the ledger without authorization or additional privileges. Ledger readers are not required to have a DID:CANdy.
 
 
 ### Other Relevant Stakeholders
 
 The following are other relevant stakeholders of the trust community:
-* **Technical Integrators** - Technology solution providers that integrate with the CANdy ledger into their own solution.
-* **Governing Entity** - The organization that is responsible for the administration of the governance framework and governed roles. 
+* **Technical Integrators** - Technology solution providers that integrate with the CANdy ledger into their own solution. 
 
 ### Guiding Principles
 
