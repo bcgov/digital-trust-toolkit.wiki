@@ -53,7 +53,7 @@ The governed roles in the CANdy trust community are as follows:
 
 * **Jurisdictions** – Canadian Provinces, Territories, and Federal government entities that participate in the Provisional CANdy Administrating Authority are referred to as Jurisdictions. Each participating Jurisdiction is entitled to three Trustees that can participate and vote in the governance of the CANdy Governing Entity and can provision entities that reside within their Jurisdiction with a DID:CANdy. Jurisdictions do not have a DID:CANdy.
 
-* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Provisional Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:CANdy and its DID is embedded within the Governance Framework.
+* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:CANdy and its DID is embedded within the Governance Framework.
 
 * **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and the operation of the network. Trustees also participate in the governance of the CANdy governing through the CANdy Board of Entity. Trustees have a DID:CANdy and are associated with one Jurisdiction.
 
@@ -100,7 +100,7 @@ The following is a *draft* overview of the member hierarchy for the Provisional 
 
 ![Member Hierarchy Overview for the Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/CANdy%20Governend%20Roles%201.6.png)
 
-### Member Management Policies: Jurisdictions
+### Governed Role Policies: Jurisdictions
 
 **General**
 
@@ -121,29 +121,26 @@ CANdy Governing Board Membership can only be offered to an additional Jurisdicti
 
 Jurisdictions can elect to remove themselves from the Board of Trustees. If a Jurisdiction elects to do this, they must present a plan to decommission or transfer their nodes in accordance with the Technical Policies and must demote the role of their Trustees and Endorsers. 
 
-### Member Management Policies: Board of Trustees
+### Governed Role Policies: CANdy Board of Trustees
 
 **General**
 
-The CANdy Provisional Governing Entity (PGE) is the entity that is responsible for the governance and operation of the CANdy network. The PGE shall have a unique DID:CANdy DID and that DID shall be published in the CANdy Provisional Governing Framework (PGF).
+The CANdy Board of Trustees is the Provisional Governing Authority for CANdy - this board is chaired by the cumulative number of individuals that have been delegated as Trustees from their Jurisdictions. The Board of Trustees shall only consist of Trustees aligned to a participating Canadian Provincial, Territorial, or Federal Canadian government entity. Participating Jurisdictions are required to have three active Trustees.
 
-The Provisional Governing Authority for the CANdy Provisional Governing Entity is the CANdy Board of Trustees - this board is chaired by the cumulative number of individuals that have been duly delegated as Trustees from their JJurisdictions. The Board of Trustees shall only consist of Trustees aligned to a participating Canadian Provincial, Territorial, or Federal Canadian government entity. Participating Jurisdictions are required to have three active Trustees.
-
-Collectively, the Trustees make up the CANdy Board of Trustees which administrate the operation and evolution of the CANdy Provisional Governance Entity, Framework, and Network. Jurisdictions participating in the CANdy Governing Entity are responsible for any costs incurred through their participation.
-
+Collectively, the Trustees make up the CANdy Board of Trustees which administrate the operation and evolution of the CANdy Governaning Entity, Framework, and Network. Jurisdictions participating in the CANdy Governing Entity are responsible for any costs incurred through their participation.
 
 **Responsibilities**
 
-The responsibilities of the CANdy Governing Authority are to: 
+The responsibilities of the CANdy Board of Trustees are as follows: 
 * Publish and maintain the Governance Framework in accordance with its Purpose, Objectives, and Guiding Principles
 * Delegate authority and responsibility to entities and teams for the administration and operation of the CANdy network
 * Provide oversight to delegated authorities as to ensure to its stakeholders that the CANdy network is being operated and used in accordance with the CANdy Provisional Governing Framework. 
-* Members of the CANdy Provisional Governing Entity are wholly responsible for any costs derived from hosting and operating nodes; and their participation as Trustees and in the CANdy network.
+* Jurisdictions participating in the Board of Trustees are wholly responsible for any costs derived from hosting and operating nodes; and their participation as Trustees and in the CANdy network.
 
 **On-boarding Policies:**
 
-* The CANdy Board of Trustees can be expanded to additional Canadian Jurisdictions by a majority vote specified in the Voting Methodology section. 
-* Once the Board of Trustee membership has been expanded to an additional Canadian Jurisdiction, the Trustees from that Jurisdiction shall be provided a DID:CANdy with the role of 'Trustee.'
+* Participation in the CANdy Board of Trustees can be expanded to additional Canadian Jurisdictions by a majority vote specified in the Voting Methodology section. 
+* Trustees from newly on-boarded participating Jurisdictions shall be provided a DID:CANdy with the role of 'Trustee.'
 
 **Maintenance Policies:**
 
@@ -153,7 +150,7 @@ The responsibilities of the CANdy Governing Authority are to:
 
 * If a Jurisdiction elects to no longer participate in the CANdy Governing Entity, then their delegated Trustees will be demoted to non-privileged DIDs.
 
-### Member Management Policies: Trustees
+### Governed Role Policies: Trustees
 
 **General**
 
@@ -200,7 +197,7 @@ The process to demote the role of a DID:CANdy from a Trustee to a non-role holdi
 * placeholder
 * placeholder
 
-### Member Management Policies: Stewards 
+### Governed Role Policies: Stewards 
 
 **General**
 
@@ -227,7 +224,7 @@ If a Jurisdiction wants to off-board a  Steward or Node from the network that it
 
 When off-boarding a Steward or Node from the network, the Board of Trustees should confirm that the Steward or Node(s) are not the sole record of the network's Genesis files. 
 
-### Member Management Policies: Endorsers
+### Governed Role Policies: Endorsers
 
 **General Requirements**
 
@@ -255,7 +252,7 @@ Jurisdictions can set their own policies to promote an individual as an Endorser
 
 A Jurisdiction's Trustees can set their own policies to demote an individual from the role of Endorser.
 
-### Member Management Policies: Registered Entities
+### Governed Role Policies: Registered Entities
 
 **General**
 
@@ -290,7 +287,7 @@ Each Jurisdiction has the right to set their own policies, procedures, and requi
 
 * Once an entity has been provisioned with a DID:CANdy it is not possible to remove the DID from the ledger. Jurisdictions have the right to determine what credential definitions an entity can be associated with but once the association has been made it cannot currently be reversed. 
 
-### Member Management Policies: Non-registered Ledger Readers
+### Governed Role Policies: Non-registered Ledger Readers
 
 The CANdy Ledger is publicly available and can be queried and read by any individual or entity that wishes to do so. Ledger readers may be technical integrators that wish to resolve DIDs from the Ledger as well as retrieve credential schemas and credential definitions.
 
@@ -359,6 +356,7 @@ The following decisions must be decided on by votes from Trustees. Each Trustee 
 - The standard language for this governing framework is American English. 
 
 ## Governing & Administrating Authority
+
 The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Jurisdictions, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
 
 The contact for petitioners and relying parties of this GF is
