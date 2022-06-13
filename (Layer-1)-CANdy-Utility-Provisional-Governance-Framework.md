@@ -55,7 +55,7 @@ The governed roles in the CANdy trust community are as follows:
 
 * **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:CANdy and its DID is embedded within the Governance Framework.
 
-* **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and the operation of the network. Trustees also participate in the governance of the CANdy governing through the CANdy Board of Entity. Trustees have a DID:CANdy and are associated with one Jurisdiction.
+* **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and the operation of the network. Trustees also participate in the governance of the CANdy governing through the CANdy Board of Trustees. Trustees have a DID:CANdy and are associated with one Jurisdiction.
 
 * **Steward** – Stewards are technical node operators for CANdy peers and are responsible for initializing and maintaining their CANdy peers and submitting transactions to the ledger. Stewards are not required to have a DID:CANdy. 
 
