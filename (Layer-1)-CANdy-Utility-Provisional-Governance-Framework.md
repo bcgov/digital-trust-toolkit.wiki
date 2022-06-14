@@ -85,7 +85,7 @@ The CANdy Utility is built to conform to the following standards and protocols:
 
 Item | Details
 ----- | ----------
-Technical Protocol |  <br/>• HyperLedgerIndy v1.12.4 (or higher) <br/>• W3C DID Corev1.0
+Technical Protocol |  <br/>• HyperLedgerIndy v1.12.4 (or higher) <br/>• W3C DID Core v1.0
 DID Method | `DID:INDY:CANdy:` v1.13.x (depends on release status on July 26, 2022)
 Utility Supporters | Anyone using the published `DID:INDY:CANdy` universal resolver can resolve a `DID:INDY:CANdy` DIDDoc
 Verifiable Credential Supporters | AnonCreds 1 *(Current State)* (JSON) <br/>W3V Verifiable Credentials JSON-LD *(future)*
