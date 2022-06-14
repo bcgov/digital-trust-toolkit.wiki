@@ -45,6 +45,15 @@ The objectives of the CANdy Provisional Governance Framework are as follows:
 * Define the foundational rules & policies for operation of the CANdy network and its nodes.
 * Create and define member management policies that will encourage an increase in the number of participating Jurisdictions, node operators, and registered entities on the CANdy network. 
 
+## Guiding Principles
+
+The following principles guide the development of policies in the CANdy Governance framework:
+
+* Jurisdictional Sovereignty / Shared platform 
+* Openness & Interoperability 
+* Accountability
+
+
 ## Scope
 
 ### Governed Roles
@@ -65,15 +74,10 @@ The governed roles in the CANdy trust community are as follows:
 
 * **Non-registered Ledger Readers** – The CANdy Ledger is publicly available and any individual or entity can query and read the ledger without authorization or additional privileges. Ledger readers are not required to have a DID:INDY:CANdy.
 
-
 ### Other Relevant Stakeholders
 
 The following are other relevant stakeholders of the trust community:
 * **Technical Integrators** - Technology solution providers that integrate with the CANdy ledger into their own solution. 
-
-### Guiding Principles
-
-- // todo
 
 ### Technical Summary
 
