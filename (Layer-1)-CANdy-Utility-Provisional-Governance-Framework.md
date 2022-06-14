@@ -73,7 +73,7 @@ The governed member types in the CANdy trust community are as follows:
 
 ### Roles
 
-The governed member roles in the CANdy trust community are as follows:
+The governed **Member roles**  in the CANdy trust community are as follows:
 
 * **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:INDY:CANdy and its DID is embedded within the Governance Framework.
 
@@ -83,7 +83,7 @@ The governed member roles in the CANdy trust community are as follows:
 
 * **Endorsers** – Endorser is a role assigned to member-entity delegates are responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:INDY:CANdy.
 
-The governed non-member roles in the CANdy trust community are as follows:
+The governed **non-member roles** in the CANdy trust community are as follows:
 
 * **Registered Entity** – Registered entities are any government, public-sector, or enterprise entity that has a DID:INDY:CANdy. 
 
