@@ -77,7 +77,7 @@ The governed roles in the CANdy trust community are as follows:
 ### Other Relevant Stakeholders
 
 The following are other relevant stakeholders of the trust community:
-* **Technical Integrators** - Technology solution providers that integrate with the CANdy ledger into their own solution. 
+* **Technical Integrators** - Technology solution providers that integrate their solution with the CANdy ledger for purposes of credential issuance, information retrieval, or verification.
 
 ### Technical Summary
 
