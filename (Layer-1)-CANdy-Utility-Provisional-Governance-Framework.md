@@ -216,7 +216,6 @@ The CANdy Board of Trustees recognizes that, currently, the performance of Indy 
 * DID:INDY:CANdy writes for Network Monitors.
 
 **Stewards _may_ endorse the following transaction types on the CANdy ledger:**
-* **The following is based on the default Auth_Rules, I'm assuming we want to change the rules so a Steward cannot perform endorsement of these operations.**
 * DID:INDY:CANdy writes for Registered Entities, and Endorsers.
 * Schemas
 * Credential Definitions
