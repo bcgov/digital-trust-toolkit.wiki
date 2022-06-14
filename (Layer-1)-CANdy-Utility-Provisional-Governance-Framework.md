@@ -53,7 +53,7 @@ The following principles guide the development of policies in the CANdy Governan
 The CANdy Network recognizes that the operation of a distributed ledger for Canadian government entities requires a shared governance model between Canadian Jurisdictions. The CANdy Board of Trustees shall act in the collective best interest of all Jurisdictions and Registered Entities. 
 
 ### Jurisdiction Sovereignty
-While the CANdy Network has a shared governance model, the CANdy Network shall define policies that allows Jurisdictions to have sovereign decision-making rights within their existing authorities. 
+While the CANdy Network has a shared governance model, the CANdy Network shall define policies that allows Jurisdictions to have sovereign decision-making rights within their existing authorities as defined in this governance framework. 
 
 ### Openness & Interoperability 
 CANdy shall use Open Standards and avoid mechanisms that would prevent Registered Entities from having interoperability or portability of their data both within the CANdy network and with other networks and systems.
