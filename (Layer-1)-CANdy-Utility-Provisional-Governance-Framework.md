@@ -95,7 +95,12 @@ Identity Primitives | • BLS-Signature <br>• X25519 <br/>• ED25519
 
 ### Out of Scope
 
-- // todo
+The following topics are out scope from this Governance Framework. 
+* The policies that a Jurisdiction defines for qualifying and endorsing a Registered Entity as an Issuer or Trusted Verifier.
+* The policies that a Jurisdiction defines for qualifying and endorsing schemas, credential definitions, and revocation registry definitions and updates.
+* The policies that a Jurisdiction defines for qualifying delegating the role of Trustee or Endorser to an individual.
+* The policies that a Jurisdiction defines for selecting a Node Operator.
+* The policies that an application which is integrated with the CANdy ledger sets.
 
 ## Governed Role Management and Voting Policies
 
