@@ -32,18 +32,19 @@ This governance framework document has been developed in accordance with the [Tr
 This framework has been developed by select representatives from the jurisdictions of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the operation of Canada's public sector digital trust and identity network, CANdy, which will support government-issued Verifiable Credentials that can create trust in online digital interactions and the digital economy in Canada.
+The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the operation of Canada's public sector digital trust and identity network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions and the digital economy in Canada.
 
 ## Objectives
 
 The objectives of the CANdy Provisional Governance Framework are as follows:
-* Define an initialization model for the July 26th, that the CIOs of Quebec, Ontario and BC can support towards the 2022 production launch of CANdy
-* Define a provisional governing framework that will enable the creation of the CANdy Board of Trustees and its administration over CANdy and its governed roles.
-* Support production deployments of verifiable credentials following the initialization of the CANdy utility and demonstrate the applicability of this governance framework to real-world use-cases.
-* Provide a governance model of the network that enables CANdy to reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
-* Maintain each jurisdiction’s sovereignty to issue credentials within their existing authorities while opting into a shared governance model of the network that supports the technical delivery of those credentials in a digital and verifiable format.
+* Define a model for the July 26th initialization, that the members from Quebec, Ontario and BC can support towards the 2022 production launch of CANdy.
+* Enable the creation of the CANdy Board of Trustees and its administration over CANdy and its governed roles.
+* Demonstrate the applicability of this governance framework to real-world use-cases following initialization of CANdy.
+* Provide a network governance model that enables CANdy to reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
+* Define a model that maintains each Member’s sovereignty, within their existing authorities, and supports the shared, collective operation and governance of the CANdy network. 
 * Define the foundational rules & policies for operation of the CANdy network and its nodes.
-* Create and define member management policies that will encourage an increase in the number of participating Jurisdictions, node operators, and registered entities on the CANdy network. 
+* Identify unique role-types which operate or use the CANdy network and define governing policies for those roles which will enable trust and security in its use and operation.
+* Encourage an increase in the number of participating Jurisdictions, node operators, and registered entities on the CANdy network. 
 
 ## Guiding Principles
 
@@ -63,23 +64,30 @@ All CANdy governed roles and entities shall be accountable to each other for con
 
 ## Scope
 
-### Governed Roles
+### Member Types
 
-The governed roles in the CANdy trust community are as follows:
+The governed member types in the CANdy trust community are as follows:
+* **Member** - Members are any Canadian government, jurisdiction, or public-sector entity that participates in the governance, operatation, and use of the CANdy network.
 
-* **Jurisdictions** – Canadian Provinces, Territories, and Federal government entities that participate in the Provisional CANdy Administrating Authority are referred to as Jurisdictions. Each participating Jurisdiction is entitled to three Trustees that can participate and vote in the CANdy Board of Trustees and can provision entities that reside within their Jurisdiction with a DID:INDY:CANdy. Jurisdictions do not have a DID:INDY:CANdy.
+* **Non-member** - Non-members are any entity or individual that uses the CANdy network but do not participate in its operation or governance. 
 
-* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:INDY:CANdy and its DID is embedded within the Governance Framework.
+### Roles
 
-* **Trustee** – Trustees are individuals delegated by Jurisdictions that are responsible for the on-boarding and management of Stewards and Endorsers and the operation of the network. Trustees also participate in the governance of CANdy through the CANdy Board of Trustees. Trustees have a DID:INDY:CANdy and are associated with one Jurisdiction.
+The governed member roles in the CANdy trust community are as follows:
 
-* **Steward** – Stewards are technical node operators for CANdy peers and are responsible for initializing and maintaining their CANdy peers and may participate in submitting transactions to the ledger. Stewards are not required to have a DID:INDY:CANdy. 
+* **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:INDY:CANdy and its DID is embedded within the Governance Framework.
 
-* **Endorsers** – Endorser is a role that is responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:INDY:CANdy. 
+* **Trustee** – Trustee is a role assigned to member-entity delegates that are responsible for the governance of CANdy through the CANdy Board of Trustees the operation of the network. Trustees are required to have a DID:INDY:CANdy.
 
-* **Registered Entity** – Registered entities are any entity that has a DID:INDY:CANdy. DID:INDY:CANdy has been primarily designed for use by enterprises, governments, and non-profits. Trustees and Endorsers can also have DID:INDY:CANdy’s, but individuals other than those participating in the operation and governance of CANdy cannot have a DID:INDY:CANdy.
+* **Steward** – Steward is a role assigned to technical node operators of CANdy network peers. Stewards are required to have a DID:INDY:CANdy.
 
-* **Non-registered Ledger Readers** – The CANdy Ledger is publicly available and any individual or entity can query and read the ledger without authorization or additional privileges. Ledger readers are not required to have a DID:INDY:CANdy.
+* **Endorsers** – Endorser is a role assigned to member-entity delegates are responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:INDY:CANdy.
+
+The governed non-member roles in the CANdy trust community are as follows:
+
+* **Registered Entity** – Registered entities are any government, public-sector, or enterprise entity that has a DID:INDY:CANdy. 
+
+* **Readers** – The CANdy Ledger is publicly available and any individual or entity can query and read the ledger without authorization or additional privileges. Ledger readers are not required to have a DID:INDY:CANdy.
 
 ### Other Relevant Stakeholders
 
