@@ -32,16 +32,16 @@ This governance framework document has been developed in accordance with the [Tr
 This framework has been developed by select representatives from the jurisdictions of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the operation of Canada's digital trust and identity infrastructure, CANdy, for the good of Canada.  
+The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the operation of Canada's public sector digital trust and identity network, CANdy, which will support government-issued Verifiable Credentials that can create trust in online digital interactions and the digital economy in Canada.
 
 ## Objectives
 
 The objectives of the CANdy Provisional Governance Framework are as follows:
-* Define an initialization model for the July 26th, 2022 production launch of CANdy.
+* Define an initialization model for the July 26th, that the CIOs of Quebec, Ontario and BC can support towards the 2022 production launch of CANdy
 * Define a provisional governing framework that will enable the creation of the CANdy Board of Trustees and its administration over CANdy and its governed roles.
-* Support pilots following the initialization of the CANdy utility and demonstrate the applicability of this governance framework to real-world use-cases. 
-* Reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
-* Maintain sovereignty over each Jurisdiction's administration, operation, and governance of the CANdy Ledger.
+* Support production deployments of verifiable credentials following the initialization of the CANdy utility and demonstrate the applicability of this governance framework to real-world use-cases.
+* Provide a governance model of the network that enables CANdy to reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
+* Maintain each jurisdiction’s sovereignty to issue credentials within their existing authorities while opting into a shared governance model of the network that supports the technical delivery of those credentials in a digital and verifiable format.
 * Define the foundational rules & policies for operation of the CANdy network and its nodes.
 * Create and define member management policies that will encourage an increase in the number of participating Jurisdictions, node operators, and registered entities on the CANdy network. 
 
