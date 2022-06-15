@@ -121,7 +121,7 @@ The following topics are out scope from this Governance Framework.
 ### Governed Roles Overview Model
 The following is a *draft* overview of the role hierarchy for CANdy. 
 
-![Member Hierarchy Overview for CANdy](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/CANdy%20Governend%20Roles%201.6.png)
+![Member Hierarchy Overview for CANdy](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/CANdy%20Member%20Model%20v3.png)
 
 ### Governed Member-type Policies: Members
 
