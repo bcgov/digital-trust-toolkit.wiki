@@ -67,7 +67,7 @@ All CANdy governed roles and entities shall be accountable to each other for con
 ### Member Types
 
 The governed member types in the CANdy trust community are as follows:
-* **Member** - Members are any Canadian government, jurisdiction, or public-sector entity that participates in the governance, operatation, and use of the CANdy network.
+* **Member** - Members are any Canadian government, jurisdiction, or public-sector entity that participates in the governance, operation, and use of the CANdy network.
 
 * **Non-member** - Non-members are any entity or individual that uses the CANdy network but do not participate in its operation or governance. 
 
@@ -77,11 +77,11 @@ The governed **Member roles**  in the CANdy trust community are as follows:
 
 * **CANdy Board of Trustees** – The CANdy Board of Trustees is the Governing Authority for CANdy. The CANdy Board of Trustees consists of Trustees (i.e., individuals nominated from participating Jurisdictions), and is responsible for the development and maintenance of the CANdy Provisional Governing Framework. The CANdy Board of Trustees has a DID:INDY:CANdy and its DID is embedded within the Governance Framework.
 
-* **Trustee** – Trustee is a role assigned to member-entity delegates that are responsible for the governance of CANdy through the CANdy Board of Trustees the operation of the network. Trustees are required to have a DID:INDY:CANdy.
+* **Trustee** – Trustee is a role assigned to member-entity delegates that are responsible for the governance of CANdy through the CANdy Board of Trustees and the operation of the network. Trustees are required to have a DID:INDY:CANdy.
 
 * **Steward** – Steward is a role assigned to technical node operators of CANdy network peers. Stewards are required to have a DID:INDY:CANdy.
 
-* **Endorsers** – Endorser is a role assigned to member-entity delegates are responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:INDY:CANdy.
+* **Endorsers** – Endorser is a role assigned to member-entity delegates and are responsible for endorsing ledger transactions for DID documents, schemas, and credential definition transactions from registered entities. Endorsers are required to have a DID:INDY:CANdy.
 
 The governed **non-member roles** in the CANdy trust community are as follows:
 
@@ -221,7 +221,7 @@ Trustees act as administrators for their entity's operation of the CANdy network
 The CANdy Provisional Governing Framework sets minimum requirements for Trustees that all jurisdictions shall adhere to. Each Member has the right to set their own additional policies and procedures for qualifying and nominating their Trustees to the CANdy Board of Trustees. 
 
 Requirements set by the CANdy Provisional Governing Framework to be on-boarded as a Trustee are:
-* The individual must be actively employed or contracted with a participating Member.
+* The individual must be actively employed by or contracted with a participating Member.
 * Trustees must have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
 
 The process to elevate / promote the role of a DID:INDY:CANdy from Registered Entity to Trustee is:
@@ -233,11 +233,11 @@ The process to elevate / promote the role of a DID:INDY:CANdy from Registered En
 Each Member has the right to set their own policies and procedures for any requirements to maintain the role of Trustee on the CANdy Board of Trustees.
 
 To maintain the role of Trustee, the delegate must:
-* Remain actively employed or contracted with a participating Jurisdiction. 
+* Remain actively employed by or contracted with a participating Jurisdiction. 
 
 **Off-boarding Policies:**
 
-In the instance that a Trustee no longer meets the requirements to be a Trustee, the Member should demote the individual's DID so that they no  longer have Trustee privileges assigned to their DID. Prior to a Trustee's off-boarding, Members should identify a new individual to act as Trustee as soon as possible.
+In the instance that a Trustee no longer meets the requirements to be a Trustee, the Member should demote the individual's DID so that they no longer have Trustee privileges assigned to their DID. Prior to a Trustee's off-boarding, Members should identify a new individual to act as Trustee as soon as possible.
 
 Each Jurisdiction has the right to set their own additional policies and procedures for when and how an individual may be off-boarded as Trustee from the CANdy Board of Trustees.
 
