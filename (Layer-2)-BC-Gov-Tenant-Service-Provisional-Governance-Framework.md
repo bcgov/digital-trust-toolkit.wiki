@@ -28,11 +28,10 @@ Version | Date | Revisions | Author
 This governance framework document has been developed in accordance with the [Trust Over IP’s Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf). This framework has been developed by the Mines Digital Trust team as an example Layer 2 governance framework for the Traction Showcase example (Alice/Faber/Acme).
 
 ## Purpose
-The Purpose of the BC Gov Tenant Service is to support BC Government applications with functionality for the wide range of interactions of issuing, holding and verifying credentials.
 
 The Purpose of the Provisional Governing Framework is to establish technology, interoperability, security, privacy, usability, accessibility, and data protection standards that establish trust in the governance, operation and use of the BC Gov Tenant Service.
 
-The Purpose of the BC Gov Tenant Service Board is to administrate the BC Gov Tenant Service and Provisional Governance Framework.
+
 
 ## Objectives
 The objectives of the Provisional Governance Framework for the BC Gov Tenant Service is as follows:
@@ -91,7 +90,7 @@ The following is a *draft* overview of the member hierarchy for the BC Gov Tenan
 
 **General Requirements**
 
-The BC Gov Tenant Service Board is comprised of members from the British Columbia Digital Trust team who administrate and manage the provisional governing entity, framework, and application services.
+The BC Gov Tenant Service Board is comprised of members from the British Columbia Digital Trust team who administrate and manage the provisional governing entity, framework, and application services. 
 
 The Board is responsible for:
 * Approving revisions to the governance framework
@@ -102,15 +101,15 @@ The Board is responsible for:
 
 **On-boarding Requirements**
 
-This Governance Framework does not define on-boarding requirements for the Tenant Service Board. The Board can set additional on-boarding policies outside of this framework as necessary. 
+This Governance Framework does not define on-boarding requirements for the Tenant Service Board. 
 
 **Maintenance Requirements**
 
-This Governance Framework does not define maintenance requirements for the Tenant Service Board. The Board can set additional maintenance policies outside of this framework as necessary. 
+This Governance Framework does not define maintenance requirements for the Tenant Service Board.
 
 **Off-boarding Requirements**
 
-This Governance Framework does not define ooffn-boarding requirements for the Tenant Service Board. The Board can set additional off-boarding policies outside of this framework as necessary. 
+This Governance Framework does not define off-boarding requirements for the Tenant Service Board. 
 
 ### Member Management Policies: Tenant Users
 
@@ -180,7 +179,7 @@ The responsibilities of Innkeepers are as follows:
 * On-boarding and configuration of new entities and users to the Tenant Service that has been approved by the Governing Board
 * Administration of entities on the Tenant Service
 * Off-boarding of entities from the Tenant Service and the export of any requested data.
-* Providing keys to Tenants
+* Providing authentication keys to Tenant
 * Confirming the types of data a Tenant plans to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI). 
 * Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types. 
 
