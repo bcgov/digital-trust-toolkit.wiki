@@ -85,9 +85,9 @@ The following roles, solutions, and entities are out of scope from this governan
 ### Member Hierarchy
 The following is a *draft* overview of the member hierarchy for the BC Gov Tenant Service
 
-![Member Hierarchy Overview for the BC Traction Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Tenant%20Governend%20Roles%201.4.png)
+![Member Hierarchy Overview for the BC Traction Provisional Governing Entity](https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Gov%20Tenant%20Service%20Member%20Hierarchy.png)
 
-### Member Management Policies: Governing Board
+### Member Management Policies: BC Gov Tenant Service Board
 
 **General Requirements**
 
@@ -95,36 +95,48 @@ The BC Gov Tenant Service Board is comprised of members from the British Columbi
 
 The Board is responsible for:
 * Approving revisions to the governance framework
+* Confirming the identity and authority of entities prior to being on-boarded to the Tenant Service
 * Approving new organizations that can be on-boarded to the Tenant Service
+* Monitoring the authority of entities to issue credentials from the Tenant Service
 * Approving the delegation of the Innkeeper role to individuals
 
 **On-boarding Requirements**
 
+This Governance Framework does not define on-boarding requirements for the Tenant Service Board. The Board can set additional on-boarding policies outside of this framework as necessary. 
+
 **Maintenance Requirements**
 
+This Governance Framework does not define maintenance requirements for the Tenant Service Board. The Board can set additional maintenance policies outside of this framework as necessary. 
+
 **Off-boarding Requirements**
+
+This Governance Framework does not define ooffn-boarding requirements for the Tenant Service Board. The Board can set additional off-boarding policies outside of this framework as necessary. 
 
 ### Member Management Policies: Tenant Users
 
 **General Requirements**
 
-Tenants are any British Columbia Government entity that has been onboarded to the BC Gov Tenant Service and can issue, hold and verify, verifiable credentials. Tenancies can only be created for British Columbia Government entities. The solution is not intended for use by private individuals, it is built for government use.
+Tenants are any British Columbia public-sector entity that have been approved by the Tenant Service Board and on-boarded to the BC Gov Tenant Service. Tenants can issue, hold and verify, verifiable credentials. The solution is not intended for use by private individuals, it is built for government and public-sector use. 
 
 At this time, the BC Gov Tenant Service is made available free of charge to Tenants, as the operational model for the solution matures, the commercial models may be reevaluated.
 
 **Responsibilities**
 
-* Tenants are responsible for securely storing and managing their Public / Private key pairs, secrets, and any other confidential information.
+* Tenants are responsible for securely managing and rotating their Public / Private key pairs, secrets, and any other confidential information.
 * Tenants that act as Issuers should only issue truthful and accurate information to validated credential recipients.
 * Tenants that act as Issuers are responsible for the status management of any credentials they issue.
 * Tenants should work to resolve any disputes about the accuracy of credentials within an appropriate time frame.
 
 **On-boarding Policies**
 
-* BC Government Entities interested in having a Tenant should discuss the opportunity and requirements with the Governing Board.
-* The Tenant will be created by the Innkeeper.
+* BC Entities interested in having a Tenant should discuss the opportunity and requirements with the Governing Board. To contact the BC Gov Tenant Service Board about interest in having a Tenant, send an email to: TBD
+* Tenants are created by the Innkeeper with direction from the Tenant Service Board.
+* If a Tenant plans to transmit or store personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI), they should report this to the Innkeeper and Tenant Service Operations team who will determine the feasibility of transmitting or storing such data sets and any additional requirements. 
+* The Innkeeper will issue the Tenant a Verifiable Credential that asserts their identity and any credential issuance authorities they have.
 
 **Maintenance Policies**
+
+* Tenants are required to report any change in authority that affects the type of credentials they can issue or verify. The Innkeeper is responsible maintaining any changes to the Tenant's account. 
 
 **Off-boarding Policies**
 
@@ -142,7 +154,7 @@ Members of the Tenant Service Operations team are referred to as Operations Team
 The responsibilities of the Tenant Service Operator are as follows:
 * Architecture, development, security, privacy, compliance, and performance of Tenant Service
 * Maintain and operate production instance of the Tenant Service in accordance with the Service Operator Policies and British Columbia government data security and compliance requirements.
-* Maintain and analyze the security of the product instance of the Tenant Service.
+* Maintain and analyze the security of the production instance of the Tenant Service.
 * Management and resolution of L1. L1.5, L2, and L3 support incidents in accordance with SLAs.
 
 **On-boarding Requirements**
@@ -162,13 +174,15 @@ The following policies must be adhered to when an Operations Team Member is off-
 
 **General Requirements**
 
-Innkeepers are user-based roles within the Traction Service that can onboard and permit new entities to the BC Gov Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
+Innkeepers are user-based roles within the Tenant Service that can onboard and permit new entities to the BC Gov Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
 
 The responsibilities of Innkeepers are as follows:
 * On-boarding and configuration of new entities and users to the Tenant Service that has been approved by the Governing Board
 * Administration of entities on the Tenant Service
 * Off-boarding of entities from the Tenant Service and the export of any requested data.
 * Providing keys to Tenants
+* Confirming the types of data a Tenant plans to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI). 
+* Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types. 
 
 **On-boarding Requirements**
 
@@ -200,6 +214,8 @@ The following decisions must be decided on by votes from the Governing Board. Th
 * The BC Tenant Service should maintain data residency within Canada.
 * Integrations with the BC Tenant Service should undergo a Security Threat Risk Assessment prior to development.
 * The BC Tenant Service should be on robust, enterprise-grade server hardware and should maintain high availability.
+* All BC Tenant Service APIs must require authorization.
+* All information in transit and at rest should be encrypted. 
 
 The policies for permissioning an individual as an Innkeeper are:
 * Must have approval from Governing Board prior to role promotion
