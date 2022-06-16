@@ -249,7 +249,7 @@ The process to demote the role of a DID:INDY:CANdy from a Trustee to a non-role 
 
 **General**
 
-Steward is a role given to entities that operate CANdy network peers. Any Canadian entity can act as a Steward so long as they have been voted in to be a Node Operator by the CANdy Board of Trustees and continually adhere to the policies for Stewards. 
+Steward is an Indy role given to entities that operate CANdy network peers. Any entity can act as a Steward so long as they have been voted in to be a Steward by the CANdy Board of Trustees and continually adhere to the policies for Stewards. 
 
 **Stewards author and endorse the following transaction types on the CANdy ledger:**
 * Node configuration writes affecting the node they own/operate.
@@ -268,7 +268,7 @@ If a Member wants to onboard an additional Steward or Node to the network, the M
 
 **Off-boarding Policies:**
 
-The addition and removal of Stewards from the CANdy network can affect the performance, resilience, and data integrity for all members. 
+The addition and removal of nodes from the CANdy network can affect the performance, resilience, and data integrity for all users and operators. 
 
 If a Member wants to off-board a Steward or Node from the network that it is responsible for, the Member must bring it to a vote to the CANdy Board of Trustees. The removal of Stewards or Nodes to the network requires 66% of the CANdy Board of Trustees to vote in favor of the proposal.
 
