@@ -38,6 +38,7 @@ The Purpose of the Provisional Governing Framework is to establish technology, i
 
 
 ## Objectives
+
 The objectives of the Provisional Governance Framework for the BC Gov Tenant Service is as follows:
 * Equip the BC Tenant Service Board with a Minimum Viable Governance Framework that will iteratively mature as the service gains more adoption and that allows for agile responses to maturing standards within the Self-Sovereign Identity and Verifiable Credential communities and evolving business requirements.
 * Establish technical and organizational measures that ensure trust and operational integrity between British Columbia provincial ministries and the operators of BC Gov Tenant Service.
@@ -50,20 +51,24 @@ The objectives of the Provisional Governance Framework for the BC Gov Tenant Ser
 The BC Gov Tenant Service adheres to the [Digital Principles](https://digital.gov.bc.ca/resources/digital-principles) promoted by British Columbia’s Digital Government branch.
 
 ## Scope
+
 The GF covers the following components:
 
 ### Governed Roles
+
 The governed roles in the BC Gov Tenant Service ecosystem are as follows:
 * [BC Gov Tenant Service Board](#member-management-policies-bc-gov-tenant-service-board)
-* [Tenant User](#member-management-policies-tenant-user)
+* [Tenant User](#member-management-policies-tenant-user) ("Tenants")
 * [Service Operations Team](#member-management-policies-tenant-service-operations-team)
-* [Innkeepers](#member-management-policies-innkeeper)
+* [Innkeepers](#member-management-policies-innkeeper) ("Innkeepers")
 
 ### Other Relevant Stakeholders
+
 The following are other relevant stakeholders of the trust community:
 - // todo
 
 ### Technical Standards
+
 Item | Details
 ----- | ----------
 Technical Protocol | The open-source technical protocols and standards that BC Gov Tenant Service is built are as follows: <br/>• Aries Cloud Agent Python (ACAPY) 0.7X <br/>• W3C DIDCore V1.0
@@ -74,6 +79,7 @@ Transport Protocols | The Transport Protocols that BC Gov Tenant Service support
 Interoperability Profiles | The Interoperability Profiles that BC Gov Tenant Service supports are as follows: <br/>• DIDComm V1 <br/>• Aries Interop Profile 1.0 <br/>• Aries Interop Profile 2.0
 
 ### Out of Scope
+
 The following roles, solutions, and entities are out of scope from this governance framework:
 * The BC Mobile Edge Wallet solution
 * The Business Partner Agent solution
@@ -86,6 +92,7 @@ The following roles, solutions, and entities are out of scope from this governan
 ## Member Management and Voting Policies
 
 ### Member Hierarchy
+
 The following is a *draft* overview of the member hierarchy for the BC Gov Tenant Service
 
 <img src='https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Gov%20Tenant%20Service%20Member%20Hierarchy%20v2.png' height='700'>
@@ -97,6 +104,7 @@ The following is a *draft* overview of the member hierarchy for the BC Gov Tenan
 The BC Gov Tenant Service Board is a Delegated board responsible for defining, administrating, and governing the BC Gov Tenant Service and Provisional Governance Framework.
 
 **General Requirements**
+
 The BC Gov Tenant Service Board is comprised of members from the British Columbia Digital Trust team who administrate and manage the provisional governing entity, framework, and application services. 
 
 The Board is responsible for:
@@ -107,25 +115,31 @@ The Board is responsible for:
 * Approving the delegation of the Innkeeper role to individuals
 
 **On-boarding Requirements**
+
 This Governance Framework does not define on-boarding requirements for the Tenant Service Board. 
 
 **Maintenance Requirements**
+
 This Governance Framework does not define maintenance requirements for the Tenant Service Board.
 
 **Off-boarding Requirements**
+
 This Governance Framework does not define off-boarding requirements for the Tenant Service Board. 
 
 ### Member Management Policies: Tenant User
 
 **Definition**
+
 A Tenant User is a BC Government entity that use the service to issue, hold, and verify verifiable credentials.
 
 **General Requirements**
+
 Tenants are any British Columbia public-sector entity that has been approved by the Tenant Service Board and on-boarded to the BC Gov Tenant Service. Tenants can issue, hold and verify, verifiable credentials. The solution is not intended for use by private individuals, it is built for government and public-sector use. 
 
 At this time, the BC Gov Tenant Service is made available free of charge to Tenants, as the operational model for the solution matures, the commercial models may be reevaluated.
 
 **Responsibilities**
+
 * Tenants are responsible for securely managing and rotating their Public / Private key pairs, secrets, and any other confidential information.
 * Tenants that act as Issuers should only issue truthful and accurate information to validated credential recipients.
 * Tenants that act as Issuers are responsible for the status management of any credentials they issue.
@@ -133,24 +147,29 @@ At this time, the BC Gov Tenant Service is made available free of charge to Tena
 * If a Tenant plans to transmit or store personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI), they should report this to the Innkeeper and Tenant Service Operations team who will determine the feasibility of transmitting or storing such data sets and any additional requirements. 
 
 **On-boarding Policies**
+
 * BC Entities interested in having a Tenant should discuss the opportunity and requirements with the Governing Board. To contact the BC Gov Tenant Service Board about interest in having a Tenant, send an email to: TBD
 * Tenants are created by the Innkeeper with direction from the Tenant Service Board.
 * The Innkeeper will issue the Tenant a Verifiable Credential that asserts their identity and any credential issuance authorities they have.
 
 **Maintenance Policies**
+
 * Tenants are required to report any change in authority that affects the type of credentials they can issue or verify. The Innkeeper is responsible for maintaining any changes to the Tenant's account. 
 
 **Off-boarding Policies**
+
 * If a Tenant makes the decision to no longer use the BC Gov Tenant Service, they will be offboarded by the Innkeeper.
 * In the scenario that the Tenant wishes to export their data from the BC Gov Tenant Service, they will coordinate this activity with the Innkeeper.
 
 ### Member Management Policies: Tenant Service Operations Team
 
 **Definition**
-The Tenant Service Operations Team responsible for the building, hosting, operating, and supporting the BC Tenant Service.
+
+The Tenant Service Operations Team is responsible for the building, hosting, operating, and supporting the BC Tenant Service.
 
 **General Requirements**
-The BC Gov Tenant Service is currently developed, operated, and maintained by the BC Digital Identity and Trust Program. The Service Operator acts as a managed service provider for all Tenant Users.
+
+The BC Gov Tenant Service is currently developed, operated, and maintained by the BC Digital Identity and Trust Program. The Service Operator acts as a managed service provider for all those with the Tenant User role.
 
 Members of the Tenant Service Operations team are referred to as Operations Team Members, collectively referred to as the Service Operator
 
@@ -168,6 +187,7 @@ The responsibilities of the Tenant Service Operator are as follows:
 **Maintenance Requirements**
 
 **Off-boarding Requirements**
+
 The following policies must be adhered to when an Operations Team Member is off-boarded from the Tenant Service Operations team:
 * The individual’s privileges and user accounts must be revoked from all systems used in the development and operation of the BC Tenant Service.
 * The individual must confirm they have deleted all confidential information and code assets for the BC Tenant Service from their machine.
@@ -175,9 +195,11 @@ The following policies must be adhered to when an Operations Team Member is off-
 ### Member Management Policies: Innkeeper
 
 **Definition**
+
 The Innkeeper Role within Traction Services that supports tenant integrations and service on-boarding.
 
 **General Requirements**
+
 Innkeepers are user-based roles within the Tenant Service that can onboard and permit new entities to the BC Gov Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
 
 The responsibilities of Innkeepers are as follows:
@@ -189,12 +211,14 @@ The responsibilities of Innkeepers are as follows:
 * Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types. 
 
 **On-boarding Requirements**
+
 The role of Innkeeper can be delegated to an individual by the Governing Board that is a member of the Tenant Service Operations team.
 
 **Maintenance Requirements**
 Innkeepers must remain actively staffed with the Tenant Service Operations team and in compliance with any on-boarding requirements set by their employer.
 
 **Off-boarding Requirements**
+
 The Governing Board maintains the right to demote Innkeepers at any time and Innkeepers must be off-boarded if they are no longer staffed on the BC Tenant Service Operations team.
 
 ### Voting Methodology
@@ -210,6 +234,7 @@ The following decisions must be decided on by votes from the Governing Board. Th
 ## Technical Policies
 
 ### Tenancy Service Operator Policies
+
 * The BC Tenant Service should maintain data residency within Canada.
 * Integrations with the BC Tenant Service should undergo a Security Threat Risk Assessment prior to development.
 * The BC Tenant Service should be on robust, enterprise-grade server hardware and should maintain high availability.
@@ -247,14 +272,17 @@ The BC Gov Tenant Service adheres to the following Governance Frameworks to ensu
 * Layer 1 - BCovrin Test (http://test.bcovrin.vonx.io/)
 
 ## Localization
+
 This section covers the policies governing languages and translations for the GF, denoted by the [IETF BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) language tag to identify languages
 
 ### Official languages
+
 The standard language for this governing framework is American English. 
 
 // TODO FR and links to other languages
 
 ### Production of Translations
+
 // TODO how to produce / manage translations
 
 ## Governing Authority
