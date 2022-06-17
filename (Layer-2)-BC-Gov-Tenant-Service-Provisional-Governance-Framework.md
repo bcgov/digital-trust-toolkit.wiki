@@ -235,7 +235,7 @@ The following decisions must be decided on by votes from the Governing Board. Th
 
 ### Tenancy Service Operator Policies
 
-* The BC Tenant Service should maintain data residency within Canada.
+* The BC Tenant Service should maintain data residency within Canada *subject to and in accordance with all applicable policies, laws, and regulations*.
 * Integrations with the BC Tenant Service should undergo a Security Threat Risk Assessment prior to development.
 * The BC Tenant Service should be on robust, enterprise-grade server hardware and should maintain high availability.
 * All BC Tenant Service APIs must require authorization.
