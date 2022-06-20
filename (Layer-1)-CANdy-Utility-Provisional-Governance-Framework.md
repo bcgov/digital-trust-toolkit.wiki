@@ -68,7 +68,7 @@ All CANdy governed roles and entities shall be accountable to each other for con
 ### Member Types
 
 The governed member types in the CANdy trust community are as follows:
-* [Member](#governed-member-type-policies-members)
+* [Member](#governed-member-type-policies-member)
 
 * [Non-member](#governed-member-type-policies-non-members)
 
@@ -82,13 +82,13 @@ The governed **Member roles**  in the CANdy trust community are as follows:
 
 * [Steward](#governed-role-policies-steward)
 
-* [Endorsers](#governed-role-policies-endorser)
+* [Endorser](#governed-role-policies-endorser)
 
 The governed **non-member roles** in the CANdy trust community are as follows:
 
 * [Registered Entity](#governed-role-policies-registered-entity)
 
-* [Readers](#governed-role-policiesnon-registered-ledger-readers)
+* [Reader](#governed-role-policies-non-registered-ledger-readers)
 
 ### Other Relevant Stakeholders
 
