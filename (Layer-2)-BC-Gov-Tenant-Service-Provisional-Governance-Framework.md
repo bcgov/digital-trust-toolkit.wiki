@@ -196,13 +196,13 @@ The following policies MUST be adhered to when an Operations Team Member is off-
 
 **Definition**
 
-The Innkeeper Role within Traction Services that supports tenant integrations and service on-boarding.
+The Innkeeper Role within Tenant Services that supports tenant integrations and service on-boarding.
 
 **General Requirements**
 
-Innkeepers are user-based roles within the Tenant Service that can onboard and permit new entities to the BC Gov Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
+An Innkeeper is a user-based role within the Tenant Service that can onboard and permit new entities to the BC Gov Tenant Service. Innkeepers are members of the Tenant Service Operations team and manage the on-boarding and off-boarding processes for all Tenants.
 
-The responsibilities of Innkeepers are as follows:
+The responsibilities of an Innkeeper are as follows:
 * On-boarding and configuration of new entities and users to the Tenant Service that has been approved by the Governing Board
 * Administration of entities on the Tenant Service
 * Off-boarding of entities from the Tenant Service and the export of any requested data.
