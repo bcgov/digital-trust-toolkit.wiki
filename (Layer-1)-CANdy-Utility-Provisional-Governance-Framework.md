@@ -3,10 +3,10 @@
 ## Authors
 - John Kirby, IBM, [@JohnKirbyIBM](https://github.com/JohnKirbyIBM)
 - Andrei Saikouski, IBM [@andreisaikouski](https://github.com/andreisaikouski)
+- David Stirling, IBM [@dstirling01](https://github.com/dstirling01)
 
 ## Contributors
 - Kyle Robinson [@krobinsonca](https://github.com/krobinsonca) (British Columbia)
-- David Stirling, IBM
 - John Ouilette, IBM
 - Philippe Foucault (Quebec)
 - Aisosa Ebomoyi (Ontario)
