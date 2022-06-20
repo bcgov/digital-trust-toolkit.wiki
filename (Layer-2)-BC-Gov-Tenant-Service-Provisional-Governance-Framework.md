@@ -30,7 +30,7 @@ Version | Date | Revisions | Author
 
 ## Introduction
 
-This governance framework document has been developed in accordance with the [Trust Over IP’s Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf). This framework has been developed by the Mines Digital Trust team as an example Layer 2 governance framework for the Traction Showcase example (Alice/Faber/Acme).
+This governance framework document has been developed in accordance with the [Trust Over IP’s Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
 
 ## Purpose
 
