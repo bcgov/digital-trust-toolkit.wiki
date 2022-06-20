@@ -136,25 +136,25 @@ A Tenant User is a BC Government entity that use the service to issue, hold, and
 
 Tenants are any British Columbia public-sector entity that has been approved by the Tenant Service Board and on-boarded to the BC Gov Tenant Service. Tenants can issue, hold and verify, verifiable credentials. The solution is not intended for use by private individuals, it is built for government and public-sector use. 
 
-At this time, the BC Gov Tenant Service is made available free of charge to Tenants, as the operational model for the solution matures, the commercial models may be reevaluated.
+At this time, the BC Gov Tenant Service is made available free of charge to Tenants, as the operational model for the solution matures, the commercial models MAY be reevaluated.
 
 **Responsibilities**
 
 * Tenants are responsible for securely managing and rotating their Public / Private key pairs, secrets, and any other confidential information.
-* Tenants that act as Issuers should only issue truthful and accurate information to validated credential recipients.
+* Tenants that act as Issuers SHOULD only issue truthful and accurate information to validated credential recipients.
 * Tenants that act as Issuers are responsible for the status management of any credentials they issue.
-* Tenants should work to resolve any disputes about the accuracy of credentials within an appropriate time frame.
-* If a Tenant plans to transmit or store personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI), they should report this to the Innkeeper and Tenant Service Operations team who will determine the feasibility of transmitting or storing such data sets and any additional requirements. 
+* Tenants SHOULD work to resolve any disputes about the accuracy of credentials within an appropriate time frame.
+* If a Tenant plans to transmit or store personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI), they SHOULD report this to the Innkeeper and Tenant Service Operations team who will determine the feasibility of transmitting or storing such data sets and any additional requirements. 
 
 **On-boarding Policies**
 
-* BC Entities interested in having a Tenant should discuss the opportunity and requirements with the Governing Board. To contact the BC Gov Tenant Service Board about interest in having a Tenant, send an email to: TBD
+* BC Entities interested in having a Tenant SHOULD discuss the opportunity and requirements with the Governing Board. To contact the BC Gov Tenant Service Board about interest in having a Tenant, send an email to: TBD
 * Tenants are created by the Innkeeper with direction from the Tenant Service Board.
 * The Innkeeper will issue the Tenant a Verifiable Credential that asserts their identity and any credential issuance authorities they have.
 
 **Maintenance Policies**
 
-* Tenants are required to report any change in authority that affects the type of credentials they can issue or verify. The Innkeeper is responsible for maintaining any changes to the Tenant's account. 
+* Tenants are REQUIRED to report any change in authority that affects the type of credentials they can issue or verify. The Innkeeper is responsible for maintaining any changes to the Tenant's account. 
 
 **Off-boarding Policies**
 
@@ -181,16 +181,16 @@ The responsibilities of the Tenant Service Operator are as follows:
 
 **On-boarding Requirements**
 
-* Operations Team Members must be actively employed or contracted with the British Columbia government
-* Operations Team Members must have completed all the required training, machine security, and on-boarding tasks required by their employer’s existing on-boarding policies.
+* Operations Team Members MUST be actively employed or contracted with the British Columbia government
+* Operations Team Members MUST have completed all the required training, machine security, and on-boarding tasks required by their employer’s existing on-boarding policies.
 
 **Maintenance Requirements**
 
 **Off-boarding Requirements**
 
-The following policies must be adhered to when an Operations Team Member is off-boarded from the Tenant Service Operations team:
-* The individual’s privileges and user accounts must be revoked from all systems used in the development and operation of the BC Tenant Service.
-* The individual must confirm they have deleted all confidential information and code assets for the BC Tenant Service from their machine.
+The following policies MUST be adhered to when an Operations Team Member is off-boarded from the Tenant Service Operations team:
+* The individual’s privileges and user accounts MUST be revoked from all systems used in the development and operation of the BC Tenant Service.
+* The individual MUST confirm they have deleted all confidential information and code assets for the BC Tenant Service from their machine.
 
 ### Member Management Policies: Innkeeper
 
@@ -215,15 +215,15 @@ The responsibilities of Innkeepers are as follows:
 The role of Innkeeper can be delegated to an individual by the Governing Board that is a member of the Tenant Service Operations team.
 
 **Maintenance Requirements**
-Innkeepers must remain actively staffed with the Tenant Service Operations team and in compliance with any on-boarding requirements set by their employer.
+Innkeepers MUST remain actively staffed with the Tenant Service Operations team and in compliance with any on-boarding requirements set by their employer.
 
 **Off-boarding Requirements**
 
-The Governing Board maintains the right to demote Innkeepers at any time and Innkeepers must be off-boarded if they are no longer staffed on the BC Tenant Service Operations team.
+The Governing Board maintains the right to demote Innkeepers at any time and Innkeepers MUST be off-boarded if they are no longer staffed on the BC Tenant Service Operations team.
 
 ### Voting Methodology
 
-The following decisions must be decided on by votes from the Governing Board. The Governing Board will leverage its existing consensus mechanisms to decide on issues.
+The following decisions MUST be decided on by votes from the Governing Board. The Governing Board will leverage its existing consensus mechanisms to decide on issues.
 
 | Topic | Threshold |
 | -------- | -------- |
@@ -235,25 +235,25 @@ The following decisions must be decided on by votes from the Governing Board. Th
 
 ### Tenancy Service Operator Policies
 
-* The BC Tenant Service should maintain data residency within Canada *subject to and in accordance with all applicable policies, laws, and regulations*.
-* Integrations with the BC Tenant Service should undergo a Security Threat Risk Assessment prior to development.
-* The BC Tenant Service should be on robust, enterprise-grade server hardware and should maintain high availability.
-* All BC Tenant Service APIs must require authorization.
-* All information in transit and at rest should be encrypted. 
+* The BC Tenant Service SHOULD maintain data residency within Canada *subject to and in accordance with all applicable policies, laws, and regulations*.
+* Integrations with the BC Tenant Service SHOULD undergo a Security Threat Risk Assessment prior to development.
+* The BC Tenant Service SHOULD be on robust, enterprise-grade server hardware and SHOULD maintain high availability.
+* All BC Tenant Service APIs MUST require authorization.
+* All information in transit and at rest SHOULD be encrypted. 
 
 The policies for permissioning an individual as an Innkeeper are:
-* Must have approval from Governing Board prior to role promotion
+* MUST have approval from Governing Board prior to role promotion
 
 The policies for on-boarding a Tenant to the Service are:
-* Must have approval from Governing Board prior to onboarding
-* The Innkeeper must confirm with the Tenant if the Service should store transaction data and what the data security and residency requirements are for that data set.
+* MUST have approval from Governing Board prior to onboarding
+* The Innkeeper MUST confirm with the Tenant if the Service SHOULD store transaction data and what the data security and residency requirements are for that data set.
 
 The policies for off-boarding a Tenant from the Service are:
-* Must validate if the tenant requires an export of their data
-* Must remove access to all users associated with the Tenant
+* MUST validate if the tenant requires an export of their data
+* MUST remove access to all users associated with the Tenant
 
 The policies for decommissioning a Tenant are:
-* Must hard-delete all data associated with the Tenant after the data has been exported, if requested.
+* MUST hard-delete all data associated with the Tenant after the data has been exported, if requested.
 
 | Question |
 | ------ |
