@@ -39,16 +39,16 @@ The Purpose of the Provisional Governing Framework is to establish technology, i
 
 ## Objectives
 
-The objectives of the Provisional Governance Framework for the BC Gov Tenant Service is as follows:
+The objectives of the Provisional Governance Framework for the BC Gov Tenant Service are as follows:
 * Equip the BC Tenant Service Board with a Minimum Viable Governance Framework that will iteratively mature as the service gains more adoption and that allows for agile responses to maturing standards within the Self-Sovereign Identity and Verifiable Credential communities and evolving business requirements.
 * Establish technical and organizational measures that ensure trust and operational integrity between British Columbia provincial ministries and the operators of BC Gov Tenant Service.
-* Make transparent to the public the governance that enables the secure and private operation of the Tenant Service.
+* Build trust between the service and stakeholders, by making transparent the governance that enables the secure and private operation of the Tenant Service.
 * Formalize the relationships and responsibilities between the BC Tenant Service Board and the Tenant Service Operations Team in the design, build, governance, and operation of the Tenant Service and Provisional Governance Framework.
 * Support initial prioritized implementations of BC Gov Tenant Service and assess the viability and relevancy of the framework with real-world use-cases.
 
 ## Guiding Principles
 
-The BC Gov Tenant Service adheres to the [Digital Principles](https://digital.gov.bc.ca/resources/digital-principles) promoted by British Columbia’s Digital Government branch.
+The BC Gov Tenant Service adheres to British Columbia's [Digital Principles](https://digital.gov.bc.ca/resources/digital-principles). These principles guide the day-to-day work of BC Public Servants and contractors who are designing, developing, and delivering digital services.
 
 ## Scope
 
@@ -60,7 +60,7 @@ The governed roles in the BC Gov Tenant Service ecosystem are as follows:
 * [BC Gov Tenant Service Board](#member-management-policies-bc-gov-tenant-service-board)
 * [Tenant User](#member-management-policies-tenant-user) ("Tenants")
 * [Service Operations Team](#member-management-policies-tenant-service-operations-team)
-* [Innkeepers](#member-management-policies-innkeeper) ("Innkeepers")
+* [Innkeeper](#member-management-policies-innkeeper) ("Innkeeper")
 
 ### Other Relevant Stakeholders
 
@@ -208,7 +208,7 @@ The responsibilities of Innkeepers are as follows:
 * Off-boarding of entities from the Tenant Service and the export of any requested data.
 * Providing authentication keys to Tenant
 * Confirm the types of data a Tenant plans to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
-* Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types. 
+* Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types.
 
 **On-boarding Requirements**
 
