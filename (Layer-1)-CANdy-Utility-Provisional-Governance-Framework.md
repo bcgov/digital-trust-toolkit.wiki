@@ -192,7 +192,8 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 **The responsibilities of the CANdy Board of Trustees are as follows:**
 * Publish and maintain the CANdy Governance Framework in accordance with its Purpose, Objectives, Guiding Principles, and Scope.
 * Delegate authority and responsibility to entities and teams for the administration and operation of the CANdy network
-* Provide oversight to delegated authorities as to ensure to its stakeholders that the CANdy network is being operated and used in accordance with the CANdy Provisional Governing Framework. 
+* Provide oversight to delegated authorities to ensure to its stakeholders that the CANdy network is being operated and used in accordance with the CANdy Provisional Governing Framework.
+* Establish a definition of which specific entities' transactions an Endorser may endorse
 
 **If a Member elects to become a non-Member, then:**
 * their delegated Trustees will be demoted to non-privileged DIDs.
@@ -203,14 +204,15 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 
 **General**
 
-Trustee is an Indy role that can be assigned to a delegate's DID:INDY:CANdy. A Trustee participates as voting members in the CANdy Board of Trustees and are responsible for the administration and operation of their entity's participation in CANdy. Each Member can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements. A Trustee is required to have a DID:INDY:CANdy.
+A Trustee is an Indy role that can be assigned to a delegate's DID:INDY:CANdy. A Trustee participates as a voting member in the CANdy Board of Trustees and is responsible for the administration and operation of their entity's participation in CANdy. Each Member can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements. A Trustee is required to have a DID:INDY:CANdy.
 
-A Member are required to have three Trustees. 
+A Member is required to have three Trustees. 
+Trustees are not required to act in the role of a Steward
 
 Trustees act as administrators for their entity's operation of the CANdy network and can onboard and manage individuals with the role of Steward or Endorser from their entity.
 
 **The responsibilities of Trustees are to: **
-* Participate as a voting member of the CANdy Board of Trustees decisions.
+* Participate as a voting member of the CANdy Board of Trustees' decisions.
 * Participate as a voting member in the onboarding of new Registered Entities to the CANdy network within their existing authority. 
 * Permission node operators to act as Stewards.
 * Permission individuals to act as Endorsers.
@@ -226,8 +228,7 @@ Requirements set by the CANdy Provisional Governing Framework to be on-boarded a
 * Trustees MUST have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
 
 The process to elevate / promote the role of a DID:INDY:CANdy from Registered Entity to Trustee is:
-* placeholder
-* placeholder
+* Existing Truestees must sign a transaction that adds trustee permission to the DID owned by the onboarding trustee (non-privileged to privileged)
 
 **Maintenance Policies:**
 
@@ -243,8 +244,7 @@ In the instance that a Trustee no longer meets the requirements to be a Trustee,
 Each Trustee has the right to set its own additional policies and procedures for when and how an individual may be off-boarded as Trustee from the CANdy Board of Trustees.
 
 The process to demote the role of a DID:INDY:CANdy from a Trustee to a non-role holding Registered Entity is:
-* placeholder
-* placeholder
+* Existing Truestees must sign a transaction that removes trustee permission from the DID owned by the offboarding trustee (privileged to non-privileged)
 
 ### Governed Role Policies: Steward
 
@@ -273,15 +273,17 @@ The addition and removal of nodes from the CANdy network can affect the performa
 
 If a Member wants to off-board a Steward or Node from the network that it is responsible for, the Member MUST bring it to a vote to the CANdy Board of Trustees. The removal of Stewards or Nodes to the network requires 66% of the CANdy Board of Trustees to vote in favor of the proposal.
 
-When off-boarding a Node from the network, the Board of Trustees SHOULD confirm that the Steward or Node(s) are not the sole record(s) of the network's Genesis files. 
+When off-boarding a Node from the network, the Board of Trustees MUST confirm that the Steward or Node(s) are not the sole record(s) of the network's Genesis files. 
 
 ### Governed Role Policies: Endorser
 
 **General Requirements**
 
-An Endorser is a role that can be assigned to a named delegate's unique DID:INDY:CANdy. An Endorser is responsible for endorsing transactions authored by Registered Entities. Endorsement is the centralized decision-making process for what a Member allows to be written to the ledger.  Only once a transaction has been endorsed by an Endorser, the transaction author (i.e. Registered Entity) can write the transaction the ledger. An Endorser is required to have a DID:INDY:CANdy.
+An Endorser is a role that can be assigned to a named delegate's unique DID:INDY:CANdy. An Endorser is responsible for endorsing transactions authored by Registered Entities. Endorsement is the centralized decision-making process for what a Member allows to be written to the ledger.  Only once a transaction has been endorsed by an Endorser, the transaction author (i.e. Registered Entity) can write the transaction to the ledger. An Endorser is required to have a DID:INDY:CANdy.
 
 A Member is required to have at least one endorser and every Member has the right set their own policies and criteria that MUST be met for their Endorser to endorse a transaction. Transactions require at least one endorsement before they can be written to the ledger.
+
+An Endorser has the responsibility to enforce the definition of which specific entities' transactions the Endorser may endorse, as set out by the Board of Trustees.
 
 Endorsers can endorse the following transaction types on the CANdy ledger:
 * DID:INDY:CANdy writes for unprivileged Registered Entities only
@@ -306,7 +308,7 @@ A Member-entity can set their additional policies to demote an individual from t
 
 **General**
 
-A Registered Entity is any Canadian Entity that has been provisioned a public DID:INDY:CANdy. The CANdy network has been primarily designed for use by enterprises, governments, non-profits, and other public-sector entities. DID:INDY:CANdy DID:INDY:CANdys can also be provided to a Member's Trustee(s), Endorser(s), Steward(s), and the Board of Trustees.
+A Registered Entity is any Canadian Entity that has been provisioned a public DID:INDY:CANdy. The CANdy network has been primarily designed for use by enterprises, governments, non-profits, and other public-sector entities. A DID:INDY:CANdy(s) can also be provided to a Member's Trustee(s), Endorser(s), Steward(s), and the Board of Trustees.
 
 Registered Entities that do not have an elevated role of Trustee or Endorser are referred to as non-privileged DIDs. 
 
@@ -314,7 +316,7 @@ A Trustee is responsible for provisioning entities with a DID:INDY:CANdy.
 
 Any transaction that a Registered Entity authors MUST be endorsed by an Endorser before it can be written to the ledger. Currently, Registered Entities can write updates to their DID Document without endorsement from the Endorser. 
 
-The issuance of credentials that reference a credential definition registered with their DID:INDY:CANdy do not require any endorsement from any governed role type. 
+The issuance of credentials that reference a credential definition registered with their DID:INDY:CANdy does not require any endorsement from any governed role type. 
 
 Registered Entities can author the following transactions to the CANdy Ledger:
 * Credential schemas
@@ -369,49 +371,29 @@ The following decisions MUST be decided on by votes from Trustees. Each Trustee 
 ## Technical Policies
 
 ### CANdy Technical Policies
-***Pending Questions:***
-| Question |
-| -------- |
-| • What are the policies and processes to support new versions of CANdy's underlying technology standards? |
-| • What are the policies for maintaining alignment between different versions of CANdy or its underlying technology standards? | 
-| • What are the policies and processes to support existing (historical) technology standards in place? |
-| • What are the policies to sunset / deprecate legacy technology standards / versions of CANdy? |
-|• What are the versioning requirements for Node Operators? Do operators need to support specific or range of versions? |
+
+Due to the provisional nature of this document, CANdy technical policies will be deferred to following the Hyperledge Indy best practices except where explicitly specified otherwise, and to be additionally added on to by the Technical Team implementing this framework.
+
+// TODO Wade to provide sources
 
 ### Node Operator Technical Policies
 
 The CANdy Board of Trustees recognizes that, currently, the performance of Indy Nodes begins to degrade after 25 nodes have been established.
 
 * The network requires a minimum of 4 nodes to be operational
-* Maximum number of nodes is 25 nodes (as above)
-* Trustees are not required to act in the role of a Steward
+* Maximum number of nodes is 25 nodes (as per above)
 * The addition of nodes SHOULD be controlled at a network level as to satisfy minimum/maximum node instances
+* maintain accurate, publically available, contact information
 
-***Pending Questions:***
-| Question |
-| -------- |
-| • What SLAs or contractual requirements do Node Operators need to meet to provide a Node? |
-| • What are the requirements to establish a new Node? |
-| • What are the initialization requirements when establishing a new node? |
-| • What are the Technical & Organizational Measures (TOMs) for implementing a node? |
-| • What are the security requirements to implement and operate a node? |
-| • What are the technical requirements for a CANdy node? |
-| • What are the maintenance requirements for a CANdy node? |
-| • What is the process to decommission a node? |
-| • What are the versioning requirements for Node Operators? Do operators need to support specific or range of versions? |
+Due to the provisional nature of this document, Node Operator technical policies will be deferred to following the Hyperledge Indy and Sovrin Network best practices except where explicitly specified otherwise, and to be additionally added on to by the Technical Team implementing this framework.
 
 ### Endorser Technical Policies
-***Pending Questions:***
-| Question |
-| -------- |
-| • What SLAs or contractual requirements do Endorses need to meet? |
-| • What are the requirements to establish a new Endorser? |
-| • What are the initialization requirements when establishing a new Endorser? |
-| • What are the Technical & Organizational Measures (TOMs) for implementing a Endorser? |
-| • What are the security requirements to implement and operate a new Endorser? |
-| • What are the technical requirements, if any, for a CANdy Endorser? |
-| • What are the maintenance requirements for a CANdy node? |
-| • What is the process to remove / decommission an Endorser? |
+
+Each member (e.g. province) will own and operate their own Endorser service and have sovereignty over it.
+
+An Endorser has the responsibility of technically enforcing the definition of who's transactions it may endorse as per the Endorser's list of responsibilities.
+
+Due to the provisional nature of this document, Endorser technical policies will be created by the Technical Team implementing this framework, and further expanded by the member to which it belongs as required.
 
 ## Localization
 
