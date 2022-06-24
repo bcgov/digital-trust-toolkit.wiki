@@ -8,23 +8,25 @@
 ## Contributors
 - Kyle Robinson [@krobinsonca](https://github.com/krobinsonca) (British Columbia)
 - John Ouilette, IBM
-- Philippe Foucault (Quebec)
-- Aisosa Ebomoyi (Ontario)
 - Charles Macpherson (British Columbia)
-- Donato Coladipietra (Ontario)
-- Marco Rompré (Quebec)
 - Nancy Norris (British Columbia)
 - Oliver Jones (British Columbia)
+- John Jordan (British Columbia)
+- Wade Barnes (British Columbia)
+- Donato Coladipietra (Ontario)
+- Aisosa Ebomoyi (Ontario)
+- Marco-Olivier Deschenes-Rompré (Quebec)
+- Peter John Grant Gignac (Quebec)
+- Stéphanie Laplante (Quebec)
 - Philippe Bourque (Quebec)
 - Sylvain Martel (Quebec)
-- Wade Barnes
+- Philippe Foucault (Quebec)
 
 ## Revision History
 Version | Date | Revisions | Author
 --- | ---- | --------- | ----
 0.1 | May 24, 2022 | Initial page creation and set up | Andrei Saikouski, IBM
-0.2 | May 30, 2022 | Page updates and minor revisions | Andrei Saikouski, IBM
-0.3 | May 31, 2022 | Addition of content to member management sections| John Kirby, IBM
+0.2 | May 30, 2022 | Draft Update | Andrei Saikouski and John Kirby, IBM
 
 # Primary Document
 ## Introduction
@@ -88,7 +90,7 @@ The governed **non-member roles** in the CANdy trust community are as follows:
 
 * [Registered Entity](#governed-role-policies-registered-entity)
 
-* [Reader](#governed-role-policies-non-registered-ledger-readers)
+* [Non-Registered Leader Reader](#governed-role-policies-non-registered-ledger-reader)
 
 ### Other Relevant Stakeholders
 
@@ -200,6 +202,22 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 * their delegated Endorsers will be demoted to non-privileged DIDs. 
 * any nodes they operate MUST be decommissioned or transferred to another Member in accordance with the Node Operator technical policies.
 
+**On-boarding Policies:**
+
+// TODO -- select provinces (BC, ON, QC) to be members of the board at a minimum during initialization
+
+
+**Maintenance Policies:**
+
+// TODO
+
+
+**Off-boarding Policies:**
+
+// TODO
+
+
+
 ### Governed Role Policies: Trustee
 
 **General**
@@ -211,7 +229,7 @@ Trustees are not required to act in the role of a Steward
 
 Trustees act as administrators for their entity's operation of the CANdy network and can onboard and manage individuals with the role of Steward or Endorser from their entity.
 
-**The responsibilities of Trustees are to: **
+**The responsibilities of Trustees are to:**
 * Participate as a voting member of the CANdy Board of Trustees' decisions.
 * Participate as a voting member in the onboarding of new Registered Entities to the CANdy network within their existing authority. 
 * Permission node operators to act as Stewards.
@@ -342,7 +360,7 @@ Each Member can set additional policies, procedures, and requirements for provis
 
 * Once an entity has been provisioned with a DID:INDY:CANdy it is not possible to remove the DID from the ledger. Members can determine what credential definitions an entity can be associated with but once the association has been made it cannot currently be reversed. 
 
-### Governed Role Policies: Non-registered Ledger Readers
+### Governed Role Policies: Non-registered Ledger Reader
 
 The CANdy Ledger is publicly available and can be queried and read by any individual or entity that wishes to do so. Ledger readers may be technical integrators that wish to resolve DIDs from the Ledger as well as retrieve credential schemas and credential definitions. Ledger readers are not required to have a DID:INDY:CANdy.
 
