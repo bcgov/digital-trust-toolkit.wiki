@@ -188,6 +188,7 @@ The responsibilities of the Operations Team Members are as follows:
 * Maintain and analyze the security of the production instance of the Agency.
 * Management and resolution of L1. L1.5, L2, and L3 support incidents in accordance with SLAs.
 * Maintaining role-based access policies and permissions for Operations Team Members and Innkeepers. 
+* Adhere to the [Technical Operator Policies](#technical-operator)
 
 **On-boarding Requirements**
 
