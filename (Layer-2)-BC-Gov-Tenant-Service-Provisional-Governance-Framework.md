@@ -196,7 +196,7 @@ The responsibilities of the Operations Team Members are as follows:
 
 **Maintenance Requirements**
 
-// Operations Team Members MUST adhere to all the required training, machine security, and on-boarding policies required by their employer’s existing security, privacy, and access policies.
+Operations Team Members MUST adhere to all the required training, machine security, and on-boarding policies required by their employer’s existing security, privacy, and access policies.
 
 **Off-boarding Requirements**
 
