@@ -176,15 +176,13 @@ At this time, the Agency is made available free of charge to Tenants, as the ope
 
 **Definition**
 
-The Operations Team is responsible for the building, hosting, operating, and supporting the Agency.
+The Operations Team is responsible for the building, hosting, operating, and supporting the Agency service to Tenants as a managed service.
 
 **General Requirements**
 
-The Agency is currently developed, operated, and maintained by the BC Digital Identity and Trust Program. The Operations Team acts as a managed service provider for all Tenants.
-
 Members of the Operations team are referred to as Operations Team Members, collectively referred to as the "Service Operator"
 
-The responsibilities of the Operations Team are as follows:
+The responsibilities of the Operations Team Members are as follows:
 * Architecture, development, security, privacy, compliance, and performance of the Agency
 * Maintain and operate production instance of the Agency in accordance with the Service Operator Policies and British Columbia government data security and compliance requirements.
 * Maintain and analyze the security of the production instance of the Agency.
