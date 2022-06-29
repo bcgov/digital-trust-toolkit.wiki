@@ -202,21 +202,26 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 * their delegated Endorsers will be demoted to non-privileged DIDs. 
 * any nodes they operate MUST be decommissioned or transferred to another Member in accordance with the Node Operator technical policies.
 
+**Initialization Policies:**
+
+For the CANdy Board of Trustees to be initialized, the following requirements must be met: 
+* An executive member from one of the authoring entities of this frameworks approves the first version of this governance framework 
+* The Member initializes the CANdy network Has identified three Trustees to govern CANdy  
+* Has in place stewards and endorsers that can operate CANdy  
+* Following the inception of the Board of Trustees, the inaugural member must adhere to and operate the published version of the framework. 
+
+
 **On-boarding Policies:**
 
-// TODO -- select provinces (BC, ON, QC) to be members of the board at a minimum during initialization
-
+All participating Members MUST participate in the Board of Trustees when they formally become Members.  
 
 **Maintenance Policies:**
 
-// TODO
-
+Members MUST adhere to this Governance Framework to maintain membership in the CANdy Board of Trustees.
 
 **Off-boarding Policies:**
 
-// TODO
-
-
+When a Member is offboarded from the CANdy Board of Trustees, the Member MUST adhere to all off-boarding policies in this Governance Framework. 
 
 ### Governed Role Policies: Trustee
 
