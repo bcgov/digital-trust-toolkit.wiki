@@ -97,9 +97,10 @@ The following chart is an overview of the member hierarchy for the Agency
 <p align="center">
 <img src='https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Enterprise%20Digital%20Trust%20Agency%20Member%20Hierarchy%20%20.png' height='700'>
 </p>
-***
 
 ### Acting Members
+
+The following entities, boards, or individuals act in the role of provisional Governing Authority or Agency Operations Team; and Innkeeper. 
 
 | Member Type | Acting Member |
 | ----- | ------------- |
