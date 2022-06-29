@@ -94,8 +94,10 @@ The following roles, solutions, and entities are out of scope from this governan
 
 The following chart is an overview of the member hierarchy for the Agency
 
-<img src='https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Gov%20Tenant%20Service%20Member%20Hierarchy%20v3.png' height='700'>
-
+<p align="center">
+<img src='https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Enterprise%20Digital%20Trust%20Agency%20Member%20Hierarchy%20%20.png' height='700'>
+</p>
+***
 The current individual acting as the provisional Governing Authority is: Jillian Carruthers
 
 The current team acting as the provisional Agency Operator is: Traction Team
@@ -308,3 +310,4 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 | BC | British Columbia |
 | Tenants | Tenant Users |
 | Agency | BC Enterprise Digital Trust Agency |
+***
