@@ -98,11 +98,14 @@ The following chart is an overview of the member hierarchy for the Agency
 <img src='https://github.com/bcgov/bc-vcpedia/blob/wiki-assets/images/BC%20Enterprise%20Digital%20Trust%20Agency%20Member%20Hierarchy%20%20.png' height='700'>
 </p>
 ***
-The current individual acting as the provisional Governing Authority is: Jillian Carruthers
 
-The current team acting as the provisional Agency Operator is: Traction Team
+### Acting Members
 
-The current individual(s) acting as Innkeeper(s) are: Lucas O'Neil
+| Member Type | Acting Member |
+| ----- | ------------- |
+| Provisional Governing Authority| Jillian Carruthers |
+| Provisional Agency Operations Team | Traction Team |
+| Innkeeper | Lucas O'Neil |
 
 ### Member Management Policies: Governing Authority
 
@@ -130,7 +133,7 @@ This Governance Framework does not define maintenance requirements for the Gover
 
 **Off-boarding Requirements**
 
-When the Governing Entity changes from one entity to another, the incumbent Governing Authority MUST delegate the role of Governing Authority to a newly responsible entity. The [Member Hierarchy](#member-hierarchy) section of the Governance Framework MUST be updated to reflect the current entity that acts as the new Governing Authority.
+When the Governing Entity changes from one entity to another, the incumbent Governing Authority MUST delegate the role of Governing Authority to a newly responsible entity. The [Acting Members](#acting-members) section of the Governance Framework MUST be updated to reflect the current entity, board, or individual that acts as the new Governing Authority.
 
 ### Member Management Policies: Tenant User
 
