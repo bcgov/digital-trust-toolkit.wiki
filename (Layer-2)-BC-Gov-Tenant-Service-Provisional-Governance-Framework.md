@@ -252,6 +252,8 @@ The following decisions MUST be decided on by votes from the Governing Authority
 
 ### Technical Operator Policies
 
+The following policies are to be adhered to by the Operator Team. 
+
 * The Agency SHOULD maintain data residency within Canada *subject to and MUST operate in accordance with all applicable policies, laws, and regulations*.
 * Tenant integrations with the Agency MUST undergo a Security Threat Risk Assessment prior to any development.
 * The Agency SHOULD be on robust, enterprise-grade server hardware and SHOULD maintain high availability.
