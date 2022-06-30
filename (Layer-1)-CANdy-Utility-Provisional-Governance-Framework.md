@@ -317,7 +317,7 @@ Endorsers can endorse the following transaction types on the CANdy ledger:
 
 **On-boarding Policies:**
 
-A Member can set their own policies to promote an individual as an Endorser. The individuals that act as an Endorser for a Member MUST be actively employed or contracted with the Member. 
+A Member can set additional policies and requirements to promote an individual as an Endorser within their own entity. The individuals that act as an Endorser for a Member MUST be actively employed or contracted with the Member. 
 
 **Maintenance Policies:**
 
@@ -373,15 +373,15 @@ Because the CANdy Ledger is publicly available there are not any on-boarding, ma
 
 ## Voting Methodology:
 
-The following decisions MUST be decided on by votes from all the Trustees that participate in CANdy Board of Trustees. Each Trustee is entitled to a single vote and jurisdictions have no more than three votes in total, their required number of Trustees. 
+The following decisions MUST be decided on by votes from all the Trustees that participate in CANdy Board of Trustees. Each Trustee is entitled to a single vote and Members have no more than three votes in total, their required number of Trustees. 
 
 | **Topic** | **Threshold** |
 | -------- | -------- |
-| Expand Membership to the CANdy Board of Trustee member to an additional Entity | 66% of Board of Trustee votes |
-| Publish revisions to the Provisional Governance Framework | 66% of Board of Trustee votes |
-| Change the Governing Entity from one Entity to an another | 66% of Board of Trustee votes |
-| Onboard or offboard an additional Steward (node operator) | 66% of Board of Trustee votes |
-| Onboard or offboard an node / peer from the CANdy network | 66% of Board of Trustee votes |
+| Expand Membership to the CANdy Board of Trustee member to an additional Entity | 66% of Trustee votes |
+| Publish revisions to the Provisional Governance Framework | 66% of Trustee votes |
+| Change the Governing Entity from one Entity to an another | 66% of Trustee votes |
+| Onboard or offboard an additional Steward (node operator) | 66% of Trustee votes |
+| Onboard or offboard an node / peer from the CANdy network | 66% of Trustee votes |
 
 The following decisions MUST be decided on by votes from Trustees. Each Trustee is entitled to a single vote.
 
@@ -395,11 +395,11 @@ The following decisions MUST be decided on by votes from Trustees. Each Trustee 
 
 ### CANdy Technical Policies
 
-Due to the provisional nature of this document, CANdy technical policies will be deferred to following the Hyperledge Indy best practices except where explicitly specified otherwise, and to be additionally added on to by the Technical Team implementing this framework.
+Due to the provisional nature of this document, CANdy technical policies will be deferred to following the Hyperledger Indy best practices except where explicitly specified otherwise, and to be additionally added on to by the Technical Team implementing this framework.
 
 // TODO Wade to provide sources
 
-### Node Operator Technical Policies
+### General Node Requirements
 
 The CANdy Board of Trustees recognizes that, currently, the performance of Indy Nodes begins to degrade after 25 nodes have been established.
 
@@ -410,11 +410,112 @@ The CANdy Board of Trustees recognizes that, currently, the performance of Indy 
 
 Due to the provisional nature of this document, Node Operator technical policies will be deferred to following the Hyperledge Indy and Sovrin Network best practices except where explicitly specified otherwise, and to be additionally added on to by the Technical Team implementing this framework.
 
+A Steward Node:
+1. MUST be available to run as a Validator Node or Observer Node on any of the formal
+ledgers that make up the CANdy Network.
+2. MUST run a release of the CANdy Open Source Code as approved and designated by
+the CANdy Board of Trustees.
+3. MUST facilitate an upgrade to a new version of the CANdy Open Source Code within
+three (3) business days of a new release that has been: a) recommended by the CANdy
+Operations Team, and b) accepted by a vote of any other relevant CANdy Governing Body. 
+4. MUST register all Node configuration data required by the Pool Ledger in a timely
+manner, keeping information up to date within three (3) business days of changes.
+5. MUST have at least two (2) IT-qualified persons assigned to administer the node, and at
+least one other person that has adequate access and training to administer the Node in
+an emergency, such as the network being unable to reach consensus or being under
+attack. 
+6. MUST supply contact info for all administrators to the CANdy Board of Trustees, whose
+accuracy is tested at least quarterly (e.g., by sending an email and/or text that doesn’t
+bounce).
+7. MUST maintain a system backup or snapshot or image such that recovering the system
+from failure could be expected to take one hour or less.
+
+### Node Technical Policies
+
+The following requirements apply to Steward Nodes on the CANdy Main Network. Nodes on any
+other CANdy Test Network should be similar, but requirements may be downgraded from MUST
+to SHOULD.
+1. MUST run on robust server-class hardware.
+2. If a Node is run on a VM, the Steward:
+a. MUST run on a mainstream hypervisor that receives timely patches from its
+vendor or community.
+b. SHOULD apply hypervisor patches on a regular basis.
+3. The Node MUST run in an OS that is dedicated to the validator, i.e., a single-purpose
+(physical or virtual) machine that MUST run Sovrin Open Source Code, MAY run other
+software approved by the TGB, and MUST NOT run any other software. Software
+required to support the node, such as monitoring, backup, and configuration
+management software, are approved as a general category. However, Stewards should
+discuss with the TGB any software packages that transmit between the Steward Node
+and the outside.
+4. MUST run a server with compatible versions of the operating systems supported by the
+Hyperledger Indy Node requirements as documented in the release notes.
+5. MUST have minimum compute power (as of mid 2022, 8 or more cores is considered
+adequate).
+6. MUST have adequate RAM (as of mid 2022, 32 GB of RAM is considered adequate).
+7. MUST have at least 1 TB, with the ability to grow to 2 TB, of reliable (e.g., RAIDed) disk
+space, with an adequately sized boot partition.
+8. MUST have a high-speed connection to the internet with highly available, redundant
+pipes (as of mid 2022, 100 Mbps was considered adequate).
+9. MUST have at least two dedicated NICs for CANdy Validator Node consensus traffic, and
+a different NIC to process external requests. Each NIC must have a stable, static,
+world-routable IP address.
+10. MUST have a system clock that is demonstrably in sync with well-known NTP servers.
+11. SHOULD have a power supply consistent with high availability systems.
+
+### Node Security Policies
+
+A Steward:
+1. MUST maintain Steward keys on a separate machine from the machine that runs their
+node. This machine, called the “CLI (Command Line Interface) system”, uses Steward
+keys to authorize the Node to participate in the pool, and is thus the basis for trust for the
+node and the Steward’s identity on the network. The CLI system is not required to have
+high-end hardware, but in terms of IT best practices for security, it must meet or exceed
+the standards for the Node (see following items).
+2. MUST provide certification that their Node runs in a locked datacenter with appropriate
+levels of security, including the specifications that they target (e.g., SSAE 16 type II
+compliance; other standards may also be acceptable).
+3. MUST assert that their Node is isolated from internal systems of a Steward (because the
+Validator Node is publicly visible and thus an inappropriate candidate for access to
+privileged internal networks).
+4. MUST assert that their Node, and its underlying systems, uses state-of-the-art
+authentication for remote access (at least SSH with key plus password plus source IP
+firewall rule, and two-factor authentication wherever possible).
+5. MUST NOT allow access (remote or local) to the Node or CLI systems by anyone other
+than assigned admins.
+6. MUST apply the latest security patches within one (1) week or less (24 hours or less is
+recommended).
+7. MUST attest that the Node runs on a server protected by a firewall that, at minimum:
+○ Disallows public ingress except on ports used by the Node software (different
+machines may choose to expose ledger features on different ports, so no
+standard port setup is required).
+○ Optionally enables SSH, Remote Desktop, and similar remote access tools but
+constrains ingress for these tools in some way that excludes the public but allows
+access for admins.
+○ Locks down egress ports to limit the ability to jump from Node to some other
+location.
+8. MUST run the Steward security check tool as requested, and MUST receive TGB
+approval of the results before the Node is authorized to participate in consensus.
+9. MUST run the Steward security check tool from time to time as requested by the CANdy Board of Trustees
+and provide the test results report to the CANdy Board of Trustees within three (3) business days.
+
+### Node Operating Requirements
+
+A Steward:
+1. MUST equip at least two (2) technical points of contact responsible for administering the
+Steward Node with an SMS-capable device for alerting.
+2. SHOULD aim to achieve at least 99.9% (three nines) uptime for their Node (this amounts
+to about 1.4 minutes of downtime per day or 9 hours per year).
+3. SHOULD coordinate downtime with other Stewards in advance via a mechanism as
+determined from time to time by agreement between the CANdy Board of Trustees and any other
+relevant CANdy Governing Body.
+
 ### Endorser Technical Policies
 
-Each member (e.g. province) will own and operate their own Endorser service and have sovereignty over it.
+Each member (e.g. province) MUST own and operate their own Endorser service. Members have sovereignty over their use of their Endorser service. 
 
 An Endorser has the responsibility of technically enforcing the definition of who's transactions it may endorse as per the Endorser's list of responsibilities.
+
+Endorsers MUST include the name or alias of a DID owner in the DID document. Endorsers MUST NOT record individual names or personal information in the DID document. 
 
 Due to the provisional nature of this document, Endorser technical policies will be created by the Technical Team implementing this framework, and further expanded by the member to which it belongs as required.
 
