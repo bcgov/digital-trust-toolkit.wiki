@@ -47,7 +47,7 @@ The objectives of the CANdy Provisional Governance Framework are as follows:
 * Define a model that maintains each Member’s sovereignty, within their existing authorities, and supports the shared, collective operation and governance of the CANdy network. 
 * Define the foundational rules & policies for the operation of the CANdy network and its nodes.
 * Identify unique role-types which operate or use the CANdy network and define governing policies for those roles which will enable trust and security in its use and operation.
-* Encourage an increase in the number of participating Jurisdictions, node operators, and registered entities on the CANdy network. 
+* Encourage an increase in the number of participating Members and Non-Members in the governance, operation, and use of the CANdy network. 
 
 ## Guiding Principles
 
