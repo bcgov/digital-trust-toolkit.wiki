@@ -31,15 +31,15 @@ Version | Date | Revisions | Author
 # Primary Document
 ## Introduction
 This governance framework document has been developed in accordance with the [Trust Over IP's Governance Metamodel Specification](https://trustoverip.org/permalink/ToIP-Governance-Metamodel-Specification-V1.0-2021-12-21.pdf).
-This framework has been developed by select representatives from the Member entities of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
+This framework has been developed by select representatives from the Provinces of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's public sector digital trust and identity network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions and the digital economy in Canada.
+The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's Digital Trust and Identity Network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions within the digital economy of Canada.
 
 ## Objectives
 
-The objectives of the CANdy Provisional Governance Framework are as follows:
-* Define a model for the July 26th initialization, that Members from Quebec, Ontario, and BC can support towards the 2022 production launch of CANdy.
+The objectives of the CANdy Provisional Governance Members are as follows:
+* Define a model for the July 26th initialization, that Members from Quebec, Ontario, and British Columbia can support towards the 2022 production launch of CANdy.
 * Enable the creation of the CANdy Board of Trustees and its administration over CANdy and its governed roles.
 * Demonstrate the applicability of this governance framework to real-world use-cases following initialization of CANdy.
 * Provide a network governance model that enables CANdy to reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
@@ -54,7 +54,7 @@ The objectives of the CANdy Provisional Governance Framework are as follows:
 The following principles guide the development of policies in the CANdy Governance framework:
 
 ### Shared Governance Model
-The CANdy Network recognizes that the governance, operation, and use of a distributed ledger for Canadian government entities requires a shared governance model between Members. The CANdy Board of Trustees shall act in the collective best interest of all Members and Registered Entities.
+The CANdy Network recognizes that the governance, operation, and use of a distributed ledger for Canadian government entities requires a shared governance model between and among Members. The CANdy Board of Trustees shall act in the collective best interest of all Members and Registered Entities.
 
 ### Member Sovereignty
 While the CANdy Network has a shared governance model, the CANdy Network shall define policies that allows Members to have sovereign decision-making rights within their existing authorities as defined in this governance framework. 
@@ -63,7 +63,7 @@ While the CANdy Network has a shared governance model, the CANdy Network shall d
 CANdy shall use Open Standards and avoid mechanisms that would prevent users from having interoperability or portability of their data both within the CANdy network and with other networks and systems.
 
 ### Accountability
-All CANdy governed roles and entities shall be accountable to each other for conformance to the purpose, principles, and policies of the CANdy Governance Frameworks. All governed roles shall be responsible for, and able to demonstrate compliance with any other requirements of applicable law.
+All CANdy governed roles and entities shall be accountable to each other for conformance to the purpose, principles, and policies of the CANdy Governance Frameworks. All governed roles shall be responsible for -and able to demonstrate compliance with - any other requirements of applicable law.
 
 ## Scope
 
@@ -90,7 +90,7 @@ The governed **non-member roles** in the CANdy trust community are as follows:
 
 * [Registered Entity](#governed-role-policies-registered-entity)
 
-* [Non-Registered Leader Reader](#governed-role-policies-non-registered-ledger-reader)
+* [Non-Registered Ledger Reader](#governed-role-policies-non-registered-ledger-reader)
 
 ### Other Relevant Stakeholders
 
@@ -205,10 +205,8 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 **Initialization Policies:**
 
 For the CANdy Board of Trustees to be initialized, the following requirements must be met: 
-* An executive member from one of the authoring entities of this frameworks approves the first version of this governance framework 
-* The Member initializes the CANdy network Has identified three Trustees to govern CANdy  
-* Has in place stewards and endorsers that can operate CANdy  
-* Following the inception of the Board of Trustees, the inaugural member must adhere to and operate the published version of the framework. 
+* An executive member from one of the authoring entities of this frameworks approves the original version of this governance framework 
+* Following the inception of the Board of Trustees, the original member must adhere to, govern and uphold the published version of the framework. 
 
 
 **On-boarding Policies:**
@@ -251,7 +249,7 @@ Requirements set by the CANdy Provisional Governing Framework to be on-boarded a
 * Trustees MUST have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
 
 The process to elevate / promote the role of a DID:INDY:CANdy from Registered Entity to Trustee is:
-* Existing Truestees must sign a transaction that adds trustee permission to the DID owned by the onboarding trustee (non-privileged to privileged)
+* Existing Trustees must sign a transaction that adds trustee permission to the DID owned by the onboarding trustee (non-privileged to privileged)
 
 **Maintenance Policies:**
 
