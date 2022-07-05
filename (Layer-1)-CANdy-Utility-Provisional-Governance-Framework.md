@@ -34,7 +34,7 @@ This governance framework document has been developed in accordance with the [Tr
 This framework has been developed by select representatives from the Provinces of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's Digital Trust and Identity Network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions within the digital economy of Canada.
+The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's public sector digital trust and identity network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions and the digital economy in Canada. In this context, the term "Canada's public sector" includes all levels of government and Indigenous governing bodies in Canada.
 
 ## Objectives
 
@@ -130,7 +130,7 @@ The following is a *draft* overview of the role hierarchy for CANdy.
 
 **General**
 
-A Member is an entity that participates in and is responsible for the governance and operation of the CANdy network and advocates for its use. Membership in CANdy can be held by any Canadian province, territory, federal government entity, or other public sector entity (i.e. education institution or non-profit) that has been voted in by the CANdy Board of Trustees. 
+A Member is an entity that participates in and is responsible for the governance and operation of the CANdy network and advocates for its use. Membership in CANdy can be held by any Canadian province, territory, federal government entity or Indigenous governing body added through a vote by the CANdy Board of Trustees.
 
 * CANdy shall maintain a public list of all current members. 
 * A Member MUST participate in the CANdy Board of Trustees. 
@@ -351,7 +351,7 @@ Each transaction requires at least one signature by an Endorser before a transac
 
 Each Member can set additional policies, procedures, and requirements for provisioning an entity with a DID:INDY:CANdy so long as they meet these minimum requirements:
 
-* DID:INDY:CANdy DIDs can only be provided to entities that are registered Canadian enterprises, non-profits, government, or public-sector entities.
+* DID:INDY:CANdy DIDs can only be provided to entities within all levels of governments, Indigenous governing bodies, and other legislated ("broader public sector") entities in Canada.
 * DID:INDY:CANdy DIDs can only be provided to individuals that have been delegated the role of Trustee, Steward, or Endorser by their Jurisdiction.  
 * Trustees coordinate the provisioning a DID:INDY:CANdy to an entity. All three of a Member's Trustees MUST vote in favor of provisioning the entity with a DID.
 
