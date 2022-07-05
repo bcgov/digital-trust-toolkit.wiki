@@ -205,7 +205,7 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 **Initialization Policies:**
 
 For the CANdy Board of Trustees to be initialized, the following requirements must be met: 
-* An executive member from one of the authoring entities of this frameworks approves the original version of this governance framework 
+* A trustee from one of the authoring entities of this frameworks approves the original version of this governance framework 
 * Following the inception of the Board of Trustees, the original member must adhere to, govern and uphold the published version of the framework. 
 
 
