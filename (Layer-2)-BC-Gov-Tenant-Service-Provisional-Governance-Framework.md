@@ -102,17 +102,17 @@ The following chart is an overview of the member hierarchy for the Agency
 
 The following entities, boards, or individuals act in the role of provisional Governing Authority or Agency Operations Team; and Innkeeper. 
 
-| Member Type | Acting Member |
-| ----- | ------------- |
-| Provisional Governing Authority| Jillian Carruthers |
-| Provisional Agency Operations Team | Traction Team |
-| Innkeeper | Lucas O'Neil |
+| Member Type | Acting Member | Contact Information |
+| ----- | ------------- | ------------- |
+| Provisional Governing Authority| Jillian Carruthers | |
+| Provisional Agency Operations Team | Traction Team | |
+| Innkeeper | Lucas O'Neil | |
 
 ### Member Management Policies: Governing Authority
 
 **Definition**
 
-The Governing Authority is the entity (board or individual) responsible for defining, administrating, and governing the BC Enterprise Digital Trust Agency.
+The Governing Authority is the entity (board or individual) responsible for defining, administrating, and governing the Agency.
 
 **General Requirements**
 
@@ -134,7 +134,7 @@ This Governance Framework does not define maintenance requirements for the Gover
 
 **Off-boarding Requirements**
 
-When the Governing Entity changes from one entity to another, the incumbent Governing Authority MUST delegate the role of Governing Authority to a newly responsible entity. The [Acting Members](#acting-members) section of the Governance Framework MUST be updated to reflect the current entity, board, or individual that acts as the new Governing Authority.
+When the Governing Authority changes from one entity to another, the incumbent Governing Authority MUST delegate the role of Governing Authority to a newly responsible entity. The [Acting Members](#acting-members) section of the Governance Framework MUST be updated to reflect the current entity, board, or individual that acts as the new Governing Authority.
 
 ### Member Management Policies: Tenant User
 
@@ -146,7 +146,7 @@ A Tenant User is a BC Government entity that uses the service to issue, hold, an
 
 Tenants are any British Columbia entity that has been approved by the Governing Authority and on-boarded to the Agency. Tenants can issue, hold and verify, verifiable credentials through the service.
 
-At this time, the Agency is made available free of charge to Tenants, as the operational model for the solution matures, the commercial models MAY be reevaluated.
+At this time, the Agency is made available free of charge to Tenants, as the solution matures, the commercial models MAY be reevaluated.
 
 **Responsibilities**
 
@@ -159,7 +159,7 @@ At this time, the Agency is made available free of charge to Tenants, as the ope
 
 **On-boarding Policies**
 
-* BC Entities interested in having Tenants SHOULD discuss the opportunity and requirements with the Governing Authority. To contact the Governing Authority about interest in having Tenants, send an email to: TBD
+* BC Entities interested in having Tenants SHOULD discuss the opportunity and requirements with the [Governing Authority](#acting-members).
 * Tenants are created by the Innkeeper with direction from the Governing Authority.
 * The Innkeeper will issue the Tenant a Verifiable Credential that asserts their identity and any credential issuance authorities they have.
 
@@ -172,23 +172,23 @@ At this time, the Agency is made available free of charge to Tenants, as the ope
 * If a Tenant makes the decision to no longer use the Agency, they will be offboarded by the Innkeeper.
 * In the scenario that the Tenant wishes to export their data from the Agency, they will coordinate this activity with the Innkeeper.
 
-### Member Management Policies: Operations Team
+### Member Management Policies: Agency Operator
 
 **Definition**
 
-The Operations Team is responsible for the building, hosting, operating, and supporting the Agency service to Tenants as a managed service.
+The Agency Operator is responsible for the building, hosting, operating, and supporting the Agency as a managed technology service.
 
 **General Requirements**
 
-Members of the Operations team are referred to as Operations Team Members, collectively referred to as the "Service Operator"
+The Agency Operator may delegate its responsibilities to additional responsible team members, referred to as Operations Team Members. 
 
-The responsibilities of the Operations Team Members are as follows:
+The responsibilities of the Agency Operator are as follows:
 * Architecture, development, security, privacy, compliance, and performance of the Agency
 * Maintain and operate production instance of the Agency in accordance with the Service Operator Policies and British Columbia government data security and compliance requirements.
 * Maintain and analyze the security of the production instance of the Agency.
 * Management and resolution of L1. L1.5, L2, and L3 support incidents in accordance with SLAs.
-* Maintaining role-based access policies and permissions for Operations Team Members and Innkeepers. 
-* Adhere to the [Technical Operator Policies](#technical-operator)
+* Maintaining role-based access policies and permissions for Operations Team Members and Innkeepers following the direction of the Governing Authority. 
+* Adhere to the [Agency Operator Policies](#agency-operator-policies)
 
 **On-boarding Requirements**
 
@@ -201,7 +201,7 @@ Operations Team Members MUST adhere to all the required training, machine securi
 
 **Off-boarding Requirements**
 
-The following policies MUST be adhered to when an Operations Team Member is off-boarded from the Operations Team:
+The following policies MUST be adhered to when an Operations Team Member is off-boarded:
 * The individual’s privileges and user accounts MUST be revoked from all systems used in the development and operation of the Agency.
 * The individual MUST confirm they have deleted all confidential information and code assets for the Agency from their machine.
 
@@ -216,23 +216,23 @@ The Innkeeper Role within Agency that supports tenant integrations and service o
 An Innkeeper is a user-based role within the Agency Operations Team that can onboard and permit new entities to the Agency service. Innkeepers are members of the [Operations Team](#operations-team) and manage the on-boarding, administration, off-boarding processes for all Tenants.
 
 The responsibilities of an Innkeeper are as follows:
-* Execution of the on-boarding and configuration activities of new entities and users to the Agency.
-* Administration of entities on the Agency.
-* Execution of the off-boarding activities of entities from the Agency and the export of any requested data.
-* Providing authentication keys to Tenants
-* Confirm the types of data Tenants plan to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
-* Issuing verifiable credentials to Tenants that assert their identity and authority to issue specific credential types.
-* Maintain a list of entities with the authority to issue credentials in the Agency
+* MUST executethe on-boarding and configuration activities for new entities and users to the Agency.
+* MUST administration of entities on the Agency in accordance with direction from the Governing Authority and Tenant requirements.
+* MUST execute off-boarding activities of entities from the Agency and the export of any requested data.
+* MUST provide authentication keys to Tenants
+* Must confirm the types of data Tenants plan to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
+* MUST maintain a list of entities with the authority to issue credentials in the Agency
+* SHOULD issue verifiable credentials to Tenants that assert their identity and authority to issue specific credential types.
 
 **On-boarding Requirements**
 
-The role of Innkeeper can be delegated to an individual by the Governing Authority that is a member of the Operations team.
+The role of Innkeeper can be delegated to an individual by the Agency Operator per the direction of the the Governing Authority.
 
 **Maintenance Requirements**
 
-Innkeepers MUST remain actively staffed with the Operations Team and in compliance with any on-boarding requirements set by their employer.
+Innkeepers MUST remain actively staffed with the Agency Operator and in compliance with any on-boarding requirements set by their employer.
 
-Innkeepers MUST adhere to the policies set by the [Operations Team](#operations-team). 
+Innkeepers MUST adhere to the policies set by the [Agency Operator](#member-management-policies-agency-operator). 
 
 **Off-boarding Requirements**
 
@@ -250,14 +250,14 @@ The following decisions MUST be decided on by votes from the Governing Authority
 
 ## Technical Policies
 
-### Technical Operator Policies
+### Agency Operator Policies
 
-The following policies are to be adhered to by the Operator Team. 
+The following policies are to be adhered to by the Agency Operator. 
 
-* The Agency SHOULD maintain data residency within Canada *subject to and MUST operate in accordance with all applicable policies, laws, and regulations*.
 * Tenant integrations with the Agency MUST undergo a Security Threat Risk Assessment prior to any development.
-* The Agency SHOULD be on robust, enterprise-grade server hardware and SHOULD maintain high availability.
 * All Agency APIs MUST require authorization.
+* The Agency SHOULD maintain data residency within Canada *subject to and MUST operate in accordance with all applicable policies, laws, and regulations*.
+* The Agency SHOULD be on robust, enterprise-grade server hardware and SHOULD maintain high availability.
 * All information in transit and at rest SHOULD be encrypted. 
 
 The policies for permissioning an individual as an Innkeeper are:
