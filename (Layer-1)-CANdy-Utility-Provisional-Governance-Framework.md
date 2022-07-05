@@ -13,7 +13,7 @@
 - Oliver Jones (British Columbia)
 - John Jordan (British Columbia)
 - Wade Barnes (British Columbia)
-- Donato Coladipietra (Ontario)
+- Donato Coladipietro (Ontario)
 - Aisosa Ebomoyi (Ontario)
 - Marco-Olivier Deschenes-Rompré (Quebec)
 - Peter John Grant Gignac (Quebec)
