@@ -175,12 +175,6 @@ Non-member entities can:
 * Request endorsement for a DID:INDY:CANdy from a Member
 * Integrate with the CANdy Ledger
 
-The current list of CANdy member entities are:
-* Government of British Columbia
-* Government of Ontario
-* Government of Quebec
-
-
 ### Governed Role Policies: CANdy Board of Trustees
 
 The CANdy Board of Trustees is the Governing Authority for CANdy - this board is administrated by the Trustees from each Member. Each Member MUST delegate three Trustees that are responsible for participating in the governance of the Board of Trustees
@@ -198,16 +192,15 @@ The CANdy Board of Trustees DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder X
 * Establish a definition of which specific entities' transactions an Endorser may endorse
 
 **If a Member elects to become a non-Member, then:**
-* their delegated Trustees will be demoted to non-privileged DIDs.
-* their delegated Endorsers will be demoted to non-privileged DIDs. 
-* any nodes they operate MUST be decommissioned or transferred to another Member in accordance with the Node Operator technical policies.
+* MUST demote their delegated Trustees to non-privileged DIDs.
+* MUST demote their delegated Endorsers to non-privileged DIDs. 
+* MUST be decommission or transfer any nodes they are responsible for to another Member in accordance with the Node Operator technical policies.
 
 **Initialization Policies:**
 
 For the CANdy Board of Trustees to be initialized, the following requirements must be met: 
 * A trustee from one of the authoring entities of this frameworks approves the original version of this governance framework 
-* Following the inception of the Board of Trustees, the original member must adhere to, govern and uphold the published version of the framework. 
-
+* Following the inception of the Board of Trustees, the original member MUST adhere to, govern and uphold the published version of the framework. 
 
 **On-boarding Policies:**
 
@@ -228,7 +221,7 @@ When a Member is offboarded from the CANdy Board of Trustees, the Member MUST ad
 A Trustee is an Indy role that can be assigned to a delegate's DID:INDY:CANdy. A Trustee participates as a voting member in the CANdy Board of Trustees and is responsible for the administration and operation of their entity's participation in CANdy. Each Member can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements. A Trustee is required to have a DID:INDY:CANdy.
 
 A Member is required to have three Trustees. 
-Trustees are not required to act in the role of a Steward
+Trustees are not required to act as Steward
 
 Trustees act as administrators for their entity's operation of the CANdy network and can onboard and manage individuals with the role of Steward or Endorser from their entity.
 
