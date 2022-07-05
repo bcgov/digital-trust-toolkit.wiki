@@ -38,8 +38,8 @@ The purpose of the CANdy Provisional Governance Framework is to set in place the
 
 ## Objectives
 
-The objectives of the CANdy Provisional Governance Members are as follows:
-* Define a model for the July 26th initialization, that Members from Quebec, Ontario, and British Columbia can support towards the 2022 production launch of CANdy.
+The objectives of the CANdy Provisional Governance Framework are as follows:
+* Define a model for the July 26th initialization, that Members can support towards the 2022 production launch of CANdy.
 * Enable the creation of the CANdy Board of Trustees and its administration over CANdy and its governed roles.
 * Demonstrate the applicability of this governance framework to real-world use-cases following initialization of CANdy.
 * Provide a network governance model that enables CANdy to reliably provide trusted, identifying information about Canadian credential issuers and the credentials they issue.
