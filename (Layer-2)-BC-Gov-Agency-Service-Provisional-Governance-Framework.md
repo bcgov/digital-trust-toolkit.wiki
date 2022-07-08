@@ -283,7 +283,7 @@ This section covers the policies governing languages and translations for the GF
 
 ### Official languages
 
-The standard language for this governing framework is American English. 
+The standard language for this governance framework is American English. 
 
 ### Production of Translations
 
