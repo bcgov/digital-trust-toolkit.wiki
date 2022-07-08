@@ -33,7 +33,7 @@ This governance framework document has been developed in accordance with the [Tr
 
 ## Purpose
 
-The Purpose of the Provisional Governing Framework is to establish technology, interoperability, security, privacy, usability, accessibility, and data protection standards that establish trust in the governance, operation and use of the BC Enterprise Digital Trust Agency (referred to as "Agency" in this document).
+The Purpose of the Provisional Governance Framework, referred to as 'GF' in this document, is to establish technology, interoperability, security, privacy, usability, accessibility, and data protection standards that establish trust in the governance, operation and use of the BC Enterprise Digital Trust Agency (referred to as "Agency" in this document).
 
 
 ## Objectives
@@ -75,7 +75,7 @@ Supported DID Method | The supported DID Methods are as follows: <br/>• DID:BC
 Credential Formats | The supported Credential Formats are as follows: <br/>• Hyperledger Indy AnonCreds V1.0 <br/>• W3C JSON-LD *(Roadmap)*
 Envelope Protocols | The Envelope Protocols that Agency supports are as follows: <br/>• DIDComm V1
 Transport Protocols | The Transport Protocols that Agency supports are as follows: <br/>• HTTPS
-Interoperability Profiles | The Interoperability Profiles that Agency supports are as follows: <br/>• DIDComm V1 <br/>• Aries Interop Profile 1.0 <br/>• Aries Interop Profile 2.0
+Interoperability Profiles | The Interoperability Profiles that Agency supports are as follows: <br/>• DIDComm V1 <br/>• Aries Interop Profile 1.0 (The Agency Operator is transitioning from AIP 1 to AIP 2 at this time) <br/>• Aries Interop Profile 2.0
 
 ### Out of Scope
 
@@ -104,9 +104,9 @@ The following entities, boards, or individuals act in the role of provisional Go
 
 | Member Type | Acting Member | Contact Information |
 | ----- | ------------- | ------------- |
-| Provisional Governing Authority| Jillian Carruthers | |
+| Provisional Governing Authority| Jillian Carruthers | jillian.carruthers@gov.bc.ca |
 | Provisional Agency Operations Team | Traction Team | |
-| Innkeeper | Lucas O'Neil | |
+| Innkeeper | Lucas O'Neil | lucas.oneil@gov.bc.ca |
 
 ### Member Management Policies: Governing Authority
 
@@ -117,7 +117,7 @@ The Governing Authority is the entity (board or individual) responsible for defi
 **General Requirements**
 
 The Governing Authority is responsible for:
-* Approving revisions to the Governance Framework
+* Reviewing and approving new versions of the Governance Framework
 * Confirming the identity and authority of entities prior to being on-boarded to the Agency
 * Approving new organizations that can be on-boarded into the Agency
 * Approving the delegation of the Innkeeper role to individuals
@@ -144,9 +144,9 @@ A Tenant User is a BC Government entity that uses the service to issue, hold, an
 
 **General Requirements**
 
-Tenants are any British Columbia entity that has been approved by the Governing Authority and on-boarded to the Agency. Tenants can issue, hold and verify, verifiable credentials through the service.
+Tenants are any British Columbia entity that has been approved by the Governing Authority and on-boarded to the Agency. Tenants can issue, hold, and verify verifiable credentials through the service.
 
-At this time, the Agency is made available free of charge to Tenants, as the solution matures, the commercial models MAY be reevaluated.
+At this time, the Agency is made available free of charge to Tenants. As the solution matures, the commercial models MAY be reevaluated.
 
 **Responsibilities**
 
@@ -155,7 +155,7 @@ At this time, the Agency is made available free of charge to Tenants, as the sol
 * Tenants that act as Issuers are responsible for the status management of any credentials they issue.
 * Tenants SHOULD work to resolve any disputes about the accuracy of credentials within an appropriate time frame.
 * If a Tenant plans to transmit or store personal information (PI), sensitive personal information (SPI), or business sensitive information (BSI), they SHOULD report this to the Innkeeper and Operations team who will determine the feasibility of transmitting or storing such data sets and any additional requirements. 
-* Prior to developing an integration with the Agency service, the Tenant MUST complete a Security Threat Risk Assessment with the necessary approvers 
+* Prior to releasing an integration with the Agency service, the Tenant MUST complete a Security Threat Risk Assessment and a Privacy Impact Assessment.
 
 **On-boarding Policies**
 
@@ -168,6 +168,10 @@ At this time, the Agency is made available free of charge to Tenants, as the sol
 * Tenants are REQUIRED to report any change in authority that affects the type of credentials they can issue or verify. The Innkeeper is responsible for maintaining any changes to a Tenant's account. 
 
 **Off-boarding Policies**
+
+Tenants have the unilateral right to opt out of the use of the Agency service. An authorized representative from the Tenant MUST communicate their decision to opt out of the Agency Service to the Governing Authority.
+
+The Governing Authority holds the right to off-board a Tenant from the Agency service if it has been determined that the Tenant is not adhering to the policies in the Governance Framework or any applicable terms of use.
 
 * If a Tenant makes the decision to no longer use the Agency, they will be offboarded by the Innkeeper.
 * In the scenario that the Tenant wishes to export their data from the Agency, they will coordinate this activity with the Innkeeper.
@@ -183,11 +187,11 @@ The Agency Operator is responsible for the building, hosting, operating, and sup
 The Agency Operator may delegate its responsibilities to additional responsible team members, referred to as Operations Team Members. 
 
 The responsibilities of the Agency Operator are as follows:
-* Architecture, development, security, privacy, compliance, and performance of the Agency
-* Maintain and operate production instance of the Agency in accordance with the Service Operator Policies and British Columbia government data security and compliance requirements.
+* Architecture, development, security, privacy, compliance, and performance of the Agency service.
+* Maintain and operate production instance of the Agency in accordance with the Agency Operator Policies and British Columbia government data security and compliance requirements.
 * Maintain and analyze the security of the production instance of the Agency.
-* Management and resolution of L1. L1.5, L2, and L3 support incidents in accordance with SLAs.
-* Maintaining role-based access policies and permissions for Operations Team Members and Innkeepers following the direction of the Governing Authority. 
+* Management and resolution of L1, L1.5, L2, and L3 support incidents in accordance with SLAs.
+* Maintaining role-based access control (RBAC) policies and permissions for Operations Team Members and Innkeepers following the direction of the Governing Authority. 
 * Adhere to the [Agency Operator Policies](#agency-operator-policies)
 
 **On-boarding Requirements**
@@ -213,14 +217,14 @@ The Innkeeper Role within Agency that supports tenant integrations and service o
 
 **General Requirements**
 
-An Innkeeper is a user-based role within the Agency Operations Team that can onboard and permit new entities to the Agency service. Innkeepers are members of the [Operations Team](#operations-team) and manage the on-boarding, administration, off-boarding processes for all Tenants.
+An Innkeeper is a user-based role within the Operations Team that can onboard approved entities to the Agency service. Innkeepers are members of the [Operations Team](#operations-team) and manage the on-boarding, administration, off-boarding processes for all Tenants.
 
 The responsibilities of an Innkeeper are as follows:
-* MUST executethe on-boarding and configuration activities for new entities and users to the Agency.
-* MUST administration of entities on the Agency in accordance with direction from the Governing Authority and Tenant requirements.
+* MUST execute the on-boarding and configuration activities for new entities and users to the Agency.
+* MUST administrate Tenants on the Agency in accordance with direction from the Governing Authority and Tenant requirements.
 * MUST execute off-boarding activities of entities from the Agency and the export of any requested data.
 * MUST provide authentication keys to Tenants
-* Must confirm the types of data Tenants plan to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
+* MUST confirm the types of data Tenants plan to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
 * MUST maintain a list of entities with the authority to issue credentials in the Agency
 * SHOULD issue verifiable credentials to Tenants that assert their identity and authority to issue specific credential types.
 
@@ -230,7 +234,7 @@ The role of Innkeeper can be delegated to an individual by the Agency Operator p
 
 **Maintenance Requirements**
 
-Innkeepers MUST remain actively staffed with the Agency Operator and in compliance with any on-boarding requirements set by their employer.
+Innkeepers MUST remain actively staffed with the Agency Operator and in compliance with any on-boarding requirements set by their employer and this framework.
 
 Innkeepers MUST adhere to the policies set by the [Agency Operator](#member-management-policies-agency-operator). 
 
@@ -240,7 +244,7 @@ The Governing Authority maintains the right to demote Innkeepers at any time and
 
 ### Voting Methodology
 
-The following decisions MUST be decided on by votes from the Governing Authority. The Governing Authority will leverage its existing consensus mechanisms to decide on issues.
+The following decisions MUST be decided on by the Governing Authority. The Governing Authority will leverage its existing consensus mechanisms to decide on issues.
 
 | Topic | Threshold |
 | -------- | -------- |
@@ -256,29 +260,22 @@ The following policies are to be adhered to by the Agency Operator.
 
 * Tenant integrations with the Agency MUST undergo a Security Threat Risk Assessment prior to any development.
 * All Agency APIs MUST require authorization.
-* The Agency SHOULD maintain data residency within Canada *subject to and MUST operate in accordance with all applicable policies, laws, and regulations*.
-* The Agency SHOULD be on robust, enterprise-grade server hardware and SHOULD maintain high availability.
-* All information in transit and at rest SHOULD be encrypted. 
-
-The policies for permissioning an individual as an Innkeeper are:
-* MUST have approval from Governing Authority prior to role promotion
-
-The policies for on-boarding Tenants to the Agency are:
-* MUST have approval from Governing Authority prior to onboarding
+* The Agency Operator MUST have approval from the Governing Authority prior to promoting an Operations Team Member to the role of Innkeeper.
+* The Innkeeper MUST have approval from Governing Authority prior to onboarding Tenants to the Agency service.
 * The Innkeeper MUST confirm with Tenants if the Agency SHOULD store transaction data and what the data security and residency requirements are for that data set.
-
-The policies for off-boarding Tenants from the Agency are:
-* MUST validate if the Tenant requires an export of their data
-* MUST remove access to all users associated with the Tenant
-
-The policies for decommissioning Tenants are:
-* MUST hard-delete all data associated with the Tenant after the data has been exported.
+* When a Tenant is off-boarded, the Innkeeper MUST validate if the Tenant requires an export of their data
+* When a Tenant is off-boarded, the Innkeeper MUST remove access to all users associated with the Tenant
+* All data MUST be hard-deleted from an off-boarded Tenant's account after all data associated with the Tenant has been exported.
+* The Agency SHOULD maintain data residency within Canada subject to and MUST operate in accordance with all applicable policies, laws, and regulations.
+* The Agency SHOULD use robust, enterprise-grade server hardware and SHOULD maintain high availability.
+* All information in transit and at rest SHOULD be encrypted. 
 
 ## Supporting Governance Frameworks
 
 The Agency adheres to the following Governance Frameworks to ensure technical interoperability between systems:
 * Layer 1 - [Sovrin](https://sovrin.org/library/sovrin-governance-framework/)
 * Layer 1 - [CANdy](https://github.com/bcgov/bc-vcpedia/wiki/(Layer-1)-CANdy-Utility-Provisional-Governance-Framework)
+* Layer 2 - British Columbia Endorser Framework (*to be developed*)
 
 ## Localization
 
