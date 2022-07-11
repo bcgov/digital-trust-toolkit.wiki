@@ -171,6 +171,7 @@ Members are responsible for adhering to the following policies:
 * A Member MUST name one delegate from their entity to act as a Board Member. 
 * A Member MUST name at least two delegates from their entity to act as Trustees.
 * A Member is responsible for any costs incurred by their Board Members, Trustees, Endorsers, or Stewards and for any other costs for participating in the governance, operation, and use of the CANdy network.
+* Members SHOULD maintain a separation of duties for the individuals or entities that act as Board Members, Trustees, Endorsers, and Stewards on their behalf. 
 
 Member entities can:
 * Nominate an individual from their entity to act as a Board Member.
@@ -359,7 +360,11 @@ When off-boarding a Node from the network, the Board MUST confirm that the Stewa
 
 **General Requirements**
 
-An Endorser is a role that can be assigned to a named delegate's unique DID:INDY:CANdy. An Endorser is responsible for endorsing transactions authored by Registered Entities. Endorsement is the centralized decision-making process for what a Member allows to be written to the ledger.  Only once a transaction has been endorsed by an Endorser, the transaction author (i.e. Registered Entity) can write the transaction to the ledger. Endorsers MUST have a DID:INDY:CANdy.
+An Endorser is a role that can be assigned to a DID:INDY:CANdy and Endorsers are responsible for endorsing transactions authored by Registered Entities. Endorsers MUST have a DID:INDY:CANdy.
+
+Endorsement is the centralized decision-making process for what a Member allows to be written to the ledger by Registered Entities within their jurisdiction.  Only once a transaction has been endorsed by an Endorser can the transaction author (i.e. Registered Entity) write the transaction to the ledger. 
+
+Members could have a shared Endorser DID:INDY:CANdy that many individuals utilize or the Member could provided several unique DID:INDY:CANdys to their delegated Endorsers. 
 
 A Member is required to have at least one Endorser and Members have the right set their own additional policies and requirements that MUST be met for their Endorser to endorse a transaction. Transactions MUST be endorsed by at least one Endorser before the transaction can written to the ledger.
 
@@ -596,6 +601,8 @@ Each member (e.g., Province) MUST own and operate their own Endorser service. Me
 An Endorser has the responsibility of technically enforcing the definition of whose transactions it may endorse as per the Endorser's list of responsibilities.
 
 Endorsers MUST include the name or alias of a DID owner in the DID document. Endorsers SHOULD NOT record individual names or personally identifiable information in a registered entity's DID document. 
+
+A Member MUST maintain an audit trail of transactions endorsed by their delegated individuals acting as Endorsers and MUST provide audit reports to the Board, upon their request, for all transactions endorsed by their individual Endorsers.
 
 Due to the provisional nature of this document, Endorser technical policies will be created by the Technical Team implementing this framework, and further expanded by the member to which it belongs as required.
 
