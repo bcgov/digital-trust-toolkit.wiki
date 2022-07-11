@@ -71,7 +71,7 @@ At this time, no other relevant stakeholders of this trust community have been i
 Item | Details
 ----- | ----------
 Technical Protocol | The open-source technical protocols and standards that Agency is built are as follows: <br/>• Aries Cloud Agent Python (ACAPY) 0.7X <br/>• W3C DIDCore V1.0
-Supported DID Method | The supported DID Methods are as follows: <br/>• DID:BCovrin <br/>• DID:Sovrin *(current)* <br/>• DID:INDY:CANDY: *(Roadmap)* <br/>• DID:INDY: *(Roadmap)*
+Supported DID Method | The Supported DID Methods are as follows: <br/>• DID:BCovrin <br/>• DID:Sovrin *(current)* <br/>• DID:INDY:CANDY: *(Roadmap)* <br/>• DID:INDY: *(Roadmap)*
 Credential Formats | The supported Credential Formats are as follows: <br/>• Hyperledger Indy AnonCreds V1.0 <br/>• W3C JSON-LD *(Roadmap)*
 Envelope Protocols | The Envelope Protocols that Agency supports are as follows: <br/>• DIDComm V1
 Transport Protocols | The Transport Protocols that Agency supports are as follows: <br/>• HTTPS
@@ -100,7 +100,7 @@ The following chart is an overview of the member hierarchy for the Agency
 
 ### Acting Members
 
-The following entities, boards, or individuals act in the role of provisional Governing Authority or Agency Operations Team; and Innkeeper. 
+The following entities, boards, or individuals act in the role of provisional Governing Authority or Agency Operations Team, and Innkeeper. 
 
 | Member Type | Acting Member | Contact Information |
 | ----- | ------------- | ------------- |
@@ -117,12 +117,12 @@ The Governing Authority is the entity (board or individual) responsible for defi
 **General Requirements**
 
 The Governing Authority is responsible for:
-* Reviewing and approving new versions of the Governance Framework
-* Confirming the identity and authority of entities prior to being on-boarded to the Agency
-* Approving new organizations that can be on-boarded into the Agency
-* Approving the delegation of the Innkeeper role to individuals
-* Provide approval for the removal of a Tenant User from the Agency as needed and/or determined
-* Delegating a successor to act as Governing Authority in the event the Governing Authority changes
+* Reviewing and approving new versions of the Governance Framework.
+* Confirming the identity and authority of entities prior to being on-boarded to the Agency.
+* Approving new organizations that can be on-boarded into the Agency.
+* Approving the delegation of the Innkeeper role to individuals.
+* Provide approval for the removal of a Tenant User from the Agency as needed and/or determined.
+* Delegating a successor to act as Governing Authority in the event there is a change in the Governing Authority.
 
 **On-boarding Requirements**
 
@@ -144,7 +144,7 @@ A Tenant User is a BC Government entity that uses the service to issue, hold, an
 
 **General Requirements**
 
-Tenants are any British Columbia entity that has been approved by the Governing Authority and on-boarded to the Agency. Tenants can issue, hold, and verify verifiable credentials through the service.
+Tenants are any British Columbia entity that has been approved by the Governing Authority and on-boarded to the Agency. Tenants can issue, hold, and verify, verifiable credentials through the service.
 
 At this time, the Agency is made available free of charge to Tenants. As the solution matures, the commercial models MAY be reevaluated.
 
@@ -161,7 +161,7 @@ At this time, the Agency is made available free of charge to Tenants. As the sol
 
 * BC Entities interested in having Tenants SHOULD discuss the opportunity and requirements with the [Governing Authority](#acting-members).
 * Tenants are created by the Innkeeper with direction from the Governing Authority.
-* The Innkeeper will issue the Tenant a Verifiable Credential that asserts their identity and any credential issuance authorities they have.
+* The Innkeeper will issue the Tenant a verifiable credential that asserts their identity and any credential issuance authorities they have.
 
 **Maintenance Policies**
 
@@ -188,11 +188,11 @@ The Agency Operator may delegate its responsibilities to additional responsible 
 
 The responsibilities of the Agency Operator are as follows:
 * Architecture, development, security, privacy, compliance, and performance of the Agency service.
-* Maintain and operate production instance of the Agency in accordance with the Agency Operator Policies and British Columbia government data security and compliance requirements.
+* Maintain and operate production instance of the Agency in accordance with the Agency Operator Policies and the British Columbia government's data security and compliance requirements.
 * Maintain and analyze the security of the production instance of the Agency.
 * Management and resolution of L1, L1.5, L2, and L3 support incidents in accordance with SLAs.
 * Maintaining role-based access control (RBAC) policies and permissions for Operations Team Members and Innkeepers following the direction of the Governing Authority. 
-* Adhere to the [Agency Operator Policies](#agency-operator-policies)
+* Adhere to the [Agency Operator Policies](#agency-operator-policies).
 
 **On-boarding Requirements**
 
@@ -223,14 +223,14 @@ The responsibilities of an Innkeeper are as follows:
 * MUST execute the on-boarding and configuration activities for new entities and users to the Agency.
 * MUST administrate Tenants on the Agency in accordance with direction from the Governing Authority and Tenant requirements.
 * MUST execute off-boarding activities of entities from the Agency and the export of any requested data.
-* MUST provide authentication keys to Tenants
+* MUST provide authentication keys to Tenants.
 * MUST confirm the types of data Tenants plan to transmit or store and if that information is considered personal information (PI), sensitive personal information (SPI), or business-sensitive information (BSI). 
-* MUST maintain a list of entities with the authority to issue credentials in the Agency
+* MUST maintain a list of entities with the authority to issue credentials in the Agency.
 * SHOULD issue verifiable credentials to Tenants that assert their identity and authority to issue specific credential types.
 
 **On-boarding Requirements**
 
-The role of Innkeeper can be delegated to an individual by the Agency Operator per the direction of the the Governing Authority.
+The role of Innkeeper can be delegated to an individual by the Agency Operator per the direction of the Governing Authority.
 
 **Maintenance Requirements**
 
@@ -244,13 +244,13 @@ The Governing Authority maintains the right to demote Innkeepers at any time and
 
 ### Voting Methodology
 
-The following decisions MUST be decided on by the Governing Authority. The Governing Authority will leverage its existing consensus mechanisms to decide on issues.
+The following decisions MUST be made by the Governing Authority. The Governing Authority will leverage its existing consensus mechanisms to decide on issues.
 
 | Topic | Threshold |
 | -------- | -------- |
-| Approve the on-boarding of new Tenants | Leverage existing consensus mechanism |
-| Publish revisions to the Provisional Governance Framework | Leverage existing consensus mechanism |
-| Approve the delegation of the Innkeeper role to an individual | Leverage existing consensus mechanism |
+| Approve the on-boarding of new Tenants. | Leverage existing consensus mechanism. |
+| Publish revisions to the Provisional Governance Framework. | Leverage existing consensus mechanism. |
+| Approve the delegation of the Innkeeper role to an individual. | Leverage existing consensus mechanism. |
 
 ## Technical Policies
 
@@ -263,8 +263,8 @@ The following policies are to be adhered to by the Agency Operator.
 * The Agency Operator MUST have approval from the Governing Authority prior to promoting an Operations Team Member to the role of Innkeeper.
 * The Innkeeper MUST have approval from Governing Authority prior to onboarding Tenants to the Agency service.
 * The Innkeeper MUST confirm with Tenants if the Agency SHOULD store transaction data and what the data security and residency requirements are for that data set.
-* When a Tenant is off-boarded, the Innkeeper MUST validate if the Tenant requires an export of their data
-* When a Tenant is off-boarded, the Innkeeper MUST remove access to all users associated with the Tenant
+* When a Tenant is off-boarded, the Innkeeper MUST validate if the Tenant requires an export of their data.
+* When a Tenant is off-boarded, the Innkeeper MUST remove access to all users associated with the Tenant.
 * All data MUST be hard-deleted from an off-boarded Tenant's account after all data associated with the Tenant has been exported.
 * The Agency SHOULD maintain data residency within Canada subject to and MUST operate in accordance with all applicable policies, laws, and regulations.
 * The Agency SHOULD use robust, enterprise-grade server hardware and SHOULD maintain high availability.
@@ -279,7 +279,7 @@ The Agency adheres to the following Governance Frameworks to ensure technical in
 
 ## Localization
 
-This section covers the policies governing languages and translations for the GF, denoted by the [IETF BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) language tag to identify languages
+This section covers the policies governing languages and translations for the GF, denoted by the [IETF BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) language tag to identify languages.
 
 ### Official languages
 
@@ -291,8 +291,8 @@ Not applicable in this provisional Governance Framework.
 
 ## Governing Authority
 
-**Mines Digital Trust team** is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
-> Example: [The British Columbia Government OCIO](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/central-government-agencies/office-of-the-chief-information-officer) is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
+**Mines Digital Trust team** is the Governing Authority and party legally responsible for developing, maintaining, and implementing the Governance Framework.
+> Example: [The British Columbia Government OCIO](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/central-government-agencies/office-of-the-chief-information-officer) is the Governing Authority and party legally responsible for developing, maintaining, and implementing the Governance Framework.
 The contact for petitioners and relying parties of this GF is
 * Name ___________
 * Title ____________
