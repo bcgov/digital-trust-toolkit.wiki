@@ -362,11 +362,11 @@ When off-boarding a Node from the network, the Board MUST confirm that the Stewa
 
 An Endorser is a role that can be assigned to a DID:INDY:CANdy and Endorsers are responsible for endorsing transactions authored by Registered Entities. Endorsers MUST have a DID:INDY:CANdy.
 
-Endorsement is the centralized decision-making process for what a Member allows to be written to the ledger by Registered Entities within their jurisdiction.  Only once a transaction has been endorsed by an Endorser can the transaction author (i.e. Registered Entity) write the transaction to the ledger. 
+Endorsement is the centralized decision-making process by a Member that allows them to determine what can be written to the ledger by Registered Entities within their Jurisdiction.  When a transaction has been endorsed by an Endorser, only then can the transaction author (i.e. Registered Entity) write the transaction to the ledger. 
 
-Members could have a shared Endorser DID:INDY:CANdy that many individuals utilize or the Member could provided several unique DID:INDY:CANdys to their delegated Endorsers. 
+Members MAY have a shared Endorser DID:INDY:CANdy that many individuals utilize or the Member MAY provide several unique DID:INDY:CANdys to their delegated Endorsers. 
 
-A Member is required to have at least one Endorser and Members have the right set their own additional policies and requirements that MUST be met for their Endorser to endorse a transaction. Transactions MUST be endorsed by at least one Endorser before the transaction can written to the ledger.
+A Member MUST have at least one Endorser and Members have the right to set their own additional policies and requirements that MUST be met for their Endorser to endorse a transaction. Transactions MUST be endorsed by at least one Endorser before the transaction can written to the ledger.
 
 An Endorser MUST adhere to the definition of which transactions they may endorse, as defined by their Trustees.
 
