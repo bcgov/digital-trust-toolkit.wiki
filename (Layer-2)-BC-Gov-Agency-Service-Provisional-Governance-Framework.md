@@ -24,6 +24,7 @@ Version | Date | Revisions | Author
 --- | ---- | --------- | ----
 0.1 | May 27, 2022 | Initial page creation and set up | John Kirby, IBM
 0.2 | May 30, 2022 | Draft document | John Kirby & Andrei Saikouski, IBM
+0.3 | July 12, 2022 | Final Draft of Provisional Governance Framework | Andrei Saikouski, David Stirling, and John Kirby, IBM
 
 # Primary Document
 
