@@ -223,17 +223,14 @@ The CANdy Governing Board DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder XXX
 * Delegate authority and responsibility to entities and teams for the administration and operation of the CANdy network
 * Provide oversight to delegated authorities to ensure to its stakeholders that the CANdy network is being operated and used in accordance with the CANdy Provisional Governing Framework.
 * Ensuring the integrity of the CANdy Network and the balanced distribution of nodes. 
-
-**If a Member elects to become a non-Member, then:**
-* MUST demote their delegated Trustees to non-privileged DIDs.
-* MUST demote their delegated Endorsers to non-privileged DIDs. 
-* MUST be decommission or transfer any nodes they are responsible for to another Member in accordance with the Node Operator technical policies.
+* Promote the DID:INDY:CANdy of a delegated individual, belonging to a newly joined Member, to the role of Trustee. 
 
 **Initialization Policies:**
 
 For the Board to be initialized, the following requirements must be met: 
 * A Board Member from one of the authoring entities of this frameworks approves a version of this governance framework 
 * Following the inception of the Board, the founding member(s) MUST adhere to, govern and uphold the approved and published version of the Framework. 
+* The Board MUST promote the Member(s) delegated individuals to the role of Trustee. 
 
 **On-boarding Policies:**
 
@@ -245,7 +242,11 @@ Members MUST adhere to this Governance Framework and Member requirements to main
 
 **Off-boarding Policies:**
 
-When a Member is off-boarded from the Board, the Member MUST adhere to all off-boarding policies in this Governance Framework. 
+When a Member is off-boarded from the Board, the Member MUST adhere to all off-boarding policies for Board Members, Trustees, Stewards, and Endorsers in this Governance Framework. 
+
+* A Member MUST demote their delegated Trustees to non-privileged DIDs.
+* A Member MUST demote their delegated Endorsers to non-privileged DIDs. 
+* A Member MUST be decommission or transfer any nodes they are responsible for to another Member in accordance with the Node Operator technical policies.
 
 ### Governed Role Policies: Board Member
 
@@ -290,7 +291,7 @@ Prior to a Board Member's off-boarding, Members SHOULD identify a new individual
 A Trustee is an Indy role that can be assigned to a delegate's DID:INDY:CANdy. Trustees act as administrators for their entity's operation and use of the CANdy network and can onboard Registered Entities within their jurisdiction and can onboard and manage individuals with the role of Steward or Endorser from their entity. Each Member can nominate and delegate any individual to the role of Trustee so long as they meet the Trustee on-boarding requirements. 
 
 A Member MUST have at least two Trustees. 
-Trustees MUST have a unique DID:INDY:CANdy
+
 Trustees MUST follow the direction of Board Members in the administration and operation of the CANdy Network. 
 
 **The responsibilities of Trustees are to:**
@@ -302,16 +303,18 @@ Trustees MUST follow the direction of Board Members in the administration and op
 * Inform the Board about the on-boarding of new Stewards, Endorsers, Registered Entities, and changes to Trustees. 
 * Establish a definition of an entity's specific transactions that an Endorser may endorse.
 
+When Membership is expanded to a new Member, the Member MUST delegate at least two Trustees and the CANdy Governing Board MUST promote the Trustee's DID:INDY:CANdy with it's signature assuming the delegates meet the Trustee onboarding requirements. This policy also applies to the initialization of the CANdy Network and its founding members.  
+
 **On-boarding Policies:**
 
 The CANdy Provisional Governing Framework sets minimum requirements for Trustees that all Members MUST adhere to. Each Member has the right to set their own additional policies and procedures for delegating the role of Trustee to an individual.
 
 Requirements to be on-boarded as a Trustee are:
 * The individual MUST be actively employed by or contracted with their sponsoring Member.
-* Trustees MUST have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
+* Each Trustee MUST have a unique DID:INDY:CANdy to which the role of Trustee will be assigned.
 
 The process to elevate / promote the role of a DID:INDY:CANdy from Registered Entity to Trustee is:
-* At least two Trustees MUST sign a transaction that adds Trustee permission to the DID owned by the on-boarding Trustee (non-privileged to privileged).
+* At least two Trustees MUST sign a transaction that adds the Trustee permission to the DID owned by the on-boarding Trustee (non-privileged to privileged).
 
 **Maintenance Policies:**
 
@@ -381,6 +384,9 @@ Endorsers can endorse the following transaction types on the CANdy ledger:
 
 A Member can set additional policies and requirements to promote an individual as an Endorser within their own entity. The individuals that act as an Endorser for a Member MUST be actively employed or contracted with their sponsoring Member. 
 
+The process to elevate / promote the role of a DID:INDY:CANdy from Registered Entity to Endorser is:
+* At least two Trustees MUST sign a transaction that adds the Endorser permission to the DID owned by the on-boarding Endorser (non-privileged to privileged).
+
 * Endorsers MUST have their name included as an alias in their DID document. 
 
 **Maintenance Policies:**
@@ -422,7 +428,7 @@ Each Member can set additional policies, procedures, and requirements for provis
 
 * DID:INDY:CANdy DIDs can only be provided to Canadian government entities, Indigenous governing bodies, and any other legislated ("broader public sector") entity in Canada.
 * DID:INDY:CANdy DIDs can only be provided to individuals that have been delegated the role of Trustee, Steward, or Endorser by their Member.  
-* Trustees coordinate the provisioning a DID:INDY:CANdy to an entity. At least two Trustees belonging to a Member approve the distribution of a DID:INDY:CANdy to an entity before the DID can be provisioned.
+* Trustees coordinate the provisioning of a DID:INDY:CANdy to an entity. At least two Trustees belonging to a Member MUST approve the distribution of a DID:INDY:CANdy to an entity before the DID can be provisioned.
 
 **Maintenance Requirements**
 
@@ -444,9 +450,8 @@ The following decisions MUST be decided through voting by the Board Members that
 
 | **Topic** | **Threshold** |
 | -------- | -------- |
-| Expand Membership to an additional Entity | 66% of Board Member votes in favor |
+| Expand Membership | 66% of Board Member votes in favor |
 | Publish new versions of the Provisional Governance Framework | 66% of Board Member votes in favor |
-| Change the Governing Entity from one Entity to an another | 66% of Board Member votes in favor|
 | On-board or off-board an additional Steward (node operator) | 66% of Board Member votes in favor|
 | On-board or off-board an node / peer from the CANdy network | 66% of Board Member votes in favor|
 
@@ -454,9 +459,9 @@ The following decisions MUST be agreed upon by Trustees within a Member entity. 
 
 | **Topic** | **Threshold** |
 | -------- | -------- |
-| Provisioning a DID:INDY:CANdy to an Entity | 2 Trustee approvals within a Member.|
-| Delegating a replacement Trustee for their Member entity | Delegated by the Member's Board Member.|
-| Delegating a replacement Endorser for their Member entity | 2 Trustee approvals within a member.|
+| Provisioning a DID:INDY:CANdy to a to-be Registered Entity | 2 Trustee approvals within a Member.|
+| Delegate role of Trustee | Delegated by the Member's Board Member.|
+| Delegate role of Endorser | 2 Trustee approvals within a member.|
 
 ## Technical Policies
 
@@ -600,7 +605,7 @@ Each member (e.g., Province) MUST own and operate their own Endorser service. Me
 
 An Endorser has the responsibility of technically enforcing the definition of whose transactions it may endorse as per the Endorser's list of responsibilities.
 
-Endorsers MUST include the name or alias of a DID owner in the DID document. Endorsers SHOULD NOT record individual names or personally identifiable information in a registered entity's DID document. 
+Endorsers MUST include the alias of a DID owner in the DID document. Endorsers MUST NOT record personally identifiable or sensitive information in a Registered Entity's DID document. 
 
 A Member MUST maintain an audit trail of transactions endorsed by their delegated individuals acting as Endorsers and MUST provide audit reports to the Board, upon their request, for all transactions endorsed by their individual Endorsers.
 
