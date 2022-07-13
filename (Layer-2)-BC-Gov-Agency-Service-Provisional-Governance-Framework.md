@@ -60,7 +60,7 @@ The GF covers the following components:
 The governed roles in the Agency ecosystem are as follows:
 * [Governing Authority](#member-management-policies-governing-authority)
 * [Tenant User](#member-management-policies-tenant-user) ("Tenants")
-* [Operations Team](#member-management-policies-operations-team)
+* [Agency Operation](#member-management-policies-Agency-Operator) ("Operations Team")
 * [Innkeeper](#member-management-policies-innkeeper)
 
 ### Other Relevant Stakeholders
