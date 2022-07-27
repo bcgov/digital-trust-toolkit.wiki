@@ -15,7 +15,7 @@
 - Wade Barnes (British Columbia)
 - Donato Coladipietro (Ontario)
 - Aisosa Ebomoyi (Ontario)
-- Marco-Olivier Deschenes-Rompré (Quebec)
+- Marco-Olivier Deschênes-Rompré (Quebec)
 - Peter John Grant Gignac (Quebec)
 - Stéphanie Laplante (Quebec)
 - Philippe Bourque (Quebec)
@@ -28,6 +28,7 @@ Version | Date | Revisions | Author
 0.1 | May 24, 2022 | Initial page creation and set up | Andrei Saikouski, IBM
 0.2 | May 30, 2022 | Draft Update | Andrei Saikouski and John Kirby, IBM
 0.3 | July 12, 2022 | Final Draft of Provisional Governance Framework | Andrei Saikouski, David Stirling, and John Kirby, IBM
+0.4 | July 26, 2022 | Minor edits | Charles Macpherson, British Columbia
 
 # Primary Document
 ## Introduction
@@ -35,7 +36,7 @@ This governance framework document has been developed in accordance with the [Tr
 This framework has been developed by select representatives from the Provinces of British Columbia, Ontario, and Quebec in collaboration with IBM Consulting and others as an example Layer 1 governance framework for the CANdy Verifiable Credential Utility.
 
 ## Purpose
-The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's public sector Digital Trust and Identity Network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions and with the digital economy in Canada. In this context, the term "Canada's public sector" includes all levels of government and Indigenous governing bodies in Canada.
+The purpose of the CANdy Provisional Governance Framework is to set in place the principles, scope, roles, and policies that enable the governance, operation, and use of Canada's public sector Digital Trust and Identity Network, CANdy, which will support Verifiable Credentials that can create trust in online digital interactions and with the digital economy in Canada.
 
 ## Objectives
 
@@ -215,23 +216,19 @@ The CANdy Governing Board, referred to as the 'Board' in this framework, is the 
 
 Collectively, the Board Members administrate the governance and operation the CANdy Provisional Governance Framework and Network.
 
-The CANdy Governing Board is required to have a unique DID:INDY:CANdy.
-
-The CANdy Governing Board DID:INDY:CANdy is: DID:INDY:CANDY: XXX placeholder XXX
-
 **The responsibilities of the Board are as follows:**
 * Publish and maintain the CANdy Governance Framework in accordance with its Purpose, Objectives, Guiding Principles, and Scope.
 * Delegate authority and responsibility to entities and teams for the administration and operation of the CANdy network
 * Provide oversight to delegated authorities to ensure to its stakeholders that the CANdy network is being operated and used in accordance with the CANdy Provisional Governing Framework.
 * Ensuring the integrity of the CANdy Network and the balanced distribution of nodes. 
-* Promote the DID:INDY:CANdy of a delegated individual, belonging to a newly joined Member, to the role of Trustee. 
+* Direct Trustees to promote the DID:INDY:CANdy of a delegated individual, belonging to a newly joined Member, to the role of Trustee. 
 
 **Initialization Policies:**
 
 For the Board to be initialized, the following requirements must be met: 
-* A Board Member from one of the authoring entities of this frameworks approves a version of this governance framework 
+* A nominated Board Member from one of the authoring entities of this frameworks approves a version of this governance framework 
 * Following the inception of the Board, the founding member(s) MUST adhere to, govern and uphold the approved and published version of the Framework. 
-* The Board MUST promote the Member(s) delegated individuals to the role of Trustee. 
+* The Board MUST direct Trustees to promote the Member(s) delegated individuals to the role of Trustee. 
 
 **On-boarding Policies:**
 
@@ -245,9 +242,9 @@ Members MUST adhere to this Governance Framework and Member requirements to main
 
 When a Member is off-boarded from the Board, the Member MUST adhere to all off-boarding policies for Board Members, Trustees, Stewards, and Endorsers in this Governance Framework. 
 
-* A Member MUST demote their delegated Trustees to non-privileged DIDs.
-* A Member MUST demote their delegated Endorsers to non-privileged DIDs. 
-* A Member MUST be decommission or transfer any nodes they are responsible for to another Member in accordance with the Node Operator technical policies.
+* A Member MUST direct trustees to demote their delegated Trustees to non-privileged DIDs.
+* A Member MUST direct trustees to demote their delegated Endorsers to non-privileged DIDs. 
+* A Member MUST decommission or transfer any nodes they are responsible for to another Member in accordance with the Node Operator technical policies.
 
 ### Governed Role Policies: Board Member
 
@@ -304,7 +301,7 @@ Trustees MUST follow the direction of Board Members in the administration and op
 * Inform the Board about the on-boarding of new Stewards, Endorsers, Registered Entities, and changes to Trustees. 
 * Establish a definition of an entity's specific transactions that an Endorser may endorse.
 
-When Membership is expanded to a new Member, the Member MUST delegate at least two Trustees and the CANdy Governing Board MUST promote the Trustee's DID:INDY:CANdy with it's signature assuming the delegates meet the Trustee onboarding requirements. This policy also applies to the initialization of the CANdy Network and its founding members.  
+When Membership is expanded to a new Member, the Member MUST delegate at least two Trustees and the CANdy Governing Board MUST direct Trustees to promote the new Trustee's DID:INDY:CANdy with its signature assuming the delegates meet the Trustee onboarding requirements. This policy also applies to the initialization of the CANdy Network and its founding members.  
 
 **On-boarding Policies:**
 
@@ -405,7 +402,7 @@ The process to demote the role of a DID:INDY:CANdy from an Endorser to a non-rol
 
 **General**
 
-A Registered Entity is any Canadian Entity that has been provisioned a public DID:INDY:CANdy. The CANdy network has been primarily designed for use by enterprises, governments, non-profits, and other public-sector entities. A DID:INDY:CANdy(s) can also be provided to a Member's Trustee(s), Endorser(s), Steward(s), and the Board of Trustees.
+A Registered Entity is any Canadian Entity that has been provisioned a public DID:INDY:CANdy. The CANdy network has been primarily designed for use by enterprises, governments, non-profits, and other public-sector entities. A DID:INDY:CANdy(s) can also be provided to a Member's Trustee(s), Endorser(s), Steward(s), and the Board.
 
 Registered Entities that do not have an elevated role of Trustee or Endorser are referred to as non-privileged DIDs. 
 
@@ -470,11 +467,11 @@ The following decisions MUST be agreed upon by Trustees within a Member entity. 
 
 Due to the provisional nature of this document, CANdy technical policies will follow the Hyperledger Indy best practices except where explicitly specified otherwise, and will also be expanded on by the Technical Team implementing this framework.
 
-// TODO Wade to provide sources
+More information can be found here: https://wiki.hyperledger.org/display/indy
 
 ### General Node Requirements
 
-The CANdy Board of Trustees recognizes that, currently, the performance of Indy Nodes begins to degrade after 25 nodes have been established.
+The CANdy Board recognizes that, currently, the performance of Indy Nodes begins to degrade after 25 nodes have been established.
 
 * The network requires a minimum of 4 nodes to be operational
 * Maximum number of nodes is 25 nodes (as per above)
@@ -497,7 +494,7 @@ manner, keeping information up to date within three (3) business days of changes
 least one other person who has adequate access and training to administer the Node in
 an emergency (e.g., the network being unable to reach consensus or being under
 attack). 
-6. MUST supply contact info for all administrators to the CANdy Board of Trustees, whose
+6. MUST supply contact info for all administrators to the CANdy Board, whose
 accuracy is tested at least quarterly (e.g., by sending an email and/or text that doesn’t
 bounce).
 7. MUST maintain a system backup,snapshot, or image, such that recovering the system
@@ -514,11 +511,11 @@ a. MUST run on a mainstream hypervisor that receives timely patches from its
 vendor or community.
 b. SHOULD apply hypervisor patches on a regular basis.
 3. The Node MUST run in an OS that is dedicated to the validator (i.e., a single-purpose
-physical or virtual machine that MUST run Sovrin Open Source Code); MAY run other
-software approved by the TGB; And MUST NOT run any other software. Software
+physical or virtual machine that MUST run CANdy Open Source Code); MAY run other
+software approved by the Board or a delegated technical group; And MUST NOT run any other software. Software
 required to support the node, such as monitoring, backup and configuration
 management software, are approved as a general category. However, Stewards should
-discuss with the TGB any software packages that transmit between the Steward Node
+discuss with the Board or a delegated technical group any software packages that transmit between the Steward Node
 and the outside.
 4. MUST run a server with compatible versions of the operating systems supported by the
 Hyperledger Indy Node requirements as documented in the release notes.
@@ -564,10 +561,8 @@ standard port setup is required); Optionally enables SSH, Remote Desktop, and si
 constrains ingress for these tools in some way that excludes the public but allows
 access for admins; Locks down egress ports to limit the ability to jump from Node to some other
 location.
-8. MUST run the Steward security check tool as requested, and MUST receive TGB
-approval of the results before the Node is authorized to participate in consensus.
-9. MUST run the Steward security check tool from time to time as requested by the CANdy Board of Trustees
-and provide the test results report to the CANdy Board of Trustees within three (3) business days.
+8. MUST run the Steward security check tool as requested, and MUST receive Board or a delegated technical group's approval of the results before the Node is authorized to participate in consensus.
+9. MUST run the Steward security check tool from time to time as requested by the CANdy Board and provide the test results report to the CANdy Board within three (3) business days.
 
 ### Node Operating Requirements
 
@@ -577,12 +572,11 @@ Steward Node with an SMS-capable device for alerting.
 2. SHOULD aim to achieve at least 99.9% (three nines) uptime for their Node (this amounts
 to about 1.4 minutes of downtime per day or 9 hours per year).
 3. SHOULD coordinate downtime with other Stewards in advance via a mechanism as
-determined from time to time by agreement between the CANdy Board of Trustees and any other
-relevant CANdy Governing Body.
+determined from time to time by agreement between the CANdy Board and any other relevant CANdy Governing Body.
 
 ### Technical and Organizational Measures
 
-The CANdy Network MUST maintain Technical and Organizational Measures that Members which operate CANdy nodes MUST implement in order to promote secure processing and storage of personal data, avoid data breaches, and facilitate compliance with relevant data protection obligations.  
+The CANdy Network MUST maintain Technical and Organizational Measures that Members which operate CANdy nodes MUST implement in order to promote secure processing, avoid data breaches, and facilitate compliance with relevant data protection obligations.  
 
 The following Technical and Organizational Measures MUST be adhered to by Members which operate CANdy nodes:
 
@@ -592,7 +586,7 @@ The following Technical and Organizational Measures MUST be adhered to by Member
 * Onboarding new technical resources. 
 * Monitoring services. 
 * Incident and outage notifications and alerts 
-* Incident Escalation -- including outside the team (Board of Trustees, Members) 
+* Incident Escalation -- including outside the team (Trustees, Board, Members) 
 * Assigned responsibilities in times of crisis. 
 * Communications strategy for incidents and outages
 * Incident meeting protocols 
@@ -618,21 +612,21 @@ This section covers the policies governing languages and translations for the GF
 
 ### Official languages
 
-The standard language for this governing framework is American English. It is the intention of the Board that this Framework will be eventually translated to French.
+The Governance Framework has been developed and executed in English and French and both versions have equal legal standing. All amendments to this framework will be made in both English and French.
 
 ### Production of Translations
 
-The Board MUST develop policies for producing and approving translations of this Framework.
+The Board MUST develop policies for producing and approving translations of this Framework. Drafts and approved versions SHOULD be produced in English and French.
 
 ## Governing & Administrating Authority
 
 The CANdy Provisional Governing Authority consists of a Board of Trustees, from participating Canadian Jurisdictions, that is responsible for the development and maintenance of the CANdy Provisional Governing Framework. Currently, the Governing Authority also acts as the Administering Authority for the CANdy Provisional Governing Framework. (has a DID and DID is embedded with GF)
 
 The contact for petitioners and relying parties of this GF is
-* Name ___________
-* Title ____________
-* Organization ___________
-* Email ___________
+* Name _TBD__________
+* Title _TBD___________
+* Organization _TBD__________
+* Email _TBD__________
 
 ## Terminology and Notation
 
