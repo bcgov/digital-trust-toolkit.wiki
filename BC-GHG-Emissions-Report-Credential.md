@@ -31,26 +31,38 @@ Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accou
 The GF covers the following components:
 
 ## Key Roles
+
 Issuers: An entity that can accurately report on GHG emissions
+
 Verifiers: An entity that can accurately attest to reported GHG emissions
+
 Legal Entity: A legal person or structure that is organized under the laws of any jurisdiction that meets the eligibility criteria for registering for a VC.
+
 The scope of the Ecosystem Governance Framework is to enable stakeholder to issue, hold and verify Emissions Report Credentials using the ToIP framework to ensure that these activities take place in compliance with Ecosystem Governance Frameworks.
 
 ## Key Processes
 
 The following processes will participate in this GF as Governed Roles
+
 •	Credential Issuance: Will be made by ___________ upon receiving data from that satisfies the requirements under relevant regulations, 
+
 •	Verification: The process by which __________ will verify the originator of GHG credentials
+
 •	GHG Receipt: Process whereby GHG emissions credentials of subject mines will be collected by the repository
 Key Trust Decisions
+
 The trust decisions made under this GF is the qualification and determination of GHG Emissions Credentials and the determination of Credential Issuance to ___________________ 
 
 ## Out of Scope
 
 •	Any other credential other than GHG emissions
+
 •	Mines operating in other provinces
+
 •	Evaluation of other ESG priorities
+
 •	Attributes and provisions not included in GHG Emissions Reports
+
 •	Information and provisions included in other Regulations
 
 ## Objectives
@@ -60,31 +72,35 @@ The objective of this Governance Framework are to define the rules, requirements
 ## Principles
 
 The Principles Underlying this GF follow agreed-upon principles for the _________________
-1.	Sustainability
-2.	Stewardship
-3.	Public good
-4.	Transparency
-5.	Citizen Engagement
-6.	Digital Sovereignty
-7.	Security
-8.	Confidence
-9.	Synchronization
+1. Sustainability
+1. Stewardship
+1. Public good
+1. Transparency
+1. Citizen Engagement
+1. Digital Sovereignty
+1. Security
+1. Confidence
+1. Synchronization
 
 ## General Requirements
 
 The General Requirements section is reserved for policies that apply generally to the Governance Framework as a whole and not just in the context of a particular controlled document.
-•	All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording.
-•	Entities must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
-•	All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
-•	All governed parties shall abide by a Code of Conduct
+
+* All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording.
+
+* Entities must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
+
+* All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
+
+* All governed parties shall abide by a Code of Conduct
 
 ## Revisions
 
 A key design principle of the ToIP stack model is to “design for change”. In most cases, GFs are “living documents” that need to evolve as their trust community evolves. There, the ToIP governance Architecture Specification has strict requirements for document versioning.
-•	Revisions to the GF must be approved by _________________
-•	At least one public review period should be held for all versions of the GF
-•	Comment period during the review process must be held during ___________
-•	Late comments shall not be accepted but may be considered in the following year’s version
+* Revisions to the GF must be approved by _________________
+* At least one public review period should be held for all versions of the GF
+* Comment period during the review process must be held during ___________
+* Late comments shall not be accepted but may be considered in the following year’s version
 
 ## Schedule of Controlled Documents
 
@@ -104,31 +120,34 @@ The following documents are included as appendices:
 
 In the field of Digital Identity, trust and governance, a well-defined glossary is essential. Glossaries ensure that all stakeholders – businesses, legal, technical and operational – share a collective understanding of the terms used within a GF.
 A GF includes a glossary that includes terms in the following three general categories
-1.	TOIP Core Terms that describe the common components of the TOIP model
-2.	TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
-3.	GF Specific Terms are terms needed in the context of this GF. This is included in the __________ Scope 1 GHC Emissions Credential Terms Page.
+1. TOIP Core Terms that describe the common components of the TOIP model
+1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
+1. GF Specific Terms are terms needed in the context of this GF. This is included in the __________ Scope 1 GHC Emissions Credential Terms Page.
 
 ## Risk Assessment
 _________________ and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc.
 Trust Assurance and Certification
 While a detailed risk assessment is warranted for this GF, for the first draft of the GF, _____________ has identified the following audit criteria to be assessed by an auditor
-•	Availability Controls for ____________
-•	Policies and controls for _______________
-•	Review of background checks for_______________ 
+* Availability Controls for ____________
+* Policies and controls for _______________
+* Review of background checks for_______________ 
 
 ## Governance Requirements
 
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. This includes
-1.	GHG Emissions Credentials based on sound data
-2.	BC Policies and Regulations
+
+1. GHG Emissions Credentials based on sound data
+
+1. BC Policies and Regulations
 
 ## Business Requirements
 
 Many business requirements will flow directly from the objectives. Policies in this section will outline business rules common to any business or industry organization. Business rules will apply in the specific context of the GF in order to govern specific actions taken by specific actors performing specific roles and processes within the ____________ and _________ Trust Community.
+
 The Business rules for Scope 1 GHC Emissions Credential Report Issuance are:
-1.	________________________________________
-2.	________________________________________
-3.	________________________________________
+1. ________________________________________
+1. ________________________________________
+1. ________________________________________
 
 ## Technical Requirements
 
