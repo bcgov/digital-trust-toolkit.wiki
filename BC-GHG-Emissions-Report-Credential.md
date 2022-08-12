@@ -18,10 +18,10 @@ This governance document has been developed in accordance with the ToIP’s Gove
 
 _________BC is the governing authority and party legally responsible for developing, maintaining and implementing the Governance Framework.
 The contact for petitioners and relying parties of this GF is
-•	Name ___________
-•	Title ____________
-•	Organization ___________
-•	Email ____________
+* 	Name ___________
+* 	Title ____________
+* 	Organization ___________
+* 	Email ____________
 
 ## Purpose
 
