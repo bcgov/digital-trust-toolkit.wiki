@@ -56,19 +56,21 @@ The trust decisions made under this GF is the qualification and determination of
 
 ## Out of Scope
 
-•	Any other credential other than GHG emissions
+* Any other credential other than a GHG emissions report
 
-•	Mines operating in other provinces
+* Mines operating in other provinces
 
-•	Evaluation of other ESG priorities
+* Evaluation of other ESG priorities
 
-•	Attributes and provisions not included in GHG Emissions Reports
+* Attributes and provisions not included in GHG Emissions Reports
 
-•	Information and provisions included in other Regulations
+* Information and provisions included in other Regulations
+
+* Any information not associated or included within a Verification Statement as defined in regulation
 
 ## Objectives
 
-The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable GHG Report Credentials to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level.
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable GHG Report Credentials to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level. The objective of this governance framework is to create a verification statement verifiable credential in addition to current PDF Reports submitted through the SWIM system.
  
 ## Principles
 
@@ -139,7 +141,7 @@ Trust in a GF requires a Governing Authority. This trust is rooted in the founda
 
 1. GHG Emissions Credentials based on sound data
 
-1. BC Policies and Regulations
+1. BC Regulations
 
 ## Business Requirements
 
