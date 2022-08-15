@@ -27,7 +27,7 @@ The contact for petitioners and relying parties of this GF is
 
 Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accounted for using various sources. Verifiable Credential standards will be developed as an alternative option for reporting GHG Emissions. 
 
-Verifiable Credentials will be built in accordance with the provisions outlined in Section 33 of the BC GHG Regulation, which outline the required content of an acceptable Verification Statement. 
+Verifiable Credentials will be built in accordance with the provisions outlined in Section 33 of the BC GHG Regulation, which outlines the required content of an acceptable Verification Statement. 
 
 These systems and governance will allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification, and revocation of these GHG credentials. The governance document is applicable to all parties who consume Emissions Report data. 
 
