@@ -1,7 +1,10 @@
 # Introduction
-_____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. 
+_____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. Requirements for Emissions Verification statements are outlined in Section 33 of the Greenhouse Gas Emission Reporting Regulation under the Greenhouse Gas Industrial Reporting and Control Act outlining the required "Content of Verifications Statements". Current reporting is made through submitting a PDF Report outlining an operation's GHG Emissions through the SWIM (Single Window Information Manager). This governance document would outline a presentation request for minimal data that would satisfy the Reporting Requirements under the above regulation. Verified Credentials would not replace the SWIM system. Instead it would exist as an additional option  to submit a proof request for reporting and submitting Verification Statements instead of uploading a PDF.
+
 GHG emissions accounting utilize the GHG Protocol as the primary standard. Greenhouse Gas Protocol provides the world's most widely used greenhouse gas accounting standards for companies. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
+
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
+
 Terminology and Notation
 [Glossary - General Trust Over IP Terms](https://trustoverip.github.io/toip/glossary)
 
@@ -22,7 +25,7 @@ The contact for petitioners and relying parties of this GF is
 
 # Purpose
 
-Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accounted for using various sources. ______________can now be developed into Verifiable Credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification, and revocation of these GHG credentials. The governance document is applicable to all parties who consume _________________
+The purpose of this governance document is to outline the specific presentation request that would be developed for GHG Reporting. Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accounted for using various sources. Information on GHG Emissions Reporting can now be developed into Verifiable Credential standards, systems and governance allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification, and revocation of these GHG Reporting credentials. The governance document is applicable to all parties who consume the GHG Reporting Credentials. 
 
 # Scope
 
@@ -51,9 +54,9 @@ The following processes will participate in this GF as Governed Roles
 The trust decisions made under this GF is the qualification and determination of GHG Emissions Credentials and the determination of Credential Issuance to ___________________ 
 Out of Scope
 
-# Any other credential other than GHG emissions
-# Mines operating in other provinces
-# Evaluation of other ESG priorities
+* Any other credential other than GHG emissions
+* Mines operating in other provinces
+* Evaluation of other ESG priorities
 
 # Objectives
 
