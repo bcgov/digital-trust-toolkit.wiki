@@ -1,7 +1,7 @@
 ## Introduction
-_____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will articulate GHG Emissions information currently captured in PDFs. The structure for the credential will contain all information needed to fulfil the requirements set out in the BC GHG Emissions Report. Specifically, this credential works to incorporate all required reporting information currently captured in the Emission Report Verification Statement.  
+_____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will articulate the Verification Statement required for reporting GHG Emissions. The structure for the credential will contain all information needed to fulfil this statement. 
 
-The requirements and legislative authority for information included within the report is outlined in Section 33 of the Greenhouse Gas Industrial Reporting and Control Act, Greenhouse Gas Emission Reporting Regulation. Data and information included in the above mentioned reports would be replaced by presentation requests. 
+The requirements and legislative authority for information included within the report is outlined in Section 33 of the Greenhouse Gas Industrial Reporting and Control Act, Greenhouse Gas Emission Reporting Regulation.  
 
 GHG emissions accounting utilize the GHG Protocol as the primary standard. Greenhouse Gas Protocol provides the world's most widely used greenhouse gas accounting standards for companies. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
 
@@ -27,7 +27,11 @@ The contact for petitioners and relying parties of this GF is
 
 ## Purpose
 
- Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accounted for using various sources. Emissions Reports can currently be submitted through PDF files through the SWIM (Single Window Reporting Management). In addition, Verifiable Credential standards will be developed as an alternative option for reporting GHG Emissions. The purpose of this document is to articulate the process by which BC GHG Emissions Reports previously submitted through the SWIM system as PDFs will be developed as a verifiable credential. Verifiable Credentials will be built in accordance with the provisions outlined in Section 33 of the BC GHG Regulation. These systems and governance will allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification, and revocation of these GHG credentials. The governance document is applicable to all parties who consume Emissions Report data. 
+Scope 1 Greenhouse Gas Emissions from various sources have been unreliably accounted for using various sources. Verifiable Credential standards will be developed as an alternative option for reporting GHG Emissions. 
+
+Verifiable Credentials will be built in accordance with the provisions outlined in Section 33 of the BC GHG Regulation, which outline the required content of an acceptable Verification Statement. 
+
+These systems and governance will allow a more trustworthy ecosystem. This will be built under this governance framework. The purpose of this governance framework to outline all rules associated with governance, issuance, verification, and revocation of these GHG credentials. The governance document is applicable to all parties who consume Emissions Report data. 
 
 ## Scope
 
@@ -64,15 +68,13 @@ The trust decisions made under this GF is the qualification and determination of
 
 * Evaluation of other ESG priorities
 
-* Attributes and provisions not included in GHG Emissions Reports
-
-* Information and provisions included in other Regulations
+* Information and provisions in other BC Acts and Regulations
 
 * Any information not associated or included within a Verification Statement as defined in regulation
 
 ## Objectives
 
-The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable GHG Report Credentials to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level. The objective of this governance framework is to create a verification statement verifiable credential in addition to current PDF Reports submitted through the SWIM system.
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts of a Verification Statement to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks. The objective of this governance framework is to create a verification statement verifiable credential.
  
 ## Principles
 
@@ -93,9 +95,9 @@ The General Requirements section is reserved for policies that apply generally t
 
 * All articles concerning GHG emissions must remain private and not sold to third parties. All governing parties shall implement responsible use policies that apply to GHG emission recording.
 
-* Entities must identify themselves using high assurance verifiable credentials when submitting information related to GHG Emissions
+* Entities must identify themselves using high assurance verifiable credentials.
 
-* All revised and outdated GHG Credentials must be expunged each year from the credential repository by January 1st
+* All revised and outdated Credentials must be expunged each year from the credential repository by January 1st
 
 * All governed parties shall abide by a Code of Conduct
 
@@ -127,7 +129,7 @@ In the field of Digital Identity, trust and governance, a well-defined glossary 
 A GF includes a glossary that includes terms in the following three general categories
 1. TOIP Core Terms that describe the common components of the TOIP model
 1. TOIP Governance Terms are specialized terms used to describe TOIP governance concepts
-1. GF Specific Terms are terms needed in the context of this GF. This is included in the __________ Scope 1 GHC Emissions Credential Terms Page.
+1. GF Specific Terms are terms needed in the context of this GF. This is included in the __________ Credential Terms Page.
 
 ## Risk Assessment
 _________________ and ______________ will develop strategies to mitigate risk. There are risks associated with establishing and maintaining a healthy trust community: technical risks, business risks, governance risks, regulatory risks, etc.
@@ -141,9 +143,9 @@ While a detailed risk assessment is warranted for this GF, for the first draft o
 
 Trust in a GF requires a Governing Authority. This trust is rooted in the foundational governance documents for the governing authority itself. This includes
 
-1. GHG Emissions Credentials based on sound data
+1. Verifiable credentials based on sound data. 
 
-1. BC Regulations
+1. Provisions in relevant BC Regulations
 
 ## Business Requirements
 
