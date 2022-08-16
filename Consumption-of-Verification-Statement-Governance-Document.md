@@ -65,7 +65,7 @@ Out of Scope
 
 # Objectives
 
-The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable _______________ to be applied to _____________ so that _____________ can ensure compliance with ESG frameworks on a provincial level.
+The objective of this Governance Framework are to define the rules, requirements, processes and artifacts that enable Verifiable Credentials to be applied to Reporting Requirements systems process so that _____________ can ensure compliance with ESG frameworks on a provincial level.
  
 # Principles
 
