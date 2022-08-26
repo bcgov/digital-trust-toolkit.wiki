@@ -4,6 +4,8 @@ _____________________will be involved in the development of Verifiable Credentia
 
 This governance document outlines a presentation request for minimal data that would satisfy the Reporting Requirements under the above regulation. Verified Credentials would not replace the SWIM system. Instead it would exist as an additional option  to submit a proof request for reporting and submitting Verification Statements instead of uploading a PDF. In using this verifiable credential, it is not required to submit word documents through the SWIM system, however submissions would need to include viable proof requests including all of the reporting requirements. 
 
+In the current system, a Large C02 Emitter (Company) completes operations and yearly reporting based on regulatory requirements. An alternative 3rd party then agrees to complete verification of reported emissions. In the event that errors in reports require resubmission,________ reviews re-submitted data and compares results of report with expected results. 
+
 GHG emissions accounting utilize the GHG Protocol as the primary standard. Greenhouse Gas Protocol provides the world's most widely used greenhouse gas accounting standards for companies. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
 
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
