@@ -53,7 +53,7 @@ The following processes will participate in this GF as Governed Roles
 
 •	Verification: The process by which __________ will verify the originator of GHG credentials
 
-•	GHG Receipt: Process whereby GHG emissions credentials of subject mines will be collected by the repository
+•	GHG Receipt: Process whereby GHG emissions credentials of subject _________ will be collected by the repository
 Key Trust Decisions
 
 The trust decisions made under this GF is the qualification and determination of GHG Emissions Credentials and the determination of Credential Issuance to ___________________ 
@@ -62,7 +62,7 @@ The trust decisions made under this GF is the qualification and determination of
 
 * Any other credential other than a GHG emissions report
 
-* Mines operating in other provinces
+* __________ operating in other provinces
 
 * Evaluation of other ESG priorities
 
