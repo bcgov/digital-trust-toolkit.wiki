@@ -1,6 +1,8 @@
 ## Introduction
 _____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will articulate the Verification Statement required for reporting GHG Emissions. The GHG Emissions credential is based on reported operations. The structure for the credential will contain all information needed to fulfil this statement. This information would include information such as annual reporting deadlines that exist to guide emitters on when reports should be submitted. The requirements and legislative authority for information included within the report is outlined in Section 33 of the Greenhouse Gas Industrial Reporting and Control Act, Greenhouse Gas Emission Reporting Regulation.  
 
+Current guidelines for reporting are described here: https://www2.gov.bc.ca/gov/content/environment/climate-change/industry/reporting/verify
+
 GHG emissions accounting utilize the GHG Protocol as the primary standard. Greenhouse Gas Protocol provides the world's most widely used greenhouse gas accounting standards for companies. _____________ will work in partnership with the Trust Over IP Foundation (TOIP) Ecosystem to issue this governance framework.
 
 This governance document has been developed in accordance with the ToIP’s Governance Metamodel Specification created by the Governance Stack Working Group (GSWG) as the template for this framework.
