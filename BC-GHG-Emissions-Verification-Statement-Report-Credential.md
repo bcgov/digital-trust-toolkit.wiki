@@ -1,3 +1,6 @@
+This page has been migrated to the Code section. Please refer to this link for the latest update:
+https://github.com/bcgov/bc-vcpedia/blob/main/credentials/credential-bc-ghg-emissions-verification.md
+
 ## Introduction
 _____________________will be involved in the development of Verifiable Credentials that will be administered through the Trust Over IP (ToIP) system. This credential will articulate the Verification Statement required for reporting GHG Emissions. The GHG Emissions credential is based on reported operations. The structure for the credential will contain all information needed to fulfil this statement. This information would include information such as annual reporting deadlines that exist to guide emitters on when reports should be submitted. The requirements and legislative authority for information included within the report is outlined in Section 33 of the Greenhouse Gas Industrial Reporting and Control Act, Greenhouse Gas Emission Reporting Regulation.  
 
