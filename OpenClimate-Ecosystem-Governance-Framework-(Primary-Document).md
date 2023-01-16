@@ -1,3 +1,5 @@
+# This file is now being moved to Code > Ecosystem and is waiting for pull request approval.
+
 # OpenClimate Ecosystem Governance Framework
 
 # Primary Document
