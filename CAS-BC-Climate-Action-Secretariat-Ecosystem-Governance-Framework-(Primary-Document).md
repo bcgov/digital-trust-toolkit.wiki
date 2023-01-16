@@ -1,3 +1,5 @@
+## Note: This file has been moved to Code and is waiting for pull request approval.
+
 # BC Climate Action Secretariat Ecosystem Governance Framework
 
 # Primary Document
