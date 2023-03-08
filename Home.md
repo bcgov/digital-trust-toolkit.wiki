@@ -1,8 +1,6 @@
 # Introduction
 >"A governance framework (also called a trust framework in some contexts) is a set of rules that establish trust about processes (and indirectly, about outcomes) in a given context." -Daniel Hardman
 
-* New item here
-
 The purpose of your governance framework file is to provide a clear and tracked set of details that are useful within the ecosystem of digital trust that your business is operating and within the context of a specific verifiable credential (VC).  If you are an issuer of a VC you will want this document to clearly explain its purpose for those that the VC will be issued to, or for those who will want to verify that it has been issued to a holder.   
 > Example:  Your credential might contain an attribute called "role" and a value "mine manager". A government system may offer the option for a holder to present proof that they have that credential and wish to check for the mine manager role. The reason the Government system would do this is that they trust you as the issuer of that credential. This Governance documentation outlines the reason why you can be trusted as the issuer of this credential.    
 
